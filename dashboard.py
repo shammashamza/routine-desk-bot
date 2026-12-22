@@ -176,8 +176,15 @@ border:1px solid #bcd8c9;border-radius:16px;padding:10px 16px;flex-wrap:wrap}}
 .chips span{{display:inline-block;padding:2px 9px;border-radius:7px;font-size:11px;font-weight:800;margin-left:5px;background:#e6f2ec}}
 .chips .sim{{background:#fdeeda;color:#b96a00}}.chips .x{{background:#0a9d5c;color:#fff}}
 .chips .w{{color:#0a7d4c}}.chips .l{{background:#fde3e7;color:#c62f45}}.chips .utc{{background:#101613;color:#fff}}
-.grid{{display:grid;grid-template-columns:300px 1fr 300px;gap:10px;margin-top:10px}}
-.col{{display:flex;flex-direction:column;gap:10px;min-width:0}}
+.grid{{display:grid;grid-template-columns:300px minmax(0,1fr) 300px;gap:10px;margin-top:10px;
+grid-template-areas:"radar agents chart" "build vortex heat" "equity vortex tape";
+align-items:stretch}}
+.grid>.panel{{height:100%;min-width:0}}
+.a-radar{{grid-area:radar}}.a-agents{{grid-area:agents}}.a-chart{{grid-area:chart}}
+.a-build{{grid-area:build}}.a-vortex{{grid-area:vortex}}.a-heat{{grid-area:heat}}
+.a-equity{{grid-area:equity}}.a-tape{{grid-area:tape}}
+.a-vortex{{display:flex;flex-direction:column}}
+.a-vortex canvas{{flex:1;object-fit:contain}}
 .panel{{background:#fff;border:1px solid #c9dfd2;border-radius:14px;padding:11px 13px;position:relative}}
 .panel h3{{margin:0 0 8px;font-size:10px;letter-spacing:1.8px;color:#7a948a;font-weight:800;display:flex;justify-content:space-between}}
 .live{{color:#0a9d5c}}.live:before{{content:'● ';font-size:8px}}
@@ -235,14 +242,26 @@ footer{{font-size:11px;color:#5c7a6e;padding:10px 4px;line-height:1.6}}
 #alert-ok{{background:#0a9d5c;color:#fff;flex:1}}
 #alert-notify{{background:#e6f2ec;color:#0a7d4c}}
 .tm-grid{{display:grid;grid-template-columns:1fr 260px;gap:16px;align-items:center}}
+/* desktop alignment polish */
+@media(min-width:981px){{
+ header{{align-items:center}}
+ .routine{{flex:1;justify-content:space-between;min-width:0}}
+ .head-r{{flex:none}}
+ .chips{{white-space:nowrap}}
+ #tz{{max-width:112px}}
+ .a-radar canvas{{margin-top:2px}}
+ .a-chart svg{{width:100%}}
+ .a-heat .hrow{{margin:3.5px 0}}
+ .a-tape .tape{{min-height:64px}}
+}}
 img,svg,canvas{{max-width:100%}}canvas{{height:auto}}
 html,body{{overflow-x:hidden}}
 /* tablet */
-@media(max-width:1180px){{.grid{{grid-template-columns:260px 1fr 260px}}}}
-/* small tablet / large phone: two columns, centre desk first */
+@media(max-width:1180px){{.grid{{grid-template-columns:260px minmax(0,1fr) 260px}}}}
+/* small tablet / large phone: single column, centre desk first */
 @media(max-width:980px){{
- .grid{{display:flex;flex-direction:column}}
- .grid>.col:nth-child(2){{order:-1}}
+ .grid{{grid-template-columns:minmax(0,1fr);
+  grid-template-areas:"agents" "vortex" "radar" "chart" "build" "heat" "tape" "equity"}}
  .wallet{{grid-template-columns:1fr}}
  .tm-grid{{grid-template-columns:1fr}}
  header{{gap:10px}}.head-r{{margin-left:0;text-align:left}}
@@ -296,38 +315,30 @@ html,body{{overflow-x:hidden}}
 </header>
 
 <div class="grid">
-  <div class="col">
-    <section class="panel"><h3>RADAR <span class="live">LIVE</span></h3>
+    <section class="panel a-radar"><h3>RADAR <span class="live">LIVE</span></h3>
       <canvas id="radar" width="560" height="430"></canvas></section>
-    <section class="panel"><h3>POSITION BUILD <span class="live">SIM</span></h3>
+    <section class="panel a-build"><h3>POSITION BUILD <span class="live">SIM</span></h3>
       <div class="build-t">{build_title}</div><div class="build-s">{esc(build_sub)}</div>
       <div class="bars">{bars}</div></section>
-    <section class="panel"><h3>EQUITY <span class="live">SIM</span></h3>
+    <section class="panel a-equity"><h3>EQUITY <span class="live">SIM</span></h3>
       <div class="eq-big">{money(bal)}</div><div class="eq-x">{mult:.2f}x from {money(start)} paper start</div>
       {spark(eq,260,86)}</section>
-  </div>
-
-  <div class="col">
-    <section class="panel"><h3>AGENT ROOM · 7 VOTES PER SLICE <span class="live">LIVE</span></h3>
+    <section class="panel a-agents"><h3>AGENT ROOM · 7 VOTES PER SLICE <span class="live">LIVE</span></h3>
       {agent_rows}
       <div class="afoot"><span>SKEPTIC VETOES <b>{desk.get('skeptic_vetoes',0)}</b></span>
       <span>SETUPS SCANNED <b>{desk.get('setups_scanned',0):,}</b></span>
       <span><b>{yes_pct}%</b> YES · {in_trade}</span></div></section>
-    <section class="panel" style="flex:1"><h3>THE VORTEX · 9,000 STRANDS <span class="live">LIVE</span></h3>
+    <section class="panel a-vortex"><h3>THE VORTEX · 9,000 STRANDS <span class="live">LIVE</span></h3>
       <canvas id="vortex" width="900" height="760"></canvas>
       <div style="text-align:center;font-size:11px;color:#0a7d4c;font-weight:800;letter-spacing:1px">
       {esc(build_title)} · {esc(build_sub)}</div></section>
-  </div>
-
-  <div class="col">
-    <section class="panel"><h3>${esc(focus_name)} · CHART <span class="live">LIVE</span></h3>
+    <section class="panel a-chart"><h3>${esc(focus_name)} · CHART <span class="live">LIVE</span></h3>
       {spark(hist,260,110,'#2456e6')}
       <div style="font-size:11px;color:#7a948a">our fills {len(desk['open'][0]['slices']) if desk['open'] else 0}/{desk['rules']['slices']} ·
       {pf(best['price']) if best else ''} <span class="{'up-t' if best and best['change_pct']>=0 else 'down-t'}">{best['change_pct']:+.2f}%</span></div></section>
-    <section class="panel"><h3>SETUP HEATMAP <span class="live">LIVE</span></h3>{heat}</section>
-    <section class="panel"><h3>NIGHT TAPE <span class="live">SIM</span></h3>
+    <section class="panel a-heat"><h3>SETUP HEATMAP <span class="live">LIVE</span></h3>{heat}</section>
+    <section class="panel a-tape"><h3>NIGHT TAPE <span class="live">SIM</span></h3>
       <div class="tape-grid">{tape}</div></section>
-  </div>
 </div>
 
 <section class="panel" style="margin-top:10px"><h3>⏳ TIME MACHINE · 2,000 SIMULATIONS × NEXT 20 TRADES <span class="live">SIM</span></h3>
