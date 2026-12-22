@@ -9,7 +9,7 @@ import html, json
 from datetime import datetime, timezone, timedelta
 
 AGENT_COLORS = {"SCAN": "#2456e6", "FUND": "#7b3fe4", "BOOK": "#0a9d7a",
-                "SKEPTIC": "#e63b4e", "SIZER": "#e67e22", "UNLOAD": "#16a34a"}
+                "SKEPTIC": "#e63b4e", "SIZER": "#e67e22", "UNLOAD": "#16a34a", "TIME MACHINE": "#0891b2"}
 
 
 def esc(x):
@@ -63,7 +63,7 @@ def write_dashboard(desk, path):
               <span class="aname" style="color:{col}">{esc(v['agent'])}<small>{esc(v['reason'][:64])}</small></span>
               <span class="abar"><i style="width:{v['conf']}%;background:{col}"></i></span>
               <span class="pill {'yes' if is_yes else 'veto' if pill=='VETO' else ''}">{pill}</span></div>"""
-    yes_pct = round(yes / 6 * 100) if best else 0
+    yes_pct = round(yes / 7 * 100) if best else 0
     in_trade = "IN TRADE" if desk["open"] else "WAITING"
 
     # ---- heatmap: ticker x (15m,1h,4h score, RSI dev, MACD sign, day chg) ----
@@ -144,6 +144,12 @@ def write_dashboard(desk, path):
                              "tp": pf(pos["tp"]) if pos else None,
                              "key": f"{m['id']}-{'L' if m['score']>0 else 'S'}-{m['grade']}-{desk['generated_at'][:10]}"})
     a_json = json.dumps(a_setups)
+    tm = (best.get("tm") if best else None) or {}
+    tm_json = json.dumps({"focus": focus_name if False else (best["name"] if best else "-"),
+                          "fan": tm.get("fan", {}), "median": tm.get("median"),
+                          "p10": tm.get("p10"), "p90": tm.get("p90"),
+                          "ev": tm.get("ev_r"), "pwin": tm.get("p_win"),
+                          "balance": bal})
     qatar_now = datetime.now(ZoneInfo("Asia/Qatar")).strftime("%H:%M") + " Qatar"
     focus_name = best["name"] if best else "—"
     building = f"{'BUILDING' if desk['open'] else 'WATCHING'} {focus_name}"
@@ -261,7 +267,7 @@ footer{{font-size:11px;color:#5c7a6e;padding:10px 4px;line-height:1.6}}
   </div>
 
   <div class="col">
-    <section class="panel"><h3>AGENT ROOM · 6 VOTES PER SLICE <span class="live">LIVE</span></h3>
+    <section class="panel"><h3>AGENT ROOM · 7 VOTES PER SLICE <span class="live">LIVE</span></h3>
       {agent_rows}
       <div class="afoot"><span>SKEPTIC VETOES <b>{desk.get('skeptic_vetoes',0)}</b></span>
       <span>SETUPS SCANNED <b>{desk.get('setups_scanned',0):,}</b></span>
@@ -282,6 +288,12 @@ footer{{font-size:11px;color:#5c7a6e;padding:10px 4px;line-height:1.6}}
       <div class="tape-grid">{tape}</div></section>
   </div>
 </div>
+
+<section class="panel" style="margin-top:10px"><h3>⏳ TIME MACHINE · 2,000 SIMULATIONS × NEXT 20 TRADES <span class="live">SIM</span></h3>
+  <div style="display:grid;grid-template-columns:1fr 260px;gap:16px;align-items:center">
+  <canvas id="timemachine" width="1100" height="240"></canvas>
+  <div id="tm-stats" style="font-size:13px;line-height:1.9;color:#33514a"></div></div>
+  <div style="font-size:11px;color:#7a948a">Win probability is estimated from setup score strength — a simulation, not a proven win rate. 1% risk, 1.67R payoff, compounding.</div></section>
 
 <section class="panel" style="margin-top:10px"><h3>DATA FLOW · SCAN → VOTE → GATE → BUILD → WALLET <span class="live">LIVE</span></h3>
   <canvas id="dataflow" width="1460" height="320"></canvas></section>
@@ -313,7 +325,7 @@ footer{{font-size:11px;color:#5c7a6e;padding:10px 4px;line-height:1.6}}
 </div></div>
 
 <footer>Generated <span class="tz-time" data-t="{esc(desk['generated_at'])}" data-full="1">{esc(desk['generated_at'])}</span> · Universe: Gold, Nasdaq (US100), S&P 500 + forex EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD, USDCHF, NZDUSD, EURGBP, EURJPY, GBPJPY
-(TradingView scanner) + RSS headlines. Paper only: $100 start, 1% risk, Grade A/A+ + 4/6 votes + no Skeptic veto, max 2 open / 2 per day.
+(TradingView scanner) + RSS headlines. Paper only: $100 start, 1% risk, Grade A/A+ + 5/7 votes + no Skeptic veto, max 2 open / 2 per day.
 BOOK is a labelled liquidity proxy, not a real order book. Simulated/paper results do not guarantee profit.</footer>
 </div>
 <script>
@@ -387,8 +399,8 @@ const trade=FLOW.decision!=='NO TRADE';
 const nodes=[
  {{x:30,y:70,w:200,h:86,t:'MARKET DATA',c:'#2456e6',l:[FLOW.markets+' markets · Gold/Nasdaq/SPX/FX','TradingView 15m · 1h · 4h','focus '+FLOW.focus+' score '+(FLOW.score>=0?'+':'')+FLOW.score]}},
  {{x:30,y:196,w:200,h:86,t:'NEWS / FUND',c:'#7b3fe4',l:['RSS headlines','sentiment '+(FLOW.news>=0?'+':'')+FLOW.news,'feeds FUND agent']}},
- {{x:330,y:130,w:220,h:96,t:'AGENT ROOM',c:'#0a9d7a',l:['SCAN · FUND · BOOK','SKEPTIC · SIZER · UNLOAD',FLOW.agree+'/6 YES on '+FLOW.focus]}},
- {{x:650,y:130,w:220,h:96,t:'DECISION GATE',c:trade?'#0a9d5c':'#e67e22',l:['Grade A/A+ · 4/6 votes','Skeptic no veto','→ '+FLOW.decision+' (Grade '+FLOW.grade+')']}},
+ {{x:330,y:130,w:220,h:96,t:'AGENT ROOM',c:'#0a9d7a',l:['SCAN · FUND · BOOK','SKEPTIC · SIZER · UNLOAD · ⏳',FLOW.agree+'/7 YES on '+FLOW.focus]}},
+ {{x:650,y:130,w:220,h:96,t:'DECISION GATE',c:trade?'#0a9d5c':'#e67e22',l:['Grade A/A+ · 5/7 votes','Skeptic no veto','→ '+FLOW.decision+' (Grade '+FLOW.grade+')']}},
  {{x:970,y:130,w:220,h:96,t:'POSITION BUILD',c:trade?'#0a9d5c':'#9db8ac',l:[FLOW.slices+' micro-slices','1% risk · SL 1.5xATR','TP 2.5xATR · BE +1R']}},
  {{x:1240,y:130,w:190,h:96,t:'WALLET + LOG',c:'#101613',l:['$'+FLOW.balance.toFixed(2)+' paper',FLOW.open+' open · '+FLOW.closed+' closed',FLOW.orders+' slice orders']}}];
 const links=[[0,2],[1,2],[2,3],[3,4],[4,5]];
@@ -439,14 +451,14 @@ function showAlerts(force){{const seen=dismissed();
   '<div class="alert-row"><div class="t"><span class="gradeA">Grade '+s.grade+'</span> '+s.name+
   ' <span style="color:'+(s.dir==='LONG'?'#0a7d4c':'#c62f45')+'">'+s.dir+'</span></div>'+
   '<div class="d">Price '+s.price+' ('+(s.change>=0?'+':'')+s.change+'%) · score '+(s.score>=0?'+':'')+s.score+
-  ' · agents '+s.agree+'/6 YES<br>'+(s.entry?('Paper trade OPEN @ '+s.entry+' · SL '+s.sl+' · TP '+s.tp):'Decision: '+s.decision)+'</div></div>').join('');
+  ' · agents '+s.agree+'/7 YES<br>'+(s.entry?('Paper trade OPEN @ '+s.entry+' · SL '+s.sl+' · TP '+s.tp):'Decision: '+s.decision)+'</div></div>').join('');
  document.getElementById('alert-tz').textContent=tzLabel();
  alertBg.style.display='flex';
  if(navigator.vibrate)navigator.vibrate([200,90,200,90,320]);
  beep(fresh.some(s=>s.grade==='A+'));
  if(window.Notification&&Notification.permission==='granted'){{
   fresh.forEach(s=>new Notification('Grade '+s.grade+' '+s.name+' '+s.dir,
-   {{body:'Score '+(s.score>=0?'+':'')+s.score+' · '+s.agree+'/6 agents · paper only'}}));}}
+   {{body:'Score '+(s.score>=0?'+':'')+s.score+' · '+s.agree+'/7 agents · paper only'}}));}}
  return true;}}
 document.getElementById('alert-ok').addEventListener('click',function(){{
  const seen=dismissed();A_SETUPS.forEach(s=>{{if(!seen.includes(s.key))seen.push(s.key);}});
@@ -459,6 +471,37 @@ document.getElementById('alert-notify').addEventListener('click',function(){{
 document.getElementById('bell').addEventListener('click',function(){{beep(false);
  if(!showAlerts(true))alert('No Grade A/A+ setup in the latest scan.');}});
 showAlerts(false);
+// TIME MACHINE fan chart
+const TM={tm_json};
+(function(){{const c=document.getElementById('timemachine');if(!c||!TM.fan.median)return;
+ const x=c.getContext('2d'),W=1100,H=240,pad=46;
+ const all=TM.fan.p10.concat(TM.fan.p90);let lo=Math.min.apply(null,all),hi=Math.max.apply(null,all);
+ const rng=Math.max(hi-lo,1);lo-=rng*0.08;hi+=rng*0.08;
+ const X=i=>pad+i/(TM.fan.median.length-1)*(W-pad-16);
+ const Y=v=>H-26-(v-lo)/(hi-lo)*(H-48);
+ // fan band p10-p90
+ x.beginPath();TM.fan.p90.forEach((v,i)=>i?x.lineTo(X(i),Y(v)):x.moveTo(X(i),Y(v)));
+ for(let i=TM.fan.p10.length-1;i>=0;i--)x.lineTo(X(i),Y(TM.fan.p10[i]));
+ x.closePath();x.fillStyle='rgba(8,145,178,.16)';x.fill();
+ function line(vals,color,width){{x.beginPath();vals.forEach((v,i)=>i?x.lineTo(X(i),Y(v)):x.moveTo(X(i),Y(v)));
+  x.strokeStyle=color;x.lineWidth=width;x.stroke();x.lineWidth=1;}}
+ line(TM.fan.p90,'rgba(8,145,178,.55)',1.5);line(TM.fan.p10,'rgba(230,59,78,.55)',1.5);
+ line(TM.fan.median,'#0891b2',3);
+ // start balance dashed
+ x.beginPath();x.setLineDash([6,6]);x.strokeStyle='rgba(90,120,110,.6)';
+ x.moveTo(pad,Y(TM.balance));x.lineTo(W-16,Y(TM.balance));x.stroke();x.setLineDash([]);
+ x.fillStyle='#5c7a6e';x.font='12px sans-serif';x.textAlign='left';
+ x.fillText('$'+hi.toFixed(0),6,18);x.fillText('$'+lo.toFixed(0),6,H-28);
+ x.fillText('now',pad-8,H-8);x.fillText('20 trades →',W-92,H-8);
+ x.fillStyle='#0891b2';x.font='800 13px sans-serif';
+ x.fillText('median $'+TM.median.toFixed(2),X(20)-118,Y(TM.median)-10);
+ document.getElementById('tm-stats').innerHTML=
+  '<b style="font-size:17px;color:#0891b2">⏳ '+TM.focus+'</b><br>'+
+  'Median <b>$'+TM.median.toFixed(2)+'</b><br>'+
+  '10th percentile <b>$'+TM.p10.toFixed(2)+'</b><br>'+
+  '90th percentile <b>$'+TM.p90.toFixed(2)+'</b><br>'+
+  'Est. win prob <b>'+Math.round(TM.pwin*100)+'%</b> · EV <b>'+(TM.ev>=0?'+':'')+TM.ev.toFixed(2)+'R</b>/trade';
+}})();
 </script></body></html>"""
     open(path, "w").write(doc)
     return path

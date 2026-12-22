@@ -3,10 +3,10 @@
 Routine Desk — separate PAPER bot for Shammas, inspired by the Grok Bot
 "Routine Desk" video, built honestly:
 
-  * 6 agents vote on every setup: SCAN, FUND, BOOK, SKEPTIC, SIZER, UNLOAD
+  * 7 agents vote on every setup: SCAN, FUND, BOOK, SKEPTIC, SIZER, UNLOAD, TIME MACHINE
   * Markets: Gold (OANDA:XAUUSD), US100 (FOREXCOM:NAS100), S&P 500 (SP:SPX)
     via TradingView scanner public data (same feed as Market Monitor)
-  * A paper trade opens ONLY if >=4/6 agents agree on direction,
+  * A paper trade opens ONLY if >=5/7 agents agree on direction,
     composite |score| >= 65 (Grade A/A+), SKEPTIC does not veto and
     SIZER approves. Otherwise: NO TRADE.
   * Paper only: $100 start, 1% risk/trade, max 2 open, max 2 trades/day,
@@ -214,11 +214,48 @@ def agent_votes(mk, news_score, state, today):
                   "vote": direction if rr >= 1.5 else "NO", "conf": 80,
                   "reason": f"SL {SL_ATR}xATR, TP {TP_ATR}xATR = {rr:.2f}R, breakeven at +1R, {SLICES} slices"})
 
+    # TIME MACHINE — Monte Carlo of the next 20 trades at this setup quality.
+    # Win-probability is an estimate from score strength, NOT a proven win rate.
+    tm = time_machine(mk, state["balance"])
+    mk["tm"] = tm
+    votes.append({"agent": "TIME MACHINE", "role": "Monte Carlo simulator",
+                  "vote": direction if tm["ev_r"] > 0.05 and tm["median"] > state["balance"] else "NO",
+                  "conf": round(min(100, max(0, 50 + tm["ev_r"] * 120))),
+                  "reason": (f"2,000 sims x 20 trades: median ${tm['median']:.2f}, "
+                             f"10th ${tm['p10']:.2f}, 90th ${tm['p90']:.2f}, EV {tm['ev_r']:+.2f}R/trade")})
+
     agree = sum(1 for v in votes if v["vote"] == direction)
     vetoed = any(v["vote"] == "VETO" for v in votes)
-    decision = direction if (agree >= 4 and abs(mk["score"]) >= GRADE_A and not vetoed
+    decision = direction if (agree >= 5 and abs(mk["score"]) >= GRADE_A and not vetoed
                              and votes[4]["vote"] == direction) else "NO TRADE"
     return votes, agree, decision
+
+
+def time_machine(mk, balance, sims=2000, trades=20):
+    """Simulate equity paths if setups of this score quality repeat.
+    p(win) estimated from |score|; payoff = TP/SL ATR ratio; 1% risk, compounding.
+    Deterministic seed per market+day so the desk is stable between scans."""
+    import random
+    rr = TP_ATR / SL_ATR
+    p_win = min(0.58, 0.34 + abs(mk["score"]) / 100 * 0.22)
+    ev_r = p_win * rr - (1 - p_win)
+    seed = hash((mk["id"], datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                 round(abs(mk["score"]) / 5))) & 0xffffffff
+    rng = random.Random(seed)
+    paths = [[balance] for _ in range(sims)]
+    for _ in range(trades):
+        for path in paths:
+            r = rr if rng.random() < p_win else -1.0
+            path.append(path[-1] * (1 + RISK_PCT * r))
+    def pct(step, q):
+        vals = sorted(p[step] for p in paths)
+        return round(vals[min(sims - 1, int(q * sims))], 2)
+    return {"sims": sims, "trades": trades, "p_win": round(p_win, 3),
+            "ev_r": round(ev_r, 3), "median": pct(trades, 0.5),
+            "p10": pct(trades, 0.1), "p90": pct(trades, 0.9),
+            "fan": {"p10": [pct(s, 0.1) for s in range(trades + 1)],
+                    "median": [pct(s, 0.5) for s in range(trades + 1)],
+                    "p90": [pct(s, 0.9) for s in range(trades + 1)]}}
 
 
 def manage_positions(state, markets):
@@ -265,7 +302,7 @@ def open_paper(state, mk, decision, agree, today):
     pos = {"market": mk["id"], "name": mk["name"], "side": decision,
            "entry": round(price, 5), "sl": round(sl, 5), "tp": round(tp, 5),
            "qty": round(qty, 6), "risk_usd": risk, "score": mk["score"],
-           "grade": grade(mk["score"]), "votes": f"{agree}/6",
+           "grade": grade(mk["score"]), "votes": f"{agree}/7",
            "slices": [{"n": i + 1, "price": round(price, 5), "qty": round(qty / SLICES, 6),
                        "risk": round(risk / SLICES, 4)} for i in range(SLICES)],
            "opened_at": now_iso(), "now": price, "r_now": 0.0, "be": False}
@@ -277,7 +314,7 @@ def open_paper(state, mk, decision, agree, today):
             "msg": f"${mk['name']} {'buy' if decision=='LONG' else 'sell'} slice {i+1}/{SLICES}",
             "amt": round(risk / SLICES, 2)})
     state["log"].append({"t": now_iso(), "kind": "OPEN",
-        "msg": f"OPENED {mk['name']} {decision} @ {fmt_price(price)} Grade {pos['grade']} votes {agree}/6 SL {fmt_price(sl)} TP {fmt_price(tp)} risk ${risk:.2f} in {SLICES} slices"})
+        "msg": f"OPENED {mk['name']} {decision} @ {fmt_price(price)} Grade {pos['grade']} votes {agree}/7 SL {fmt_price(sl)} TP {fmt_price(tp)} risk ${risk:.2f} in {SLICES} slices"})
     return pos
 
 
@@ -315,10 +352,10 @@ def scan():
             opened = open_paper(state, mk, decision, agree, today)
         desk_markets.append({**{k: mk[k] for k in ("id", "name", "price", "change_pct",
                                                    "day_high", "day_low", "score", "aligned", "atr1h", "reads")},
-                             "grade": grade(mk["score"]), "votes": votes,
+                             "grade": grade(mk["score"]), "votes": votes, "tm": mk.get("tm"),
                              "agree": agree, "decision": decision,
                              "opened": bool(opened)})
-        state["log"].append({"t": now_iso(), "kind": "SCAN", "msg": f"{mk['name']} {fmt_price(mk['price'])} score {mk['score']:+.0f} Grade {grade(mk['score'])} votes {agree}/6 -> {decision}"})
+        state["log"].append({"t": now_iso(), "kind": "SCAN", "msg": f"{mk['name']} {fmt_price(mk['price'])} score {mk['score']:+.0f} Grade {grade(mk['score'])} votes {agree}/7 -> {decision}"})
     state["log"] = state["log"][-400:]
     save_state(state)
     desk = {"generated_at": now_iso(), "paper": True, "balance": state["balance"],
@@ -339,7 +376,7 @@ def scan():
     write_dashboard(desk, DASH)
     for mk in desk_markets:
         print(f"{mk['name']}: {fmt_price(mk['price'])} ({mk['change_pct']:+.2f}%) score {mk['score']:+.0f} "
-              f"Grade {mk['grade']} votes {mk['agree']}/6 -> {mk['decision']}")
+              f"Grade {mk['grade']} votes {mk['agree']}/7 -> {mk['decision']}")
     print(f"Paper balance ${state['balance']:.2f} | open {len(state['open'])} | "
           f"closed {state['closed']} wins {state['wins']}")
     print(f"Dashboard: {DASH}")
