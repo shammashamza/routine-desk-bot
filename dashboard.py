@@ -482,7 +482,7 @@ body.night a{color:#5ee0a0}
 <span class="live">LIVE</span></h3>
 <div id="newsEvents">Loading economic calendar…</div>
 <p class="news-note">Source: ForexFactory. Only 🔴 red-folder (high) and 🟠 orange-folder (medium)
-USD events are shown. Pop-ups with sound &amp; vibration fire 30, 15 and 5 minutes before each
+USD events are shown. Actual values refresh every 15 seconds around each release until they land. Pop-ups with sound &amp; vibration fire 30, 15 and 5 minutes before each
 🔴 red-folder release while the desk is open. Avoid opening new trades right before these releases.</p>
 </section>
 
@@ -988,12 +988,29 @@ function dayKeyInTZ(date){
 }
 async function loadNews(){
   const src = 'https://nfs.faireconomy.media/ff_calendar_thisweek.json';
+  /* Fetch every source in parallel and merge, preferring whichever already
+     carries the Actual value, so it appears as soon as any feed releases it. */
+  const urls = [src + '?v=' + Date.now(),
+        'https://api.allorigins.win/raw?url=' + encodeURIComponent(src + '?v=' + Date.now()),
+        'https://shammashamza.github.io/market-monitor-bots/news.json?v=' + Date.now()];
+  const results = await Promise.all(urls.map(async url => {
+    try { const r = await fetch(url, {cache:'no-store'});
+          if (r.ok){ const d = await r.json(); if (Array.isArray(d)) return d; } } catch(e){}
+    return null;
+  }));
   let data = null;
-  for (const url of ['https://shammashamza.github.io/market-monitor-bots/news.json?v=' +
-        Math.floor(Date.now() / 60e3),
-        'https://api.allorigins.win/raw?url=' + encodeURIComponent(src), src]){
-    try { const r = await fetch(url); if (r.ok){ data = await r.json(); break; } } catch(e){}
+  const merged = {};
+  for (const list of results){
+    if (!list) continue;
+    data = data || [];
+    for (const e of list){
+      const k = e.title + '|' + e.date;
+      if (!merged[k]) merged[k] = e;
+      else if ((merged[k].actual == null || merged[k].actual === '') &&
+               e.actual != null && e.actual !== '') merged[k] = e;
+    }
   }
+  if (data) data = Object.values(merged);
   const el = $('newsEvents');
   if (!Array.isArray(data)){
     if (el) el.innerHTML = '<p class="news-empty">Calendar feed unavailable right now — ' +
@@ -1093,7 +1110,17 @@ $('news-ok').addEventListener('click', () => {
   setTimeout(checkNewsPopup, 300); /* next slot, if one is also due */
 });
 loadNews();
-setInterval(loadNews, 60000);
+/* Fast polling around releases: every 15s from 2 min before until the Actual
+   lands (max 30 min after), otherwise every 60s. */
+setInterval(() => {
+  const now = Date.now();
+  const hot = NEWS.some(e => {
+    const t = new Date(e.date).getTime();
+    return now >= t - 120e3 && now <= t + 1800e3 &&
+           (e.actual == null || e.actual === '');
+  });
+  if (hot || now - (loadNews._last || 0) >= 60000){ loadNews._last = now; loadNews(); }
+}, 15000);
 
 (function(){var b=document.getElementById('settings-btn'),p=document.getElementById('settings-pop');
 if(!b||!p)return;
