@@ -1,0 +1,33 @@
+name: Routine Desk scan
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: routine-desk-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run paper bot scan
+        run: |
+          python3 routine.py scan
+          cp dashboard.html index.html
+      - name: Commit updated desk
+        run: |
+          git config user.name "routine-desk-bot"
+          git config user.email "actions@github.com"
+          git add index.html dashboard.html desk.json state.json trades.csv
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Routine Desk scan update"
+            git push
+          fi
