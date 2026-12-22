@@ -234,7 +234,48 @@ footer{{font-size:11px;color:#5c7a6e;padding:10px 4px;line-height:1.6}}
 #alert-card button{{border:0;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer;font-size:14px}}
 #alert-ok{{background:#0a9d5c;color:#fff;flex:1}}
 #alert-notify{{background:#e6f2ec;color:#0a7d4c}}
-@media(max-width:980px){{.grid{{grid-template-columns:1fr}}.wallet{{grid-template-columns:1fr}}}}
+.tm-grid{{display:grid;grid-template-columns:1fr 260px;gap:16px;align-items:center}}
+img,svg,canvas{{max-width:100%}}canvas{{height:auto}}
+html,body{{overflow-x:hidden}}
+/* tablet */
+@media(max-width:1180px){{.grid{{grid-template-columns:260px 1fr 260px}}}}
+/* small tablet / large phone: two columns, centre desk first */
+@media(max-width:980px){{
+ .grid{{display:flex;flex-direction:column}}
+ .grid>.col:nth-child(2){{order:-1}}
+ .wallet{{grid-template-columns:1fr}}
+ .tm-grid{{grid-template-columns:1fr}}
+ header{{gap:10px}}.head-r{{margin-left:0;text-align:left}}
+ .routine{{flex-wrap:wrap;gap:14px;width:100%}}
+}}
+/* phone */
+@media(max-width:640px){{
+ body{{padding:6px}}
+ header{{padding:10px 12px;border-radius:13px}}
+ .logo b{{font-size:18px}}.face{{width:38px;height:38px}}
+ .big{{font-size:27px}}
+ .chips span{{margin:3px 4px 0 0}}
+ #tz{{max-width:118px}}#bell{{padding:6px 10px}}
+ .panel{{padding:10px 11px;border-radius:12px}}
+ .agent{{gap:7px}}.aname{{width:38%;font-size:11px}}
+ .aname small{{font-size:9.5px}}
+ .abar{{min-width:36px}}.pill{{width:32px}}
+ .afoot{{flex-wrap:wrap;gap:6px}}
+ .tape-grid{{grid-template-columns:repeat(3,1fr)}}
+ .hrow span{{width:40px;font-size:8.5px}}
+ .wnums{{gap:18px;flex-wrap:wrap}}.wnums b{{font-size:21px}}
+ .wrow,.lrow{{flex-wrap:wrap;gap:6px 12px}}
+ .lrow b{{width:44px}}
+ #alert-card{{padding:17px}}#alert-card h2{{font-size:20px}}
+ #alert-card button{{padding:12px 10px}}
+ footer{{font-size:10.5px}}
+}}
+/* small phone */
+@media(max-width:400px){{
+ .tape-grid{{grid-template-columns:repeat(2,1fr)}}
+ .routine{{gap:10px}}.big{{font-size:24px}}
+ .aname{{width:34%}}
+}}
 </style></head><body><div class="wrap">
 <header>
   <div class="logo"><div class="face"></div><div><b>Routine Bot</b><span>Routine Desk</span></div></div>
@@ -290,7 +331,7 @@ footer{{font-size:11px;color:#5c7a6e;padding:10px 4px;line-height:1.6}}
 </div>
 
 <section class="panel" style="margin-top:10px"><h3>⏳ TIME MACHINE · 2,000 SIMULATIONS × NEXT 20 TRADES <span class="live">SIM</span></h3>
-  <div style="display:grid;grid-template-columns:1fr 260px;gap:16px;align-items:center">
+  <div class="tm-grid">
   <canvas id="timemachine" width="1100" height="240"></canvas>
   <div id="tm-stats" style="font-size:13px;line-height:1.9;color:#33514a"></div></div>
   <div style="font-size:11px;color:#7a948a">Win probability is estimated from setup score strength — a simulation, not a proven win rate. 1% risk, 1.67R payoff, compounding.</div></section>
