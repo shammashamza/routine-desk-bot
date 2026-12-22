@@ -223,7 +223,12 @@ display:flex;align-items:center;justify-content:center;font-size:24px;font-weigh
 .hstats b{font-size:15px}
 .head-r{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 #clock{background:#101613;color:#fff;border-radius:8px;padding:6px 10px;font-weight:800;font-size:13px}
-#tz{border:1px solid #cfe3d8;border-radius:8px;padding:6px;font-size:12px;font-weight:700;background:#fff;color:#12211b;max-width:130px}
+#tz{border:1px solid #cfe3d8;border-radius:8px;padding:6px;font-size:12px;font-weight:700;background:#fff;color:#12211b;width:100%}
+.settings-wrap{position:relative}
+#settings-btn{border:1px solid #cfe3d8;border-radius:8px;padding:6px 10px;font-size:14px;background:#fff;cursor:pointer}
+#settings-pop{position:absolute;right:0;top:calc(100% + 8px);z-index:60;background:#fff;border:1px solid #cfe3d8;border-radius:12px;padding:12px;width:200px;box-shadow:0 12px 32px rgba(10,40,28,.18);display:none}
+#settings-pop.open{display:block}
+#settings-pop label{display:block;font-size:11px;font-weight:800;letter-spacing:.6px;color:#5b7267;margin-bottom:6px}
 #bell{position:relative;border:1px solid #cfe3d8;border-radius:8px;padding:6px 10px;font-size:14px;background:#fff;cursor:pointer}
 #bell-badge{position:absolute;top:-7px;right:-7px;background:#e63b4e;color:#fff;font-size:10px;font-weight:900;
 min-width:18px;height:18px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0 4px}
@@ -439,13 +444,15 @@ border-bottom:1px solid #eef4f0}
   </div>
   <div class="head-r">
     <span id="clock" class="num">--:--:-- Qatar</span>
+    <span class="settings-wrap"><button id="settings-btn" type="button" title="Settings" aria-label="Settings" aria-expanded="false">⚙️</button>
+    <span id="settings-pop"><label for="tz">TIME ZONE</label>
     <select id="tz" aria-label="Time zone">
       <option value="Asia/Qatar">🇶🇦 Qatar</option><option value="UTC">UTC</option>
       <option value="Europe/London">🇬🇧 London</option><option value="America/New_York">🇺🇸 New York</option>
       <option value="Asia/Dubai">🇦🇪 Dubai</option><option value="Asia/Karachi">🇵🇰 Karachi</option>
       <option value="Asia/Kolkata">🇮🇳 India</option><option value="Asia/Singapore">🇸🇬 Singapore</option>
       <option value="Australia/Sydney">🇦🇺 Sydney</option><option value="local">📱 Device local</option>
-    </select>
+    </select></span></span>
     <button id="bell" type="button" title="Grade A/A+ alerts">🔔<span id="bell-badge">__ALERT_N__</span></button>
     <button id="refresh" type="button" onclick="location.reload()">Refresh</button>
   </div>
@@ -1069,5 +1076,11 @@ $('news-ok').addEventListener('click', () => {
 });
 loadNews();
 setInterval(loadNews, 60000);
+
+(function(){var b=document.getElementById('settings-btn'),p=document.getElementById('settings-pop');
+if(!b||!p)return;
+b.addEventListener('click',function(e){e.stopPropagation();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+document.addEventListener('click',function(e){if(!p.contains(e.target)){p.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+document.getElementById('tz').addEventListener('change',function(){p.classList.remove('open');b.setAttribute('aria-expanded','false');});})();
 </script></body></html>
 """
