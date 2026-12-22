@@ -993,18 +993,42 @@ async function loadNews(){
   const urls = [src + '?v=' + Date.now(),
         'https://api.allorigins.win/raw?url=' + encodeURIComponent(src + '?v=' + Date.now()),
         'https://shammashamza.github.io/market-monitor-bots/news.json?v=' + Date.now()];
+  const tvDay = new Date(); tvDay.setUTCHours(0,0,0,0);
+  const tvUrl = 'https://economic-calendar.tradingview.com/events?from=' +
+    tvDay.toISOString() + '&to=' + new Date(tvDay.getTime() + 2*86400e3).toISOString() +
+    '&countries=US';
   const results = await Promise.all(urls.map(async url => {
     try { const r = await fetch(url, {cache:'no-store'});
           if (r.ok){ const d = await r.json(); if (Array.isArray(d)) return d; } } catch(e){}
     return null;
   }));
+  /* TradingView actuals land fastest after a release; merge them in. */
+  for (const url of [tvUrl, 'https://api.allorigins.win/raw?url=' + encodeURIComponent(tvUrl)]){
+    try {
+      const r = await fetch(url, {cache:'no-store'});
+      if (!r.ok) continue;
+      const d = await r.json();
+      const rows = (d && d.result) || [];
+      if (rows.length){
+        results.push(rows.map(e => ({
+          title: e.title, date: e.date, country: 'USD',
+          impact: e.importance >= 1 ? 'High' : e.importance === 0 ? 'Medium' : 'Low',
+          actual: e.actual == null ? '' : String(e.actual),
+          forecast: e.forecast == null ? '' : String(e.forecast),
+          previous: e.previous == null ? '' : String(e.previous)
+        })));
+        break;
+      }
+    } catch(e){}
+  }
   let data = null;
   const merged = {};
   for (const list of results){
     if (!list) continue;
     data = data || [];
     for (const e of list){
-      const k = e.title + '|' + e.date;
+      const k = String(e.title).toLowerCase().replace(/[^a-z0-9]/g,'') + '|' +
+        Math.round(new Date(e.date).getTime() / 60000);
       if (!merged[k]) merged[k] = e;
       else if ((merged[k].actual == null || merged[k].actual === '') &&
                e.actual != null && e.actual !== '') merged[k] = e;
