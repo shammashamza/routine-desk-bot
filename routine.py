@@ -1,0 +1,372 @@
+#!/usr/bin/env python3
+"""
+Routine Desk — separate PAPER bot for Shammas, inspired by the Grok Bot
+"Routine Desk" video, built honestly:
+
+  * 6 agents vote on every setup: SCAN, FUND, BOOK, SKEPTIC, SIZER, UNLOAD
+  * Markets: Gold (OANDA:XAUUSD), US100 (FOREXCOM:NAS100), S&P 500 (SP:SPX)
+    via TradingView scanner public data (same feed as Market Monitor)
+  * A paper trade opens ONLY if >=4/6 agents agree on direction,
+    composite |score| >= 65 (Grade A/A+), SKEPTIC does not veto and
+    SIZER approves. Otherwise: NO TRADE.
+  * Paper only: $100 start, 1% risk/trade, max 2 open, max 2 trades/day,
+    daily loss stop 2%. Entry logged in 4 slices (position build).
+    SL = 1.5xATR(1h), TP = 2.5xATR(1h) (~1.67R), breakeven at +1R.
+  * No API keys, no broker, no real orders. BOOK agent uses a labelled
+    day-range/ATR liquidity proxy — there is no real order-book feed.
+
+Usage:
+  python3 routine.py scan     # one scan: votes, paper check, dashboard
+  python3 routine.py status   # balance / open / closed
+  python3 routine.py watch --interval 900
+"""
+import argparse, csv, json, math, os, re, sys, time
+import urllib.parse, urllib.request, xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE = os.path.join(HERE, "state.json")
+DESK = os.path.join(HERE, "desk.json")
+LOG = os.path.join(HERE, "trades.csv")
+DASH = os.path.join(HERE, "dashboard.html")
+UA = {"User-Agent": "Mozilla/5.0 (routine-desk-paper-bot)"}
+
+START_BALANCE = 100.0
+RISK_PCT = 0.01
+GRADE_A = 65
+MAX_OPEN = 2
+MAX_TRADES_DAY = 2
+MAX_DAILY_LOSS_PCT = 0.02
+SL_ATR, TP_ATR = 1.5, 2.5
+SLICES = 112  # micro-slices per position build, like the reference video
+
+MARKETS = [
+    {"id": "gold", "name": "GOLD", "tv": "OANDA:XAUUSD", "unit": "oz"},
+    {"id": "nasdaq", "name": "NASDAQ", "tv": "FOREXCOM:NAS100", "unit": "idx"},
+    {"id": "spx", "name": "SPX500", "tv": "SP:SPX", "unit": "idx"},
+    {"id": "eurusd", "name": "EURUSD", "tv": "OANDA:EURUSD", "unit": "fx"},
+    {"id": "gbpusd", "name": "GBPUSD", "tv": "OANDA:GBPUSD", "unit": "fx"},
+    {"id": "usdjpy", "name": "USDJPY", "tv": "OANDA:USDJPY", "unit": "fx"},
+    {"id": "audusd", "name": "AUDUSD", "tv": "OANDA:AUDUSD", "unit": "fx"},
+    {"id": "usdcad", "name": "USDCAD", "tv": "OANDA:USDCAD", "unit": "fx"},
+    {"id": "usdchf", "name": "USDCHF", "tv": "OANDA:USDCHF", "unit": "fx"},
+    {"id": "nzdusd", "name": "NZDUSD", "tv": "OANDA:NZDUSD", "unit": "fx"},
+    {"id": "eurgbp", "name": "EURGBP", "tv": "OANDA:EURGBP", "unit": "fx"},
+    {"id": "eurjpy", "name": "EURJPY", "tv": "OANDA:EURJPY", "unit": "fx"},
+    {"id": "gbpjpy", "name": "GBPJPY", "tv": "OANDA:GBPJPY", "unit": "fx"},
+]
+
+BULL = "surge rally soar jump gain gains record inflow approval bullish breakout buy dovish haven easing cuts rebound climbs rises rise".split()
+BEAR = "crash plunge drop fall slump sell outflow bearish fear dump warning collapse decline slips hawkish pressure retreat".split()
+KEYS = ("gold", "xau", "dollar", "fed", "inflation", "treasury", "yield", "nasdaq", "s&p", "stocks", "wall street")
+
+
+def get_json(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read().decode())
+
+
+def get_text(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read().decode("utf-8", "ignore")
+
+
+def fmt_price(v):
+    return f"{v:,.5f}" if abs(v) < 10 else f"{v:,.3f}" if abs(v) < 1000 else f"{v:,.2f}"
+
+
+def now_iso():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def fetch_market(m):
+    suffixes = [("15m", "|15"), ("1h", "|60"), ("4h", "|240")]
+    fields = ["close", "change", "high", "low", "volume"]
+    for _, s in suffixes:
+        fields += [f"RSI{s}", f"EMA9{s}", f"EMA21{s}", f"MACD.macd{s}",
+                   f"MACD.signal{s}", f"ATR{s}", f"Recommend.All{s}"]
+    url = ("https://scanner.tradingview.com/symbol?symbol="
+           + urllib.parse.quote(m["tv"]) + "&fields=" + urllib.parse.quote(",".join(fields)))
+    d = get_json(url)
+    price = float(d["close"])
+    reads = []
+    for label, s in suffixes:
+        e9, e21, r = float(d[f"EMA9{s}"]), float(d[f"EMA21{s}"]), float(d[f"RSI{s}"])
+        mh = float(d[f"MACD.macd{s}"]) - float(d[f"MACD.signal{s}"])
+        score = (30 if e9 > e21 else -30) + (15 if price > e21 else -15)
+        score += max(-20, min(20, (r - 50) * 0.8))
+        if r > 75: score -= 15
+        if r < 25: score += 15
+        score += 20 if mh > 0 else -20
+        rec = d.get(f"Recommend.All{s}")
+        if rec is not None:
+            score = score * 0.8 + float(rec) * 20
+        reads.append({"label": label, "ema9": e9, "ema21": e21, "rsi": round(r, 1),
+                      "macd_hist": mh, "score": round(score, 1), "atr": float(d[f"ATR{s}"])})
+    composite = round(reads[0]["score"] * 0.25 + reads[1]["score"] * 0.4 + reads[2]["score"] * 0.35, 1)
+    aligned = sum(1 for r in reads if (r["score"] > 0) == (composite > 0) and abs(r["score"]) >= 20)
+    return {**m, "price": price, "change_pct": float(d.get("change") or 0),
+            "day_high": float(d.get("high") or price), "day_low": float(d.get("low") or price),
+            "reads": reads, "score": composite, "aligned": aligned,
+            "atr1h": reads[1]["atr"]}
+
+
+def scan_news(limit=20):
+    feeds = ["https://www.investing.com/rss/news_11.rss", "https://www.fxstreet.com/rss/news"]
+    items, total = [], 0
+    for url in feeds:
+        try:
+            root = ET.fromstring(get_text(url))
+            for it in root.iter("item"):
+                title = (it.findtext("title") or "").strip()
+                if not title or not any(k in title.lower() for k in KEYS):
+                    continue
+                words = re.findall(r"[a-z]+", title.lower())
+                s = sum(w in BULL for w in words) - sum(w in BEAR for w in words)
+                total += s
+                items.append({"title": title, "score": s,
+                              "tag": "Bullish" if s > 0 else "Bearish" if s < 0 else "Neutral"})
+        except Exception as e:
+            print(f"  (news feed skipped: {e})", file=sys.stderr)
+    return items[:limit], total
+
+
+def load_state():
+    if os.path.exists(STATE):
+        s = json.load(open(STATE))
+        for k, v in [("orders",0),("scans",{}),("setups_scanned",0),
+                     ("skeptic_vetoes",0),("price_history",{}),("closed_pnl",[])]:
+            s.setdefault(k, v)
+        return s
+    return {"balance": START_BALANCE, "open": [], "closed": 0, "wins": 0,
+            "equity": [{"t": now_iso(), "v": START_BALANCE}],
+            "trades_today": {}, "log": [], "orders": 0, "scans": {},
+            "setups_scanned": 0, "skeptic_vetoes": 0, "price_history": {},
+            "closed_pnl": []}
+
+
+def save_state(s):
+    json.dump(s, open(STATE, "w"), indent=2)
+
+
+def grade(score):
+    a = abs(score)
+    return "A+" if a >= 75 else "A" if a >= 65 else "B" if a >= 45 else "C"
+
+
+def agent_votes(mk, news_score, state, today):
+    """Six agents. Each returns vote LONG/SHORT/NO, confidence 0-100, reason."""
+    direction = "LONG" if mk["score"] > 0 else "SHORT"
+    sign = 1 if direction == "LONG" else -1
+    r15, r1, r4 = mk["reads"]
+    votes = []
+
+    # SCAN — multi-timeframe trend alignment
+    conf = min(100, abs(mk["score"]))
+    votes.append({"agent": "SCAN", "role": "Trend scanner",
+                  "vote": direction if mk["aligned"] >= 2 and abs(mk["score"]) >= 45 else "NO",
+                  "conf": round(conf), "reason": f"{mk['aligned']}/3 TF aligned, score {mk['score']:+.0f} (15m {r15['score']:+.0f} / 1h {r1['score']:+.0f} / 4h {r4['score']:+.0f})"})
+
+    # FUND — news sentiment + day momentum (labelled, simple)
+    fund_score = news_score * 8 + mk["change_pct"] * 10
+    votes.append({"agent": "FUND", "role": "News / macro",
+                  "vote": direction if fund_score * sign > 0 else "NO" if abs(fund_score) < 5 else ("SHORT" if direction == "LONG" else "LONG"),
+                  "conf": round(min(100, abs(fund_score) * 2)),
+                  "reason": f"Headline sentiment {news_score:+d}, day {mk['change_pct']:+.2f}%"})
+
+    # BOOK — liquidity proxy: position in day range + ATR% (NOT a real order book)
+    rng = max(mk["day_high"] - mk["day_low"], 1e-9)
+    pos = (mk["price"] - mk["day_low"]) / rng          # 0 = day low, 1 = day high
+    atr_pct = mk["atr1h"] / mk["price"] * 100
+    room = (1 - pos) if direction == "LONG" else pos   # room to run in trade direction
+    votes.append({"agent": "BOOK", "role": "Liquidity proxy",
+                  "vote": direction if room >= 0.25 else "NO",
+                  "conf": round(room * 100),
+                  "reason": f"Price at {pos*100:.0f}% of day range, ATR {atr_pct:.2f}% (proxy, no order-book feed)"})
+
+    # SKEPTIC — veto extremes / countertrend / dead volatility
+    veto, why = False, "No red flag"
+    if direction == "LONG" and r1["rsi"] > 75: veto, why = True, f"1h RSI {r1['rsi']:.0f} overbought"
+    if direction == "SHORT" and r1["rsi"] < 25: veto, why = True, f"1h RSI {r1['rsi']:.0f} oversold"
+    if mk["aligned"] < 2: veto, why = True, "Timeframes disagree"
+    if atr_pct < 0.03: veto, why = True, "Volatility too low to reach TP"
+    votes.append({"agent": "SKEPTIC", "role": "Risk critic",
+                  "vote": "VETO" if veto else direction, "conf": 90 if veto else 60,
+                  "reason": why})
+
+    # SIZER — portfolio risk gate
+    day_loss = sum(t.get("pnl", 0) for t in state.get("closed_today", []))
+    ok = (len(state["open"]) < MAX_OPEN
+          and state["trades_today"].get(today, 0) < MAX_TRADES_DAY
+          and day_loss > -state["balance"] * MAX_DAILY_LOSS_PCT
+          and not any(p["market"] == mk["id"] for p in state["open"]))
+    votes.append({"agent": "SIZER", "role": "Position sizing",
+                  "vote": direction if ok else "NO", "conf": 100 if ok else 0,
+                  "reason": (f"1% risk = ${state['balance']*RISK_PCT:.2f}, {len(state['open'])}/{MAX_OPEN} open, "
+                             f"{state['trades_today'].get(today,0)}/{MAX_TRADES_DAY} trades today") if ok
+                            else "Risk gate closed (open/day/daily-loss limit)"})
+
+    # UNLOAD — exit plan quality
+    rr = TP_ATR / SL_ATR
+    votes.append({"agent": "UNLOAD", "role": "Exit planner",
+                  "vote": direction if rr >= 1.5 else "NO", "conf": 80,
+                  "reason": f"SL {SL_ATR}xATR, TP {TP_ATR}xATR = {rr:.2f}R, breakeven at +1R, {SLICES} slices"})
+
+    agree = sum(1 for v in votes if v["vote"] == direction)
+    vetoed = any(v["vote"] == "VETO" for v in votes)
+    decision = direction if (agree >= 4 and abs(mk["score"]) >= GRADE_A and not vetoed
+                             and votes[4]["vote"] == direction) else "NO TRADE"
+    return votes, agree, decision
+
+
+def manage_positions(state, markets):
+    by_id = {m["id"]: m for m in markets}
+    still = []
+    for p in state["open"]:
+        mk = by_id.get(p["market"])
+        if not mk:
+            still.append(p); continue
+        price = mk["price"]
+        p["now"] = price
+        sign = 1 if p["side"] == "LONG" else -1
+        p["r_now"] = round(sign * (price - p["entry"]) / max(abs(p["entry"] - p["sl"]), 1e-9), 2)
+        # breakeven at +1R
+        if p["r_now"] >= 1 and not p.get("be"):
+            p["sl"] = p["entry"]; p["be"] = True
+            state["log"].append({"t": now_iso(), "msg": f"{p['name']} {p['side']} +1R — stop moved to breakeven"})
+        hit_tp = price >= p["tp"] if p["side"] == "LONG" else price <= p["tp"]
+        hit_sl = price <= p["sl"] if p["side"] == "LONG" else price >= p["sl"]
+        if hit_tp or hit_sl:
+            exit_p = p["tp"] if hit_tp else p["sl"]
+            pnl = sign * (exit_p - p["entry"]) * p["qty"]
+            state["balance"] = round(state["balance"] + pnl, 2)
+            state["closed"] += 1
+            state["wins"] += 1 if pnl > 0 else 0
+            state.setdefault("closed_today", []).append({"pnl": round(pnl, 2), "t": now_iso()})
+            state["closed_pnl"].append({"pnl": round(pnl, 2), "t": now_iso(), "name": p["name"]})
+            state["equity"].append({"t": now_iso(), "v": state["balance"]})
+            state["log"].append({"t": now_iso(), "msg": f"CLOSED {p['name']} {p['side']} @ {fmt_price(exit_p)} PnL ${pnl:+.2f} ({'TP' if hit_tp else 'SL/BE'}) balance ${state['balance']:.2f}"})
+            with open(LOG, "a", newline="") as f:
+                csv.writer(f).writerow([now_iso(), p["name"], p["side"], p["entry"], exit_p, round(pnl, 2), state["balance"]])
+        else:
+            still.append(p)
+    state["open"] = still
+
+
+def open_paper(state, mk, decision, agree, today):
+    price, atr = mk["price"], mk["atr1h"]
+    sign = 1 if decision == "LONG" else -1
+    sl = price - sign * SL_ATR * atr
+    tp = price + sign * TP_ATR * atr
+    risk = round(state["balance"] * RISK_PCT, 2)
+    qty = risk / max(abs(price - sl), 1e-9)
+    pos = {"market": mk["id"], "name": mk["name"], "side": decision,
+           "entry": round(price, 5), "sl": round(sl, 5), "tp": round(tp, 5),
+           "qty": round(qty, 6), "risk_usd": risk, "score": mk["score"],
+           "grade": grade(mk["score"]), "votes": f"{agree}/6",
+           "slices": [{"n": i + 1, "price": round(price, 5), "qty": round(qty / SLICES, 6),
+                       "risk": round(risk / SLICES, 4)} for i in range(SLICES)],
+           "opened_at": now_iso(), "now": price, "r_now": 0.0, "be": False}
+    state["open"].append(pos)
+    state["trades_today"][today] = state["trades_today"].get(today, 0) + 1
+    state["orders"] += SLICES
+    for i in range(SLICES):
+        state["log"].append({"t": now_iso(), "kind": "ORDER",
+            "msg": f"${mk['name']} {'buy' if decision=='LONG' else 'sell'} slice {i+1}/{SLICES}",
+            "amt": round(risk / SLICES, 2)})
+    state["log"].append({"t": now_iso(), "kind": "OPEN",
+        "msg": f"OPENED {mk['name']} {decision} @ {fmt_price(price)} Grade {pos['grade']} votes {agree}/6 SL {fmt_price(sl)} TP {fmt_price(tp)} risk ${risk:.2f} in {SLICES} slices"})
+    return pos
+
+
+def scan():
+    state = load_state()
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    # reset closed_today on new day
+    state["closed_today"] = [c for c in state.get("closed_today", []) if c["t"][:10] == today]
+    markets, errors = [], []
+    for m in MARKETS:
+        try:
+            try:
+                markets.append(fetch_market(m))
+            except Exception:
+                time.sleep(2)
+                markets.append(fetch_market(m))
+            time.sleep(0.25)
+        except Exception as e:
+            errors.append(f"{m['name']}: {e}")
+    news, news_score = scan_news()
+    if markets:
+        manage_positions(state, markets)
+    state["scans"][today] = state["scans"].get(today, 0) + 1
+    desk_markets = []
+    for mk in markets:
+        state["setups_scanned"] += 1
+        hist = state["price_history"].setdefault(mk["id"], [])
+        hist.append({"t": now_iso(), "p": mk["price"]})
+        state["price_history"][mk["id"]] = hist[-120:]
+        votes, agree, decision = agent_votes(mk, news_score, state, today)
+        if any(v["vote"] == "VETO" for v in votes):
+            state["skeptic_vetoes"] += 1
+        opened = None
+        if decision in ("LONG", "SHORT"):
+            opened = open_paper(state, mk, decision, agree, today)
+        desk_markets.append({**{k: mk[k] for k in ("id", "name", "price", "change_pct",
+                                                   "day_high", "day_low", "score", "aligned", "atr1h", "reads")},
+                             "grade": grade(mk["score"]), "votes": votes,
+                             "agree": agree, "decision": decision,
+                             "opened": bool(opened)})
+        state["log"].append({"t": now_iso(), "kind": "SCAN", "msg": f"{mk['name']} {fmt_price(mk['price'])} score {mk['score']:+.0f} Grade {grade(mk['score'])} votes {agree}/6 -> {decision}"})
+    state["log"] = state["log"][-400:]
+    save_state(state)
+    desk = {"generated_at": now_iso(), "paper": True, "balance": state["balance"],
+            "start_balance": START_BALANCE, "open": state["open"],
+            "closed": state["closed"], "wins": state["wins"],
+            "equity": state["equity"][-80:], "markets": desk_markets,
+            "news": news[:8], "news_score": news_score,
+            "log": state["log"][-40:], "errors": errors,
+            "orders": state["orders"], "loop": state["scans"].get(today, 1),
+            "setups_scanned": state["setups_scanned"],
+            "skeptic_vetoes": state["skeptic_vetoes"],
+            "price_history": state["price_history"],
+            "closed_pnl": state["closed_pnl"],
+            "rules": {"risk_pct": RISK_PCT, "grade_a": GRADE_A, "max_open": MAX_OPEN,
+                      "max_trades_day": MAX_TRADES_DAY, "slices": SLICES}}
+    json.dump(desk, open(DESK, "w"), indent=2)
+    from dashboard import write_dashboard
+    write_dashboard(desk, DASH)
+    for mk in desk_markets:
+        print(f"{mk['name']}: {fmt_price(mk['price'])} ({mk['change_pct']:+.2f}%) score {mk['score']:+.0f} "
+              f"Grade {mk['grade']} votes {mk['agree']}/6 -> {mk['decision']}")
+    print(f"Paper balance ${state['balance']:.2f} | open {len(state['open'])} | "
+          f"closed {state['closed']} wins {state['wins']}")
+    print(f"Dashboard: {DASH}")
+    return desk
+
+
+def status():
+    s = load_state()
+    print(f"Paper balance ${s['balance']:.2f} (start ${START_BALANCE:.0f})")
+    print(f"Open: {len(s['open'])}  Closed: {s['closed']}  Wins: {s['wins']}")
+    for p in s["open"]:
+        print(f"  {p['name']} {p['side']} @ {p['entry']:,.2f} SL {p['sl']:,.2f} TP {p['tp']:,.2f} votes {p['votes']}")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["scan", "status", "watch"])
+    ap.add_argument("--interval", type=int, default=900)
+    a = ap.parse_args()
+    if a.cmd == "scan":
+        scan()
+    elif a.cmd == "status":
+        status()
+    else:
+        while True:
+            try:
+                scan()
+            except Exception as e:
+                print(f"scan failed: {e}", file=sys.stderr)
+            time.sleep(a.interval)

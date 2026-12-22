@@ -1,0 +1,2055 @@
+{
+  "balance": 100.0,
+  "open": [
+    {
+      "market": "gold",
+      "name": "GOLD",
+      "side": "SHORT",
+      "entry": 3593.43,
+      "sl": 3613.03333,
+      "tp": 3560.75778,
+      "qty": 0.051012,
+      "risk_usd": 1.0,
+      "score": -72.0,
+      "grade": "A",
+      "votes": "5/6",
+      "slices": [
+        {
+          "n": 1,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 2,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 3,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 4,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 5,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 6,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 7,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 8,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 9,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 10,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 11,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 12,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 13,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 14,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 15,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 16,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 17,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 18,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 19,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 20,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 21,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 22,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 23,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 24,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 25,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 26,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 27,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 28,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 29,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 30,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 31,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 32,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 33,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 34,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 35,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 36,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 37,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 38,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 39,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 40,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 41,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 42,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 43,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 44,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 45,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 46,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 47,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 48,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 49,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 50,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 51,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 52,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 53,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 54,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 55,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 56,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 57,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 58,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 59,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 60,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 61,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 62,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 63,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 64,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 65,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 66,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 67,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 68,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 69,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 70,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 71,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 72,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 73,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 74,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 75,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 76,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 77,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 78,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 79,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 80,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 81,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 82,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 83,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 84,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 85,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 86,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 87,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 88,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 89,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 90,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 91,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 92,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 93,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 94,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 95,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 96,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 97,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 98,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 99,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 100,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 101,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 102,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 103,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 104,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 105,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 106,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 107,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 108,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 109,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 110,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 111,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        },
+        {
+          "n": 112,
+          "price": 3593.43,
+          "qty": 0.000455,
+          "risk": 0.01
+        }
+      ],
+      "opened_at": "2026-12-22T07:05:02+00:00",
+      "now": 3597.615,
+      "r_now": -0.21,
+      "be": false
+    }
+  ],
+  "closed": 0,
+  "wins": 0,
+  "equity": [
+    {
+      "t": "2026-12-21T19:24:32+00:00",
+      "v": 100.0
+    }
+  ],
+  "trades_today": {
+    "2026-12-22": 1
+  },
+  "log": [
+    {
+      "t": "2026-12-21T19:24:35+00:00",
+      "msg": "Gold $3,618.35 score -62 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:24:35+00:00",
+      "msg": "US100 $27,812.35 score +20 Grade C votes 3/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:24:35+00:00",
+      "msg": "S&P 500 $7,334.66 score +60 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD $3,620.08 score -59 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "US100 $27,808.45 score +19 Grade C votes 3/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "SPX $7,337.05 score +61 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "NVDA $140.45 score +30 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "TSLA $393.83 score +45 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "AAPL $341.29 score +40 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "MSFT $458.74 score +28 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "AMZN $268.69 score +62 Grade B votes 6/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "META $722.00 score +38 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "GOOGL $288.67 score +49 Grade B votes 6/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "AMD $498.31 score +28 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "MU $792.73 score -8 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "AVGO $393.35 score +47 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "PLTR $207.77 score +54 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T19:58:45+00:00",
+      "kind": "SCAN",
+      "msg": "EWZ $30.18 score +48 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,616.18 score -62 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,815.25 score +31 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,341.97 score +62 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06972 score -17 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.679 score +19 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.64900 score +43 Grade C votes 3/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43760 score -61 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86638 score -28 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53667 score +40 Grade C votes 3/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83748 score +45 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 172.952 score -4 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:33+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 206.520 score -44 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,615.89 score -62 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,812.85 score +30 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,341.74 score +62 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06972 score -17 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27736 score -54 Grade B votes 6/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.679 score +20 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.64900 score +43 Grade C votes 3/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43763 score -61 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86638 score -28 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53667 score +40 Grade C votes 3/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83748 score +45 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 172.952 score -2 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-21T20:49:50+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 206.520 score -44 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 1/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 2/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 3/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 4/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 5/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 6/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 7/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 8/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 9/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 10/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 11/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 12/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 13/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 14/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 15/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 16/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 17/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 18/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 19/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 20/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 21/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 22/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 23/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 24/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 25/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 26/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 27/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 28/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 29/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 30/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 31/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 32/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 33/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 34/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 35/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 36/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 37/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 38/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 39/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 40/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 41/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 42/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 43/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 44/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 45/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 46/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 47/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 48/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 49/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 50/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 51/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 52/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 53/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 54/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 55/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 56/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 57/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 58/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 59/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 60/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 61/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 62/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 63/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 64/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 65/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 66/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 67/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 68/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 69/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 70/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 71/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 72/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 73/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 74/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 75/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 76/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 77/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 78/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 79/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 80/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 81/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 82/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 83/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 84/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 85/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 86/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 87/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 88/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 89/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 90/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 91/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 92/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 93/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 94/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 95/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 96/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 97/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 98/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 99/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 100/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 101/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 102/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 103/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 104/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 105/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 106/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 107/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 108/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 109/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 110/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 111/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "ORDER",
+      "msg": "$GOLD sell slice 112/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "OPEN",
+      "msg": "OPENED GOLD SHORT @ 3,593.43 Grade A votes 5/6 SL 3,613.03 TP 3,560.76 risk $1.00 in 112 slices"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,593.43 score -72 Grade A votes 5/6 -> SHORT"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,662.30 score -33 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,349.16 score +58 Grade B votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06837 score -54 Grade B votes 6/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27506 score -57 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.547 score -62 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.64868 score +48 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43750 score -28 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86662 score -2 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53643 score +27 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83788 score +42 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 172.592 score -56 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:05:02+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 205.979 score -60 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,597.61 score -70 Grade A votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,652.60 score -34 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,349.16 score +58 Grade B votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06860 score -43 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27526 score -56 Grade B votes 6/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.524 score -65 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.64874 score +51 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43770 score -26 Grade C votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86673 score +1 Grade C votes 3/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53634 score +12 Grade C votes 4/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83794 score +54 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 172.616 score -55 Grade B votes 5/6 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-22T07:12:09+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 205.980 score -58 Grade B votes 5/6 -> NO TRADE"
+    }
+  ],
+  "closed_today": [],
+  "orders": 112,
+  "scans": {
+    "2026-12-21": 3,
+    "2026-12-22": 2
+  },
+  "setups_scanned": 66,
+  "skeptic_vetoes": 7,
+  "price_history": {
+    "gold": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 3620.08
+      },
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 3616.185
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 3615.885
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 3593.43
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 3597.615
+      }
+    ],
+    "us100": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 27808.45
+      }
+    ],
+    "spx": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 7337.05
+      },
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 7341.97
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 7341.74
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 7349.16
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 7349.16
+      }
+    ],
+    "nvda": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 140.45
+      }
+    ],
+    "tsla": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 393.83
+      }
+    ],
+    "aapl": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 341.2874
+      }
+    ],
+    "msft": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 458.74
+      }
+    ],
+    "amzn": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 268.695
+      }
+    ],
+    "meta": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 722.0
+      }
+    ],
+    "googl": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 288.67
+      }
+    ],
+    "amd": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 498.315
+      }
+    ],
+    "mu": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 792.73
+      }
+    ],
+    "avgo": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 393.35
+      }
+    ],
+    "pltr": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 207.77
+      }
+    ],
+    "ewz": [
+      {
+        "t": "2026-12-21T19:58:45+00:00",
+        "p": 30.185
+      }
+    ],
+    "nasdaq": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 27815.25
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 27812.85
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 27662.3
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 27652.6
+      }
+    ],
+    "eurusd": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 1.06972
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 1.06972
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 1.06837
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 1.0686
+      }
+    ],
+    "usdjpy": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 161.679
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 161.679
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 161.547
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 161.524
+      }
+    ],
+    "audusd": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 0.649
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 0.649
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 0.64868
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 0.64874
+      }
+    ],
+    "usdcad": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 1.4376
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 1.43763
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 1.4375
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 1.4377
+      }
+    ],
+    "usdchf": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 0.86638
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 0.86638
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 0.86662
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 0.86673
+      }
+    ],
+    "nzdusd": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 0.53667
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 0.53667
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 0.53643
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 0.53634
+      }
+    ],
+    "eurgbp": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 0.83748
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 0.83748
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 0.83788
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 0.83794
+      }
+    ],
+    "eurjpy": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 172.952
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 172.952
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 172.592
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 172.616
+      }
+    ],
+    "gbpjpy": [
+      {
+        "t": "2026-12-21T20:49:33+00:00",
+        "p": 206.52
+      },
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 206.52
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 205.979
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 205.98
+      }
+    ],
+    "gbpusd": [
+      {
+        "t": "2026-12-21T20:49:50+00:00",
+        "p": 1.27736
+      },
+      {
+        "t": "2026-12-22T07:05:02+00:00",
+        "p": 1.27506
+      },
+      {
+        "t": "2026-12-22T07:12:09+00:00",
+        "p": 1.27526
+      }
+    ]
+  },
+  "closed_pnl": []
+}
