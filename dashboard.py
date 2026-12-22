@@ -1058,8 +1058,9 @@ function renderNews(){
       '</b><br><small class="news-cd' + hot + '">' + cd + '</small></span>' +
       '<span class="news-cur">🇺🇸 ' + esc(e.country) + '</span>' +
       '<span class="news-event">' + dots + ' ' + esc(e.title) + '</span>' +
-      '<span class="news-vals num">' + actHtml + ' <span class="dim">· ' +
-      esc(e.forecast || '—') + ' · ' + esc(e.previous || '—') + '</span></span></div>';
+      '<span class="news-vals num"><small class="dim">Actual</small> ' + actHtml +
+      ' <span class="dim">· <small>Forecast</small> ' + esc(e.forecast || '—') +
+      ' · <small>Previous</small> ' + esc(e.previous || '—') + '</span></span></div>';
   }).join('');
 }
 function showNewsPopup(slot, mins, key){
