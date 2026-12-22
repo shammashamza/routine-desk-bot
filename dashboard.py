@@ -355,22 +355,53 @@ display:flex;align-items:center;justify-content:center;margin-bottom:6px}
 .log-row b{width:52px;flex:none;color:#12211b;font-size:11px}
 .log-row .grow{flex:1;min-width:0;overflow-wrap:anywhere}
 footer{font-size:11px;color:#5c7a6e;padding:12px 4px;line-height:1.65}
+/* economic news (same section as Market Monitor) */
+.news-panel{height:auto}
+.news-panel h3{font-size:15px;letter-spacing:0;color:#12211b;text-transform:none;align-items:center}
+.news-panel h3 .live{font-size:10px;letter-spacing:1.8px}
+.news-head,.news-row2{display:grid;grid-template-columns:62px 64px minmax(0,1fr) auto;
+grid-template-areas:"time cur event vals";gap:8px;align-items:center;padding:8px 4px;
+border-bottom:1px solid #eef4f0}
+.news-head{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#7a948a;font-weight:800}
+.news-row2{padding:10px 4px;font-size:13px}
+.news-time{grid-area:time}.news-cur{grid-area:cur;white-space:nowrap}
+.news-event{grid-area:event;min-width:0;overflow-wrap:anywhere}
+.news-vals{grid-area:vals;text-align:right;white-space:nowrap}
+.news-cd{color:#7a948a;font-size:11px}
+.news-cd.hot{color:#e5484d;font-weight:800}
+.news-note{font-size:11.5px;color:#7a948a;line-height:1.6;margin:9px 0 0}
+.news-empty{color:#7a948a;font-size:13px;padding:8px 4px;margin:0}
+@media(max-width:640px){
+ .news-head,.news-row2{grid-template-columns:52px 52px minmax(0,1fr);
+ grid-template-areas:"time cur event" ". . vals";gap:6px}
+ .news-head .news-vals{display:none}
+ .news-vals{text-align:left;white-space:normal}
+}
 /* alert popup */
-#alert-bg{position:fixed;inset:0;background:rgba(8,30,22,.55);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
-#alert-card{background:#fff;border-radius:18px;max-width:430px;width:100%;padding:22px;
+#alert-bg,#news-bg{position:fixed;inset:0;background:rgba(8,30,22,.55);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#alert-card,#news-card{background:#fff;border-radius:18px;max-width:430px;width:100%;padding:22px;
 box-shadow:0 24px 60px rgba(0,0,0,.35);border-top:8px solid #0a9d5c;animation:pop .35s ease}
 @keyframes pop{from{transform:scale(.88);opacity:0}to{transform:scale(1);opacity:1}}
-#alert-card h2{margin:0 0 4px;font-size:24px}
-#alert-card .sub{color:#7a948a;font-size:12px;margin-bottom:12px}
+#alert-card h2,#news-card h2{margin:0 0 4px;font-size:24px}
+#alert-card .sub,#news-card .sub{color:#7a948a;font-size:12px;margin-bottom:12px}
 .alert-row{border:1px solid #dcebe2;border-radius:12px;padding:12px;margin-bottom:9px;background:#f4faf6;
 width:100%;text-align:left;cursor:pointer}
 .alert-row .t{font-size:19px;font-weight:900}
 .alert-row .d{font-size:12.5px;color:#33514a;line-height:1.65}
 .gradeA{background:#0a9d5c;color:#fff;padding:2px 9px;border-radius:7px;font-size:12px;vertical-align:2px}
-#alert-card .btns{display:flex;gap:9px;margin-top:6px}
-#alert-card .btns button{border:0;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer;font-size:14px}
+#alert-card .btns,#news-card .btns{display:flex;gap:9px;margin-top:6px}
+#alert-card .btns button,#news-card .btns button{border:0;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer;font-size:14px}
 #alert-ok{background:#0a9d5c;color:#fff;flex:1}
 #alert-notify{background:#e6f2ec;color:#0a7d4c}
+#news-bg{z-index:98}
+#news-card{border-top-color:#e5484d}
+#news-ok{background:#e5484d;color:#fff;flex:1}
+.news-pop-row{border:1px solid #f3d2d4;border-radius:12px;padding:12px;margin-bottom:9px;background:#fdf3f3}
+.news-pop-row .t{font-size:18px;font-weight:900;line-height:1.3}
+.news-pop-row .d{font-size:12.5px;color:#33514a;margin-top:3px}
+.news-kv{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;
+border-bottom:1px solid #eef4f0}
+.news-warn{font-size:12.5px;color:#5c7a6e;line-height:1.6}
 /* tablet */
 @media(max-width:1180px){.grid{grid-template-columns:260px minmax(0,1fr) 280px}}
 /* phone: Space order */
@@ -392,7 +423,7 @@ width:100%;text-align:left;cursor:pointer}
  .tiles{grid-template-columns:repeat(3,1fr)}
  .agent-foot{grid-template-columns:repeat(3,1fr)}
  .pos-nums{grid-template-columns:repeat(2,1fr)}
- #alert-card{padding:17px}#alert-card h2{font-size:20px}
+ #alert-card,#news-card{padding:17px}#alert-card h2,#news-card h2{font-size:20px}
  .log-row{gap:8px}.log-row b{width:44px}
 }
 </style></head><body><div class="wrap">
@@ -421,6 +452,14 @@ width:100%;text-align:left;cursor:pointer}
 </header>
 <div class="status">Last scan <span class="tz-time num" data-t="__GENERATED__">__SCAN_HM__</span>
 <span id="scan-tz">Qatar</span><span id="scan-age"></span> · Hosted desk · Paper only</div>
+
+<section class="panel section news-panel"><h3>🗞️ Today's news — 🔴 high &amp; 🟠 medium impact
+<span class="live">LIVE</span></h3>
+<div id="newsEvents">Loading economic calendar…</div>
+<p class="news-note">Source: ForexFactory. Only 🔴 red-folder (high) and 🟠 orange-folder (medium)
+USD events are shown. Pop-ups with sound &amp; vibration fire 30, 15 and 5 minutes before each
+🔴 red-folder release while the desk is open. Avoid opening new trades right before these releases.</p>
+</section>
 
 <div class="grid">
   <section class="panel dark a-vortex"><h3>THE VORTEX <span class="live">LIVE</span></h3>
@@ -480,6 +519,17 @@ width:100%;text-align:left;cursor:pointer}
 A new A, or an upgrade to A+, will.</div>
 </div></div>
 
+<div id="news-bg"><div id="news-card" role="alertdialog" aria-label="High-impact news alert">
+<h2>🗞️ HIGH-IMPACT NEWS</h2>
+<div class="sub">Routine Desk · paper only</div>
+<div id="news-pop-list"></div>
+<div class="news-kv"><span>⏰ Starts in</span><b id="news-pop-mins"></b></div>
+<div class="news-kv"><span>🕐 Time</span><b id="news-pop-time"></b></div>
+<p class="news-warn">Expect sharp Gold, Nasdaq and forex moves and wider spreads. Consider waiting
+until after the release before opening new trades, or move stops to breakeven.</p>
+<div class="btns"><button id="news-ok" type="button">Got it</button></div>
+</div></div>
+
 <footer>Generated <span class="tz-time" data-t="__GENERATED__" data-full="1">__GENERATED__</span> ·
 Universe: Gold, Nasdaq (US100), S&amp;P 500 + forex EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD, USDCHF,
 NZDUSD, EURGBP, EURJPY, GBPJPY (TradingView scanner) + RSS headlines. Paper only: $100 start, 1% risk,
@@ -536,7 +586,7 @@ function clock(){
     if (el.dataset.t) el.textContent = fmtT(new Date(el.dataset.t), true);
   });
 }
-tzSel.addEventListener('change', () => { TZ = tzSel.value; store.set('routine-tz', TZ); clock(); });
+tzSel.addEventListener('change', () => { TZ = tzSel.value; store.set('routine-tz', TZ); clock(); renderNews(); });
 clock(); setInterval(clock, 1000);
 
 /* ---------- selection ---------- */
@@ -879,12 +929,14 @@ $('alert-list').addEventListener('click', e => {
   if (!row) return;
   alertBg.style.display = 'none';
   select(row.dataset.alertSelect, true);
+  flushPendingNews();
 });
 $('alert-ok').addEventListener('click', () => {
   const seen = dismissed();
   DATA.alerts.forEach(s => { if (!seen.includes(s.key)) seen.push(s.key); });
   store.set('routine-alert-dismissed', JSON.stringify(seen.slice(-60)));
   alertBg.style.display = 'none';
+  flushPendingNews();
 });
 $('alert-notify').addEventListener('click', () => {
   if (window.Notification) Notification.requestPermission().then(p => {
@@ -898,5 +950,124 @@ $('bell').addEventListener('click', () => {
 });
 if (!DATA.alerts.length) $('bell-badge').style.display = 'none';
 showAlerts(false);
+
+/* ---------- economic news (same section as Market Monitor) ---------- */
+let NEWS = [];
+let pendingNews = null;
+function dayKeyInTZ(date){
+  const opts = {year:'numeric', month:'2-digit', day:'2-digit'};
+  if (TZ !== 'local') opts.timeZone = TZ;
+  const parts = new Intl.DateTimeFormat('en-CA', opts).formatToParts(date);
+  const get = t => (parts.find(p => p.type === t) || {}).value || '';
+  return get('year') + '-' + get('month') + '-' + get('day');
+}
+async function loadNews(){
+  const src = 'https://nfs.faireconomy.media/ff_calendar_thisweek.json';
+  let data = null;
+  for (const url of ['https://shammashamza.github.io/market-monitor-bots/news.json?v=' +
+        Math.floor(Date.now() / 60e3),
+        'https://api.allorigins.win/raw?url=' + encodeURIComponent(src), src]){
+    try { const r = await fetch(url); if (r.ok){ data = await r.json(); break; } } catch(e){}
+  }
+  const el = $('newsEvents');
+  if (!Array.isArray(data)){
+    if (el) el.innerHTML = '<p class="news-empty">Calendar feed unavailable right now — ' +
+      'check the ForexFactory calendar before trading around releases.</p>';
+    return;
+  }
+  const now = Date.now();
+  NEWS = data.filter(e => (e.impact === 'High' || e.impact === 'Medium') &&
+        e.country === 'USD' && new Date(e.date).getTime() > now - 86400e3)
+      .sort((a, b) => new Date(a.date) - new Date(b.date));
+  renderNews(); checkNewsPopup();
+}
+function numVal(v){
+  if (v == null || v === '') return NaN;
+  return parseFloat(String(v).replace(/,/g, ''));
+}
+function renderNews(){
+  const el = $('newsEvents'); if (!el) return;
+  const now = Date.now(), today = dayKeyInTZ(new Date(now));
+  const upcoming = NEWS.filter(e => dayKeyInTZ(new Date(e.date)) === today);
+  if (!upcoming.length){
+    el.innerHTML = '<p class="news-empty">No 🔴/🟠 USD news today. ' +
+      'Quiet day for Gold &amp; Nasdaq.</p>';
+    return;
+  }
+  const head = '<div class="news-head"><span class="news-time">Time</span>' +
+    '<span class="news-cur">Cur.</span><span class="news-event">Event</span>' +
+    '<span class="news-vals">Actual · Forecast · Prev.</span></div>';
+  el.innerHTML = head + upcoming.map(e => {
+    const t = new Date(e.date), mins = Math.round((t - now) / 60000);
+    const cd = mins < 0 ? '✅ released'
+      : mins < 60 ? 'in ' + mins + ' min'
+      : 'in ' + Math.floor(mins / 60) + 'h ' + (mins % 60) + 'm';
+    const dots = e.impact === 'High'
+      ? '<span style="color:#e5484d">●●●</span>'
+      : '<span style="color:#f76b15">●●</span><span style="opacity:.25">●</span>';
+    const hot = (mins >= 0 && mins <= 30 && e.impact === 'High') ? ' hot' : '';
+    const act = numVal(e.actual), fc = numVal(e.forecast);
+    const actHtml = (e.actual == null || e.actual === '')
+      ? '<b class="dim">—</b>'
+      : '<b' + (!isNaN(act) && !isNaN(fc)
+          ? ' style="color:' + (act >= fc ? '#0a9d5c' : '#e5484d') + '"' : '') + '>' +
+        esc(e.actual) + '</b>';
+    return '<div class="news-row2"><span class="news-time"><b class="num">' + fmtT(t) +
+      '</b><br><small class="news-cd' + hot + '">' + cd + '</small></span>' +
+      '<span class="news-cur">🇺🇸 ' + esc(e.country) + '</span>' +
+      '<span class="news-event">' + dots + ' ' + esc(e.title) + '</span>' +
+      '<span class="news-vals num">' + actHtml + ' <span class="dim">· ' +
+      esc(e.forecast || '—') + ' · ' + esc(e.previous || '—') + '</span></span></div>';
+  }).join('');
+}
+function showNewsPopup(slot, mins, key){
+  /* Grade A popup takes precedence: queue news until it is dismissed */
+  if (alertBg.style.display === 'flex'){ pendingNews = {slot, mins, key}; return; }
+  if (key) store.set(key, '1');
+  $('news-pop-list').innerHTML = slot.events.map(x =>
+    '<div class="news-pop-row"><div class="t">' + esc(x.title) + ' (USD)</div>' +
+    '<div class="d">Forecast ' + esc(x.forecast || '—') + ' · Previous ' +
+    esc(x.previous || '—') + '</div></div>').join('');
+  $('news-pop-mins').textContent = mins + ' minutes';
+  $('news-pop-time').textContent = fmtT(new Date(slot.date)) + ' ' + tzLabel();
+  $('news-bg').style.display = 'flex';
+  if (navigator.vibrate) navigator.vibrate([200,90,200,90,320]);
+  beep(true);
+  if (window.Notification && Notification.permission === 'granted'){
+    new Notification('🗞️ High-impact news in ' + mins + ' min',
+      {body: slot.events.map(x => x.title).join(', ') + ' (USD)'});
+  }
+}
+function flushPendingNews(){
+  if (!pendingNews) return;
+  const p = pendingNews; pendingNews = null;
+  showNewsPopup(p.slot, p.mins, p.key);
+}
+function checkNewsPopup(){
+  const now = Date.now();
+  /* group red-folder events by release time: ONE pop-up per stage per slot */
+  const slots = {};
+  for (const e of NEWS){
+    if (e.impact !== 'High') continue;
+    (slots[e.date] = slots[e.date] || []).push(e);
+  }
+  for (const date of Object.keys(slots)){
+    const mins = Math.round((new Date(date).getTime() - now) / 60000);
+    const stage = mins > 15 && mins <= 30 ? 30
+                : mins > 5 && mins <= 15 ? 15
+                : mins > 0 && mins <= 5 ? 5 : 0;
+    if (!stage) continue;
+    const key = 'routine-news-' + stage + '-' + date;
+    if (store.get(key)) continue;
+    showNewsPopup({date: date, events: slots[date]}, mins, key);
+    return;
+  }
+}
+$('news-ok').addEventListener('click', () => {
+  $('news-bg').style.display = 'none';
+  setTimeout(checkNewsPopup, 300); /* next slot, if one is also due */
+});
+loadNews();
+setInterval(loadNews, 60000);
 </script></body></html>
 """
