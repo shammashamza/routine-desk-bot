@@ -3,10 +3,11 @@
 Routine Desk — separate PAPER bot for Shammas, inspired by the Grok Bot
 "Routine Desk" video, built honestly:
 
-  * 7 agents vote on every setup: SCAN, FUND, BOOK, SKEPTIC, SIZER, UNLOAD, TIME MACHINE
+  * 13 agents vote on every setup: SCAN, FUND, BOOK, SKEPTIC, SIZER, UNLOAD,
+    TIME MACHINE, STRUCTURE, REGIME, JOURNAL, CORRELATION, CANDLE, SPREAD
   * Markets: Gold (OANDA:XAUUSD), US100 (FOREXCOM:NAS100), S&P 500 (SP:SPX)
     via TradingView scanner public data (same feed as Market Monitor)
-  * A paper trade opens ONLY if >=5/7 agents agree on direction,
+  * A paper trade opens ONLY if >=9/13 agents agree on direction,
     composite |score| >= 65 (Grade A/A+), SKEPTIC does not veto and
     SIZER approves. Otherwise: NO TRADE.
   * Paper only: $100 start, 1% risk/trade, max 2 open, max 2 trades/day,
@@ -83,10 +84,11 @@ def now_iso():
 
 def fetch_market(m):
     suffixes = [("15m", "|15"), ("1h", "|60"), ("4h", "|240")]
-    fields = ["close", "change", "high", "low", "volume"]
+    fields = ["close", "change", "high", "low", "volume", "bid", "ask", "ADX|60"]
     for _, s in suffixes:
         fields += [f"RSI{s}", f"EMA9{s}", f"EMA21{s}", f"MACD.macd{s}",
-                   f"MACD.signal{s}", f"ATR{s}", f"Recommend.All{s}"]
+                   f"MACD.signal{s}", f"ATR{s}", f"Recommend.All{s}",
+                   f"open{s}", f"high{s}", f"low{s}", f"close{s}"]
     url = ("https://scanner.tradingview.com/symbol?symbol="
            + urllib.parse.quote(m["tv"]) + "&fields=" + urllib.parse.quote(",".join(fields)))
     d = get_json(url)
@@ -104,13 +106,18 @@ def fetch_market(m):
         if rec is not None:
             score = score * 0.8 + float(rec) * 20
         reads.append({"label": label, "ema9": e9, "ema21": e21, "rsi": round(r, 1),
-                      "macd_hist": mh, "score": round(score, 1), "atr": float(d[f"ATR{s}"])})
+                      "macd_hist": mh, "score": round(score, 1), "atr": float(d[f"ATR{s}"]),
+                      "open": float(d.get(f"open{s}") or price),
+                      "high": float(d.get(f"high{s}") or price),
+                      "low": float(d.get(f"low{s}") or price),
+                      "close": float(d.get(f"close{s}") or price)})
     composite = round(reads[0]["score"] * 0.25 + reads[1]["score"] * 0.4 + reads[2]["score"] * 0.35, 1)
     aligned = sum(1 for r in reads if (r["score"] > 0) == (composite > 0) and abs(r["score"]) >= 20)
     return {**m, "price": price, "change_pct": float(d.get("change") or 0),
             "day_high": float(d.get("high") or price), "day_low": float(d.get("low") or price),
             "reads": reads, "score": composite, "aligned": aligned,
-            "atr1h": reads[1]["atr"]}
+            "atr1h": reads[1]["atr"], "adx1h": float(d.get("ADX|60") or 0),
+            "bid": float(d.get("bid") or 0), "ask": float(d.get("ask") or 0)}
 
 
 def scan_news(limit=20):
@@ -156,8 +163,8 @@ def grade(score):
     return "A+" if a >= 75 else "A" if a >= 65 else "B" if a >= 45 else "C"
 
 
-def agent_votes(mk, news_score, state, today):
-    """Six agents. Each returns vote LONG/SHORT/NO, confidence 0-100, reason."""
+def agent_votes(mk, news_score, state, today, ctx=None):
+    """Thirteen agents. Each returns vote LONG/SHORT/NO, confidence 0-100, reason."""
     direction = "LONG" if mk["score"] > 0 else "SHORT"
     sign = 1 if direction == "LONG" else -1
     r15, r1, r4 = mk["reads"]
@@ -224,9 +231,103 @@ def agent_votes(mk, news_score, state, today):
                   "reason": (f"2,000 sims x 20 trades: median ${tm['median']:.2f}, "
                              f"10th ${tm['p10']:.2f}, 90th ${tm['p90']:.2f}, EV {tm['ev_r']:+.2f}R/trade")})
 
+    ctx = ctx or {}
+    now_utc = datetime.now(timezone.utc)
+    hour = now_utc.hour + now_utc.minute / 60
+
+    # STRUCTURE — SMC proxy from scanner OHLC: liquidity sweep of day range +
+    # reclaim of 15m EMA21 + 15m momentum (BOS proxy). Labelled proxy: the
+    # scanner feed has no tick/swing history, so this is not full SMC.
+    swept = pos <= 0.18 if direction == "LONG" else pos >= 0.82
+    reclaim = (mk["price"] > r15["ema21"]) if direction == "LONG" else (mk["price"] < r15["ema21"])
+    bos = r15["score"] * sign >= 20
+    s_pts = sum([swept, reclaim, bos])
+    votes.append({"agent": "STRUCTURE", "role": "SMC sweep/FVG/BOS proxy",
+                  "vote": direction if s_pts >= 2 else "NO",
+                  "conf": round(s_pts / 3 * 100),
+                  "reason": (f"{'Liquidity swept at day ' + ('low' if direction=='LONG' else 'high') if swept else 'No day-range sweep'}, "
+                             f"{'EMA21 reclaimed' if reclaim else 'no EMA21 reclaim'}, "
+                             f"{'15m BOS momentum' if bos else 'no 15m BOS'} (scanner proxy)")})
+
+    # REGIME + SESSION — ADX trend strength + London/NY killzones.
+    # Weekend = veto. No economic-calendar feed is connected, so red-folder
+    # blackout is NOT claimed; session timing is the honest part.
+    adx = mk.get("adx1h", 0)
+    killzone = (7 <= hour < 10.5) or (12.5 <= hour < 16)
+    session = "London killzone" if 7 <= hour < 10.5 else "New York killzone" if 12.5 <= hour < 16 \
+        else "London/NY overlap" if 10.5 <= hour < 12.5 else "off-session"
+    weekend = now_utc.weekday() >= 5
+    regime_vote = "VETO" if weekend else direction if (adx >= 20 and killzone) or adx >= 28 else "NO"
+    votes.append({"agent": "REGIME", "role": "Trend regime + session",
+                  "vote": regime_vote, "conf": round(min(100, adx * 2.5)),
+                  "reason": (f"Weekend — markets closed/thin" if weekend else
+                             f"ADX(1h) {adx:.0f} ({'trending' if adx>=25 else 'weak trend' if adx>=18 else 'chop'}), {session} {hour:.1f}h UTC")})
+
+    # JOURNAL — learns from the desk's own closed paper trades per market.
+    hist = [c for c in state.get("closed_pnl", []) if c.get("name") == mk["name"]]
+    if len(hist) >= 3:
+        exp = sum(c["pnl"] for c in hist) / len(hist)
+        wr = sum(1 for c in hist if c["pnl"] > 0) / len(hist) * 100
+        j_vote = direction if exp > 0 else "NO"
+        j_reason = f"{mk['name']} paper record: {len(hist)} closed, {wr:.0f}% win, expectancy ${exp:+.2f}/trade"
+        j_conf = round(min(100, 40 + abs(exp) * 40))
+    else:
+        j_vote, j_conf = "NO", 30
+        j_reason = f"Learning: only {len(hist)} closed {mk['name']} paper trades (needs 3+ to vote yes)"
+    votes.append({"agent": "JOURNAL", "role": "Learns from own results",
+                  "vote": j_vote, "conf": j_conf, "reason": j_reason})
+
+    # CORRELATION / DXY — dollar alignment + duplicate USD exposure veto.
+    usd_long = {"USDJPY", "USDCAD", "USDCHF"}      # LONG = long USD
+    usd_short = {"GOLD", "EURUSD", "GBPUSD", "AUDUSD", "NZDUSD"}  # LONG = short USD
+    def usd_exposure(name, side):
+        if name in usd_long: return 1 if side == "LONG" else -1
+        if name in usd_short: return -1 if side == "LONG" else 1
+        return 0
+    my_exp = usd_exposure(mk["name"], direction)
+    dup = any(usd_exposure(p["name"], p["side"]) == my_exp and my_exp != 0
+              for p in state["open"] if p["market"] != mk["id"])
+    dxy = ctx.get("dxy_change")
+    if dup:
+        c_vote, c_reason = "VETO", "Duplicate USD exposure — an open position is already the same dollar bet"
+    elif dxy is None or my_exp == 0:
+        c_vote, c_reason = direction, "No duplicate USD exposure (DXY feed unavailable)" if dxy is None else "No direct USD exposure"
+    else:
+        aligned_dxy = (dxy > 0) == (my_exp > 0)
+        c_vote = direction if aligned_dxy or abs(dxy) < 0.1 else "NO"
+        c_reason = f"DXY {dxy:+.2f}% today — {'supports' if aligned_dxy else 'against'} this USD direction"
+    votes.append({"agent": "CORRELATION", "role": "DXY + exposure check",
+                  "vote": c_vote, "conf": 85 if dup else 60, "reason": c_reason})
+
+    # CANDLE — 15m confirmation: body strength + rejection wick.
+    c15 = r15
+    crange = max(c15["high"] - c15["low"], 1e-9)
+    body = (c15["close"] - c15["open"]) / crange * sign   # +1 = full body in direction
+    wick = ((min(c15["open"], c15["close"]) - c15["low"]) / crange if direction == "LONG"
+            else (c15["high"] - max(c15["open"], c15["close"])) / crange)
+    candle_ok = body >= 0.35 or (wick >= 0.45 and body > -0.1)
+    votes.append({"agent": "CANDLE", "role": "15m candle confirmation",
+                  "vote": direction if candle_ok else "NO",
+                  "conf": round(max(0, min(100, (body + wick) * 70))),
+                  "reason": (f"15m body {body*100:.0f}% in direction, rejection wick {wick*100:.0f}%"
+                             + (" — confirmed" if candle_ok else " — no confirmation yet"))})
+
+    # SPREAD / COST — bid/ask vs ATR when the feed provides it, else session proxy.
+    if mk.get("bid") and mk.get("ask") and mk["ask"] > mk["bid"]:
+        spread_atr = (mk["ask"] - mk["bid"]) / max(mk["atr1h"], 1e-9) * 100
+        sp_ok = spread_atr <= 12
+        sp_reason = f"Spread {spread_atr:.1f}% of 1h ATR ({'acceptable' if sp_ok else 'too wide — cost eats edge'})"
+        sp_conf = round(max(0, 100 - spread_atr * 5))
+    else:
+        sp_ok = killzone or 7 <= hour < 16
+        sp_reason = f"No bid/ask in feed — session liquidity proxy: {session}"
+        sp_conf = 55 if sp_ok else 25
+    votes.append({"agent": "SPREAD", "role": "Cost / liquidity check",
+                  "vote": direction if sp_ok else "NO", "conf": sp_conf, "reason": sp_reason})
+
     agree = sum(1 for v in votes if v["vote"] == direction)
     vetoed = any(v["vote"] == "VETO" for v in votes)
-    decision = direction if (agree >= 5 and abs(mk["score"]) >= GRADE_A and not vetoed
+    decision = direction if (agree >= 9 and abs(mk["score"]) >= GRADE_A and not vetoed
                              and votes[4]["vote"] == direction) else "NO TRADE"
     return votes, agree, decision
 
@@ -302,7 +403,7 @@ def open_paper(state, mk, decision, agree, today):
     pos = {"market": mk["id"], "name": mk["name"], "side": decision,
            "entry": round(price, 5), "sl": round(sl, 5), "tp": round(tp, 5),
            "qty": round(qty, 6), "risk_usd": risk, "score": mk["score"],
-           "grade": grade(mk["score"]), "votes": f"{agree}/7",
+           "grade": grade(mk["score"]), "votes": f"{agree}/13",
            "slices": [{"n": i + 1, "price": round(price, 5), "qty": round(qty / SLICES, 6),
                        "risk": round(risk / SLICES, 4)} for i in range(SLICES)],
            "opened_at": now_iso(), "now": price, "r_now": 0.0, "be": False}
@@ -314,7 +415,7 @@ def open_paper(state, mk, decision, agree, today):
             "msg": f"${mk['name']} {'buy' if decision=='LONG' else 'sell'} slice {i+1}/{SLICES}",
             "amt": round(risk / SLICES, 2)})
     state["log"].append({"t": now_iso(), "kind": "OPEN",
-        "msg": f"OPENED {mk['name']} {decision} @ {fmt_price(price)} Grade {pos['grade']} votes {agree}/7 SL {fmt_price(sl)} TP {fmt_price(tp)} risk ${risk:.2f} in {SLICES} slices"})
+        "msg": f"OPENED {mk['name']} {decision} @ {fmt_price(price)} Grade {pos['grade']} votes {agree}/13 SL {fmt_price(sl)} TP {fmt_price(tp)} risk ${risk:.2f} in {SLICES} slices"})
     return pos
 
 
@@ -335,6 +436,14 @@ def scan():
         except Exception as e:
             errors.append(f"{m['name']}: {e}")
     news, news_score = scan_news()
+    ctx = {}
+    try:
+        dxy = get_json("https://scanner.tradingview.com/symbol?symbol="
+                       + urllib.parse.quote("TVC:DXY") + "&fields="
+                       + urllib.parse.quote("close,change"))
+        ctx["dxy_change"] = float(dxy.get("change") or 0)
+    except Exception as e:
+        print(f"  (DXY feed skipped: {e})", file=sys.stderr)
     if markets:
         manage_positions(state, markets)
     state["scans"][today] = state["scans"].get(today, 0) + 1
@@ -344,7 +453,7 @@ def scan():
         hist = state["price_history"].setdefault(mk["id"], [])
         hist.append({"t": now_iso(), "p": mk["price"]})
         state["price_history"][mk["id"]] = hist[-120:]
-        votes, agree, decision = agent_votes(mk, news_score, state, today)
+        votes, agree, decision = agent_votes(mk, news_score, state, today, ctx)
         if any(v["vote"] == "VETO" for v in votes):
             state["skeptic_vetoes"] += 1
         opened = None
@@ -355,7 +464,7 @@ def scan():
                              "grade": grade(mk["score"]), "votes": votes, "tm": mk.get("tm"),
                              "agree": agree, "decision": decision,
                              "opened": bool(opened)})
-        state["log"].append({"t": now_iso(), "kind": "SCAN", "msg": f"{mk['name']} {fmt_price(mk['price'])} score {mk['score']:+.0f} Grade {grade(mk['score'])} votes {agree}/7 -> {decision}"})
+        state["log"].append({"t": now_iso(), "kind": "SCAN", "msg": f"{mk['name']} {fmt_price(mk['price'])} score {mk['score']:+.0f} Grade {grade(mk['score'])} votes {agree}/13 -> {decision}"})
     state["log"] = state["log"][-400:]
     save_state(state)
     desk = {"generated_at": now_iso(), "paper": True, "balance": state["balance"],
@@ -376,7 +485,7 @@ def scan():
     write_dashboard(desk, DASH)
     for mk in desk_markets:
         print(f"{mk['name']}: {fmt_price(mk['price'])} ({mk['change_pct']:+.2f}%) score {mk['score']:+.0f} "
-              f"Grade {mk['grade']} votes {mk['agree']}/7 -> {mk['decision']}")
+              f"Grade {mk['grade']} votes {mk['agree']}/13 -> {mk['decision']}")
     print(f"Paper balance ${state['balance']:.2f} | open {len(state['open'])} | "
           f"closed {state['closed']} wins {state['wins']}")
     print(f"Dashboard: {DASH}")

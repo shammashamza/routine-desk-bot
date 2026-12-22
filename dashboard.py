@@ -9,7 +9,9 @@ import html, json
 from datetime import datetime, timezone, timedelta
 
 AGENT_COLORS = {"SCAN": "#2456e6", "FUND": "#7b3fe4", "BOOK": "#0a9d7a",
-                "SKEPTIC": "#e63b4e", "SIZER": "#e67e22", "UNLOAD": "#16a34a", "TIME MACHINE": "#0891b2"}
+                "SKEPTIC": "#e63b4e", "SIZER": "#e67e22", "UNLOAD": "#16a34a", "TIME MACHINE": "#0891b2",
+                "STRUCTURE": "#b45309", "REGIME": "#0f766e", "JOURNAL": "#9333ea",
+                "CORRELATION": "#0369a1", "CANDLE": "#db2777", "SPREAD": "#65a30d"}
 
 
 def esc(x):
@@ -63,7 +65,7 @@ def write_dashboard(desk, path):
               <span class="aname" style="color:{col}">{esc(v['agent'])}<small>{esc(v['reason'][:64])}</small></span>
               <span class="abar"><i style="width:{v['conf']}%;background:{col}"></i></span>
               <span class="pill {'yes' if is_yes else 'veto' if pill=='VETO' else ''}">{pill}</span></div>"""
-    yes_pct = round(yes / 7 * 100) if best else 0
+    yes_pct = round(yes / 13 * 100) if best else 0
     in_trade = "IN TRADE" if desk["open"] else "WAITING"
 
     # ---- heatmap: ticker x (15m,1h,4h score, RSI dev, MACD sign, day chg) ----
@@ -177,14 +179,14 @@ border:1px solid #bcd8c9;border-radius:16px;padding:10px 16px;flex-wrap:wrap}}
 .chips .sim{{background:#fdeeda;color:#b96a00}}.chips .x{{background:#0a9d5c;color:#fff}}
 .chips .w{{color:#0a7d4c}}.chips .l{{background:#fde3e7;color:#c62f45}}.chips .utc{{background:#101613;color:#fff}}
 .grid{{display:grid;grid-template-columns:300px minmax(0,1fr) 300px;gap:10px;margin-top:10px;
-grid-template-areas:"radar agents chart" "build vortex heat" "equity vortex tape";
+grid-template-areas:"vortex agents chart" "build radar heat" "equity radar tape";
 align-items:stretch}}
 .grid>.panel{{height:100%;min-width:0}}
 .a-radar{{grid-area:radar}}.a-agents{{grid-area:agents}}.a-chart{{grid-area:chart}}
 .a-build{{grid-area:build}}.a-vortex{{grid-area:vortex}}.a-heat{{grid-area:heat}}
 .a-equity{{grid-area:equity}}.a-tape{{grid-area:tape}}
-.a-vortex{{display:flex;flex-direction:column}}
-.a-vortex canvas{{flex:1;object-fit:contain}}
+.a-vortex,.a-radar{{display:flex;flex-direction:column}}
+.a-vortex canvas,.a-radar canvas{{flex:1;object-fit:contain;width:100%}}
 .panel{{background:#fff;border:1px solid #c9dfd2;border-radius:14px;padding:11px 13px;position:relative}}
 .panel h3{{margin:0 0 8px;font-size:10px;letter-spacing:1.8px;color:#7a948a;font-weight:800;display:flex;justify-content:space-between}}
 .live{{color:#0a9d5c}}.live:before{{content:'● ';font-size:8px}}
@@ -261,7 +263,7 @@ html,body{{overflow-x:hidden}}
 /* small tablet / large phone: single column, centre desk first */
 @media(max-width:980px){{
  .grid{{grid-template-columns:minmax(0,1fr);
-  grid-template-areas:"agents" "vortex" "radar" "chart" "build" "heat" "tape" "equity"}}
+  grid-template-areas:"agents" "radar" "vortex" "chart" "build" "heat" "tape" "equity"}}
  .wallet{{grid-template-columns:1fr}}
  .tm-grid{{grid-template-columns:1fr}}
  header{{gap:10px}}.head-r{{margin-left:0;text-align:left}}
@@ -323,7 +325,7 @@ html,body{{overflow-x:hidden}}
     <section class="panel a-equity"><h3>EQUITY <span class="live">SIM</span></h3>
       <div class="eq-big">{money(bal)}</div><div class="eq-x">{mult:.2f}x from {money(start)} paper start</div>
       {spark(eq,260,86)}</section>
-    <section class="panel a-agents"><h3>AGENT ROOM · 7 VOTES PER SLICE <span class="live">LIVE</span></h3>
+    <section class="panel a-agents"><h3>AGENT ROOM · 13 VOTES PER SLICE <span class="live">LIVE</span></h3>
       {agent_rows}
       <div class="afoot"><span>SKEPTIC VETOES <b>{desk.get('skeptic_vetoes',0)}</b></span>
       <span>SETUPS SCANNED <b>{desk.get('setups_scanned',0):,}</b></span>
@@ -377,7 +379,7 @@ html,body{{overflow-x:hidden}}
 </div></div>
 
 <footer>Generated <span class="tz-time" data-t="{esc(desk['generated_at'])}" data-full="1">{esc(desk['generated_at'])}</span> · Universe: Gold, Nasdaq (US100), S&P 500 + forex EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD, USDCHF, NZDUSD, EURGBP, EURJPY, GBPJPY
-(TradingView scanner) + RSS headlines. Paper only: $100 start, 1% risk, Grade A/A+ + 5/7 votes + no Skeptic veto, max 2 open / 2 per day.
+(TradingView scanner) + RSS headlines. Paper only: $100 start, 1% risk, Grade A/A+ + 9/13 votes + no veto, max 2 open / 2 per day.
 BOOK is a labelled liquidity proxy, not a real order book. Simulated/paper results do not guarantee profit.</footer>
 </div>
 <script>
@@ -451,8 +453,8 @@ const trade=FLOW.decision!=='NO TRADE';
 const nodes=[
  {{x:30,y:70,w:200,h:86,t:'MARKET DATA',c:'#2456e6',l:[FLOW.markets+' markets · Gold/Nasdaq/SPX/FX','TradingView 15m · 1h · 4h','focus '+FLOW.focus+' score '+(FLOW.score>=0?'+':'')+FLOW.score]}},
  {{x:30,y:196,w:200,h:86,t:'NEWS / FUND',c:'#7b3fe4',l:['RSS headlines','sentiment '+(FLOW.news>=0?'+':'')+FLOW.news,'feeds FUND agent']}},
- {{x:330,y:130,w:220,h:96,t:'AGENT ROOM',c:'#0a9d7a',l:['SCAN · FUND · BOOK','SKEPTIC · SIZER · UNLOAD · ⏳',FLOW.agree+'/7 YES on '+FLOW.focus]}},
- {{x:650,y:130,w:220,h:96,t:'DECISION GATE',c:trade?'#0a9d5c':'#e67e22',l:['Grade A/A+ · 5/7 votes','Skeptic no veto','→ '+FLOW.decision+' (Grade '+FLOW.grade+')']}},
+ {{x:330,y:130,w:220,h:96,t:'AGENT ROOM',c:'#0a9d7a',l:['SCAN · FUND · BOOK','13 AGENTS VOTING',FLOW.agree+'/13 YES on '+FLOW.focus]}},
+ {{x:650,y:130,w:220,h:96,t:'DECISION GATE',c:trade?'#0a9d5c':'#e67e22',l:['Grade A/A+ · 9/13 votes','Skeptic no veto','→ '+FLOW.decision+' (Grade '+FLOW.grade+')']}},
  {{x:970,y:130,w:220,h:96,t:'POSITION BUILD',c:trade?'#0a9d5c':'#9db8ac',l:[FLOW.slices+' micro-slices','1% risk · SL 1.5xATR','TP 2.5xATR · BE +1R']}},
  {{x:1240,y:130,w:190,h:96,t:'WALLET + LOG',c:'#101613',l:['$'+FLOW.balance.toFixed(2)+' paper',FLOW.open+' open · '+FLOW.closed+' closed',FLOW.orders+' slice orders']}}];
 const links=[[0,2],[1,2],[2,3],[3,4],[4,5]];
@@ -503,14 +505,14 @@ function showAlerts(force){{const seen=dismissed();
   '<div class="alert-row"><div class="t"><span class="gradeA">Grade '+s.grade+'</span> '+s.name+
   ' <span style="color:'+(s.dir==='LONG'?'#0a7d4c':'#c62f45')+'">'+s.dir+'</span></div>'+
   '<div class="d">Price '+s.price+' ('+(s.change>=0?'+':'')+s.change+'%) · score '+(s.score>=0?'+':'')+s.score+
-  ' · agents '+s.agree+'/7 YES<br>'+(s.entry?('Paper trade OPEN @ '+s.entry+' · SL '+s.sl+' · TP '+s.tp):'Decision: '+s.decision)+'</div></div>').join('');
+  ' · agents '+s.agree+'/13 YES<br>'+(s.entry?('Paper trade OPEN @ '+s.entry+' · SL '+s.sl+' · TP '+s.tp):'Decision: '+s.decision)+'</div></div>').join('');
  document.getElementById('alert-tz').textContent=tzLabel();
  alertBg.style.display='flex';
  if(navigator.vibrate)navigator.vibrate([200,90,200,90,320]);
  beep(fresh.some(s=>s.grade==='A+'));
  if(window.Notification&&Notification.permission==='granted'){{
   fresh.forEach(s=>new Notification('Grade '+s.grade+' '+s.name+' '+s.dir,
-   {{body:'Score '+(s.score>=0?'+':'')+s.score+' · '+s.agree+'/7 agents · paper only'}}));}}
+   {{body:'Score '+(s.score>=0?'+':'')+s.score+' · '+s.agree+'/13 agents · paper only'}}));}}
  return true;}}
 document.getElementById('alert-ok').addEventListener('click',function(){{
  const seen=dismissed();A_SETUPS.forEach(s=>{{if(!seen.includes(s.key))seen.push(s.key);}});
