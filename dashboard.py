@@ -431,6 +431,20 @@ border-bottom:1px solid #eef4f0}
  #alert-card,#news-card{padding:17px}#alert-card h2,#news-card h2{font-size:20px}
  .log-row{gap:8px}.log-row b{width:44px}
 }
+
+/* night mode */
+#night-btn{border:1px solid #cfe3d8;border-radius:8px;padding:6px 10px;font-size:14px;background:#fff;cursor:pointer}
+body.night{background:#08110c;color:#e3f2e9}
+body.night header,body.night .panel:not(.dark){background:#101d15;border-color:#244233;color:#e3f2e9}
+body.night .panel h3,body.night .hstats small,body.night .logo span{color:#8fc7ab}
+body.night .status,body.night .agent-head .price,body.night #settings-pop label{color:#9db8ab}
+body.night #bell,body.night #settings-btn,body.night #night-btn{background:#16261c;border-color:#2c4a38;color:#e3f2e9}
+body.night #refresh{background:#173626;border-color:#2c4a38;color:#5ee0a0}
+body.night #settings-pop{background:#101d15;border-color:#244233;color:#e3f2e9}
+body.night #tz{background:#16261c;border-color:#2c4a38;color:#e3f2e9}
+body.night .tile,body.night .agent,body.night .pos,body.night .log-row,body.night .news-row,body.night .tape-row,body.night .flow-stage,body.night .wallet-card{background:#16261c!important;border-color:#244233!important;color:#e3f2e9}
+body.night .sub,body.night footer,body.night .news-note,body.night .muted{color:#9db8ab}
+body.night a{color:#5ee0a0}
 </style></head><body><div class="wrap">
 <header>
   <div class="logo"><div class="rmark">R</div>
@@ -444,6 +458,7 @@ border-bottom:1px solid #eef4f0}
   </div>
   <div class="head-r">
     <span id="clock" class="num">--:--:-- Qatar</span>
+    <button id="night-btn" type="button" title="Night mode" aria-label="Night mode">🌙</button>
     <span class="settings-wrap"><button id="settings-btn" type="button" title="Settings" aria-label="Settings" aria-expanded="false">⚙️</button>
     <span id="settings-pop"><label for="tz">TIME ZONE</label>
     <select id="tz" aria-label="Time zone">
@@ -1082,5 +1097,11 @@ if(!b||!p)return;
 b.addEventListener('click',function(e){e.stopPropagation();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o);});
 document.addEventListener('click',function(e){if(!p.contains(e.target)){p.classList.remove('open');b.setAttribute('aria-expanded','false');}});
 document.getElementById('tz').addEventListener('change',function(){p.classList.remove('open');b.setAttribute('aria-expanded','false');});})();
+
+(function(){var b=document.getElementById('night-btn');if(!b)return;
+function apply(on){document.body.classList.toggle('night',on);b.textContent=on?'\u2600\uFE0F':'\uD83C\uDF19';b.title=on?'Day mode':'Night mode';b.setAttribute('aria-label',b.title);}
+var saved=null;try{saved=localStorage.getItem('routine-night');}catch(e){}
+apply(saved==='1');
+b.addEventListener('click',function(){var on=!document.body.classList.contains('night');apply(on);try{localStorage.setItem('routine-night',on?'1':'0');}catch(e){}});})();
 </script></body></html>
 """
