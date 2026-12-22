@@ -21,14 +21,14 @@ border:1px solid #bcd8c9;border-radius:16px;padding:10px 16px;flex-wrap:wrap}
 .chips .sim{background:#fdeeda;color:#b96a00}.chips .x{background:#0a9d5c;color:#fff}
 .chips .w{color:#0a7d4c}.chips .l{background:#fde3e7;color:#c62f45}.chips .utc{background:#101613;color:#fff}
 .grid{display:grid;grid-template-columns:300px minmax(0,1fr) 300px;gap:10px;margin-top:10px;
-grid-template-areas:"radar agents chart" "build vortex heat" "equity vortex tape";
+grid-template-areas:"vortex agents chart" "build radar heat" "equity radar tape";
 align-items:stretch}
 .grid>.panel{height:100%;min-width:0}
 .a-radar{grid-area:radar}.a-agents{grid-area:agents}.a-chart{grid-area:chart}
 .a-build{grid-area:build}.a-vortex{grid-area:vortex}.a-heat{grid-area:heat}
 .a-equity{grid-area:equity}.a-tape{grid-area:tape}
-.a-vortex{display:flex;flex-direction:column}
-.a-vortex canvas{flex:1;object-fit:contain}
+.a-vortex,.a-radar{display:flex;flex-direction:column}
+.a-vortex canvas,.a-radar canvas{flex:1;object-fit:contain;width:100%}
 .panel{background:#fff;border:1px solid #c9dfd2;border-radius:14px;padding:11px 13px;position:relative}
 .panel h3{margin:0 0 8px;font-size:10px;letter-spacing:1.8px;color:#7a948a;font-weight:800;display:flex;justify-content:space-between}
 .live{color:#0a9d5c}.live:before{content:'● ';font-size:8px}
@@ -105,7 +105,7 @@ html,body{overflow-x:hidden}
 /* small tablet / large phone: single column, centre desk first */
 @media(max-width:980px){
  .grid{grid-template-columns:minmax(0,1fr);
-  grid-template-areas:"agents" "vortex" "radar" "chart" "build" "heat" "tape" "equity"}
+  grid-template-areas:"agents" "radar" "vortex" "chart" "build" "heat" "tape" "equity"}
  .wallet{grid-template-columns:1fr}
  .tm-grid{grid-template-columns:1fr}
  header{gap:10px}.head-r{margin-left:0;text-align:left}
@@ -144,13 +144,13 @@ html,body{overflow-x:hidden}
   <div class="logo"><div class="face"></div><div><b>Routine Bot</b><span>Routine Desk</span></div></div>
   <div class="routine">
     <div><small>ROUTINE</small><span class="bld">BUILDING GOLD</span></div>
-    <div><small>LOOP</small><b>#5/24</b></div>
+    <div><small>LOOP</small><b>#6/24</b></div>
     <div><small>ORDERS</small><b>224</b></div>
     <div><small>EQUITY</small><svg viewBox="0 0 90 26" style="width:100%;height:26px"><polyline points="0,22 90,22" fill="none" stroke="#0a9d5c" stroke-width="2.5"/></svg></div>
   </div>
   <div class="head-r"><div class="big">$100.00</div>
     <div class="chips"><span class="sim">SIM · PAPER</span><span class="x">1.00x</span>
-    <span class="w">0 W</span><span class="l">0 L</span><button id="bell" title="A/A+ alerts" style="margin-left:5px;border:1px solid #cfe3d8;border-radius:7px;padding:3px 8px;font-size:12px;background:#fff;cursor:pointer">🔔</button><span class="utc" id="clock">10:36 Qatar</span><select id="tz" aria-label="Time zone" style="margin-left:5px;border:1px solid #cfe3d8;border-radius:7px;padding:3px 6px;font-size:11px;font-weight:700;background:#fff;color:#12211b">
+    <span class="w">0 W</span><span class="l">0 L</span><button id="bell" title="A/A+ alerts" style="margin-left:5px;border:1px solid #cfe3d8;border-radius:7px;padding:3px 8px;font-size:12px;background:#fff;cursor:pointer">🔔</button><span class="utc" id="clock">10:41 Qatar</span><select id="tz" aria-label="Time zone" style="margin-left:5px;border:1px solid #cfe3d8;border-radius:7px;padding:3px 6px;font-size:11px;font-weight:700;background:#fff;color:#12211b">
 <option value="Asia/Qatar">🇶🇦 Qatar</option><option value="UTC">UTC</option>
 <option value="Europe/London">🇬🇧 London</option><option value="America/New_York">🇺🇸 New York</option>
 <option value="Asia/Dubai">🇦🇪 Dubai</option><option value="Asia/Karachi">🇵🇰 Karachi</option>
@@ -167,20 +167,20 @@ html,body{overflow-x:hidden}
     <section class="panel a-equity"><h3>EQUITY <span class="live">SIM</span></h3>
       <div class="eq-big">$100.00</div><div class="eq-x">1.00x from $100.00 paper start</div>
       <svg viewBox="0 0 260 86" style="width:100%;height:86px"><polyline points="0,82 260,82" fill="none" stroke="#0a9d5c" stroke-width="2.5"/></svg></section>
-    <section class="panel a-agents"><h3>AGENT ROOM · 7 VOTES PER SLICE <span class="live">LIVE</span></h3>
+    <section class="panel a-agents"><h3>AGENT ROOM · 13 VOTES PER SLICE <span class="live">LIVE</span></h3>
       <div class="agent">
               <span class="dot" style="background:#2456e6">S</span>
-              <span class="aname" style="color:#2456e6">SCAN<small>3/3 TF aligned, score -69 (15m -64 / 1h -69 / 4h -72)</small></span>
-              <span class="abar"><i style="width:69%;background:#2456e6"></i></span>
+              <span class="aname" style="color:#2456e6">SCAN<small>3/3 TF aligned, score -73 (15m -72 / 1h -72 / 4h -75)</small></span>
+              <span class="abar"><i style="width:73%;background:#2456e6"></i></span>
               <span class="pill yes">YES</span></div><div class="agent">
               <span class="dot" style="background:#7b3fe4">F</span>
-              <span class="aname" style="color:#7b3fe4">FUND<small>Headline sentiment -1, day -0.48%</small></span>
-              <span class="abar"><i style="width:26%;background:#7b3fe4"></i></span>
+              <span class="aname" style="color:#7b3fe4">FUND<small>Headline sentiment -1, day -0.67%</small></span>
+              <span class="abar"><i style="width:29%;background:#7b3fe4"></i></span>
               <span class="pill yes">YES</span></div><div class="agent">
               <span class="dot" style="background:#0a9d7a">B</span>
-              <span class="aname" style="color:#0a9d7a">BOOK<small>Price at 31% of day range, ATR 0.38% (proxy, no order-book feed)</small></span>
-              <span class="abar"><i style="width:31%;background:#0a9d7a"></i></span>
-              <span class="pill yes">YES</span></div><div class="agent">
+              <span class="aname" style="color:#0a9d7a">BOOK<small>Price at 15% of day range, ATR 0.38% (proxy, no order-book feed)</small></span>
+              <span class="abar"><i style="width:15%;background:#0a9d7a"></i></span>
+              <span class="pill ">—</span></div><div class="agent">
               <span class="dot" style="background:#e63b4e">S</span>
               <span class="aname" style="color:#e63b4e">SKEPTIC<small>No red flag</small></span>
               <span class="abar"><i style="width:60%;background:#e63b4e"></i></span>
@@ -195,31 +195,55 @@ html,body{overflow-x:hidden}
               <span class="pill yes">YES</span></div><div class="agent">
               <span class="dot" style="background:#0891b2">T</span>
               <span class="aname" style="color:#0891b2">TIME MACHINE<small>2,000 sims x 20 trades: median $106.69, 10th $98.52, 90th $115.5</small></span>
-              <span class="abar"><i style="width:87%;background:#0891b2"></i></span>
+              <span class="abar"><i style="width:90%;background:#0891b2"></i></span>
+              <span class="pill yes">YES</span></div><div class="agent">
+              <span class="dot" style="background:#b45309">S</span>
+              <span class="aname" style="color:#b45309">STRUCTURE<small>No day-range sweep, EMA21 reclaimed, 15m BOS momentum (scanner p</small></span>
+              <span class="abar"><i style="width:67%;background:#b45309"></i></span>
+              <span class="pill yes">YES</span></div><div class="agent">
+              <span class="dot" style="background:#0f766e">R</span>
+              <span class="aname" style="color:#0f766e">REGIME<small>ADX(1h) 30 (trending), London killzone 7.7h UTC</small></span>
+              <span class="abar"><i style="width:75%;background:#0f766e"></i></span>
+              <span class="pill yes">YES</span></div><div class="agent">
+              <span class="dot" style="background:#9333ea">J</span>
+              <span class="aname" style="color:#9333ea">JOURNAL<small>Learning: only 0 closed GOLD paper trades (needs 3+ to vote yes)</small></span>
+              <span class="abar"><i style="width:30%;background:#9333ea"></i></span>
+              <span class="pill ">—</span></div><div class="agent">
+              <span class="dot" style="background:#0369a1">C</span>
+              <span class="aname" style="color:#0369a1">CORRELATION<small>DXY +0.13% today — supports this USD direction</small></span>
+              <span class="abar"><i style="width:60%;background:#0369a1"></i></span>
+              <span class="pill yes">YES</span></div><div class="agent">
+              <span class="dot" style="background:#db2777">C</span>
+              <span class="aname" style="color:#db2777">CANDLE<small>15m body 40% in direction, rejection wick 58% — confirmed</small></span>
+              <span class="abar"><i style="width:69%;background:#db2777"></i></span>
+              <span class="pill yes">YES</span></div><div class="agent">
+              <span class="dot" style="background:#65a30d">S</span>
+              <span class="aname" style="color:#65a30d">SPREAD<small>Spread 0.9% of 1h ATR (acceptable)</small></span>
+              <span class="abar"><i style="width:95%;background:#65a30d"></i></span>
               <span class="pill yes">YES</span></div>
-      <div class="afoot"><span>SKEPTIC VETOES <b>15</b></span>
-      <span>SETUPS SCANNED <b>105</b></span>
-      <span><b>86%</b> YES · IN TRADE</span></div></section>
+      <div class="afoot"><span>SKEPTIC VETOES <b>22</b></span>
+      <span>SETUPS SCANNED <b>118</b></span>
+      <span><b>77%</b> YES · IN TRADE</span></div></section>
     <section class="panel a-vortex"><h3>THE VORTEX · 9,000 STRANDS <span class="live">LIVE</span></h3>
       <canvas id="vortex" width="900" height="760"></canvas>
       <div style="text-align:center;font-size:11px;color:#0a7d4c;font-weight:800;letter-spacing:1px">
       SHORT GOLD · $1.00 risk · paper · order 112/112</div></section>
     <section class="panel a-chart"><h3>$GOLD · CHART <span class="live">LIVE</span></h3>
-      <svg viewBox="0 0 260 110" style="width:100%;height:110px"><polyline points="0,6 37,21 74,22 111,106 149,90 186,83 223,92 260,75" fill="none" stroke="#2456e6" stroke-width="2.5"/></svg>
+      <svg viewBox="0 0 260 110" style="width:100%;height:110px"><polyline points="0,6 32,21 65,22 98,106 130,90 162,83 195,92 228,75 260,100" fill="none" stroke="#2456e6" stroke-width="2.5"/></svg>
       <div style="font-size:11px;color:#7a948a">our fills 112/112 ·
-      3,601.68 <span class="down-t">-0.48%</span></div></section>
-    <section class="panel a-heat"><h3>SETUP HEATMAP <span class="live">LIVE</span></h3><div class="hrow"><span>GOLD</span><div class="hcells"><i style="background:rgba(230,59,78,0.62315)" title="-64"></i><i style="background:rgba(230,59,78,0.6673499999999999)" title="-69"></i><i style="background:rgba(230,59,78,0.68945)" title="-72"></i><i style="background:rgba(230,59,78,0.1582)" title="-9"></i><i style="background:rgba(230,59,78,0.2976)" title="-26"></i><i style="background:rgba(230,59,78,0.3418)" title="-31"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.20270540010693255)" title="-14"></i><i style="background:rgba(230,59,78,0.66395)" title="-69"></i><i style="background:rgba(230,59,78,0.48876499999999995)" title="-48"></i></div></div><div class="hrow"><span>NASDAQ</span><div class="hcells"><i style="background:rgba(230,59,78,0.6834999999999999)" title="-71"></i><i style="background:rgba(230,59,78,0.6146499999999999)" title="-63"></i><i style="background:rgba(10,157,92,0.3367)" title="+30"></i><i style="background:rgba(230,59,78,0.4149)" title="-39"></i><i style="background:rgba(230,59,78,0.2653)" title="-22"></i><i style="background:rgba(10,157,92,0.2653)" title="+22"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.2826227144071718)" title="-24"></i><i style="background:rgba(230,59,78,0.35455)" title="-32"></i><i style="background:rgba(230,59,78,0.27218499999999995)" title="-23"></i></div></div><div class="hrow"><span>SPX500</span><div class="hcells"><i style="background:rgba(10,157,92,0.3894)" title="+36"></i><i style="background:rgba(10,157,92,0.6588499999999999)" title="+68"></i><i style="background:rgba(10,157,92,0.6189)" title="+63"></i><i style="background:rgba(10,157,92,0.3503000000000001)" title="+32"></i><i style="background:rgba(10,157,92,0.522)" title="+52"></i><i style="background:rgba(10,157,92,0.28740000000000004)" title="+24"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.24704696267666276)" title="+20"></i><i style="background:rgba(10,157,92,0.5772499999999999)" title="+58"></i><i style="background:rgba(10,157,92,0.428075)" title="+41"></i></div></div><div class="hrow"><span>EURUSD</span><div class="hcells"><i style="background:rgba(230,59,78,0.28485)" title="-24"></i><i style="background:rgba(230,59,78,0.60615)" title="-62"></i><i style="background:rgba(230,59,78,0.36900000000000005)" title="-34"></i><i style="background:rgba(230,59,78,0.14120000000000002)" title="-7"></i><i style="background:rgba(230,59,78,0.17859999999999993)" title="-12"></i><i style="background:rgba(230,59,78,0.22790000000000005)" title="-17"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.11122312782741806)" title="-4"></i><i style="background:rgba(230,59,78,0.44295000000000007)" title="-43"></i><i style="background:rgba(230,59,78,0.334065)" title="-30"></i></div></div><div class="hrow"><span>GBPUSD</span><div class="hcells"><i style="background:rgba(230,59,78,0.6418499999999999)" title="-66"></i><i style="background:rgba(230,59,78,0.6588499999999999)" title="-68"></i><i style="background:rgba(230,59,78,0.3894)" title="-36"></i><i style="background:rgba(230,59,78,0.24320000000000003)" title="-19"></i><i style="background:rgba(230,59,78,0.2857)" title="-24"></i><i style="background:rgba(230,59,78,0.2925)" title="-25"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.12372249972597862)" title="-5"></i><i style="background:rgba(230,59,78,0.5602499999999999)" title="-56"></i><i style="background:rgba(230,59,78,0.41617499999999996)" title="-40"></i></div></div><div class="hrow"><span>USDJPY</span><div class="hcells"><i style="background:rgba(230,59,78,0.6367499999999999)" title="-66"></i><i style="background:rgba(230,59,78,0.6095499999999999)" title="-62"></i><i style="background:rgba(230,59,78,0.5492)" title="-55"></i><i style="background:rgba(230,59,78,0.17690000000000006)" title="-11"></i><i style="background:rgba(230,59,78,0.17690000000000006)" title="-11"></i><i style="background:rgba(230,59,78,0.10720000000000002)" title="-3"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.09246141569599882)" title="-1"></i><i style="background:rgba(230,59,78,0.5951)" title="-61"></i><i style="background:rgba(230,59,78,0.44057)" title="-42"></i></div></div><div class="hrow"><span>AUDUSD</span><div class="hcells"><i style="background:rgba(10,157,92,0.62825)" title="+64"></i><i style="background:rgba(10,157,92,0.35795000000000005)" title="+33"></i><i style="background:rgba(10,157,92,0.607)" title="+62"></i><i style="background:rgba(10,157,92,0.17520000000000002)" title="+11"></i><i style="background:rgba(10,157,92,0.18029999999999996)" title="+12"></i><i style="background:rgba(10,157,92,0.23979999999999996)" title="+19"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.09217915138815826)" title="-1"></i><i style="background:rgba(10,157,92,0.5126499999999999)" title="+51"></i><i style="background:rgba(10,157,92,0.38285499999999995)" title="+36"></i></div></div><div class="hrow"><span>USDCAD</span><div class="hcells"><i style="background:rgba(10,157,92,0.6359)" title="+65"></i><i style="background:rgba(10,157,92,0.09445)" title="+2"></i><i style="background:rgba(230,59,78,0.56875)" title="-58"></i><i style="background:rgba(10,157,92,0.3299)" title="+29"></i><i style="background:rgba(230,59,78,0.11909999999999996)" title="-5"></i><i style="background:rgba(230,59,78,0.20240000000000002)" title="-14"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.09650003130935511)" title="+2"></i><i style="background:rgba(230,59,78,0.10635)" title="-3"></i><i style="background:rgba(230,59,78,0.098445)" title="-2"></i></div></div><div class="hrow"><span>USDCHF</span><div class="hcells"><i style="background:rgba(10,157,92,0.6137999999999999)" title="+63"></i><i style="background:rgba(10,157,92,0.15735)" title="+9"></i><i style="background:rgba(230,59,78,0.5186)" title="-52"></i><i style="background:rgba(10,157,92,0.2262)" title="+17"></i><i style="background:rgba(10,157,92,0.11059999999999995)" title="+4"></i><i style="background:rgba(230,59,78,0.09359999999999996)" title="-2"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.09884091433849246)" title="+2"></i><i style="background:rgba(10,157,92,0.09105)" title="+1"></i><i style="background:rgba(10,157,92,0.08773500000000001)" title="+1"></i></div></div><div class="hrow"><span>NZDUSD</span><div class="hcells"><i style="background:rgba(10,157,92,0.25425)" title="+20"></i><i style="background:rgba(230,59,78,0.5721499999999999)" title="-58"></i><i style="background:rgba(10,157,92,0.5203)" title="+52"></i><i style="background:rgba(230,59,78,0.14970000000000003)" title="-8"></i><i style="background:rgba(230,59,78,0.11909999999999996)" title="-5"></i><i style="background:rgba(10,157,92,0.1225)" title="+5"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.11514751899866243)" title="-4"></i><i style="background:rgba(10,157,92,0.08085)" title="+0"></i><i style="background:rgba(10,157,92,0.080595)" title="+0"></i></div></div><div class="hrow"><span>EURGBP</span><div class="hcells"><i style="background:rgba(10,157,92,0.6359)" title="+65"></i><i style="background:rgba(10,157,92,0.39705)" title="+37"></i><i style="background:rgba(10,157,92,0.64015)" title="+66"></i><i style="background:rgba(10,157,92,0.27209999999999995)" title="+23"></i><i style="background:rgba(10,157,92,0.24320000000000003)" title="+19"></i><i style="background:rgba(10,157,92,0.17690000000000006)" title="+11"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.0915679392593668)" title="+1"></i><i style="background:rgba(10,157,92,0.5415499999999999)" title="+54"></i><i style="background:rgba(10,157,92,0.403085)" title="+38"></i></div></div><div class="hrow"><span>EURJPY</span><div class="hcells"><i style="background:rgba(230,59,78,0.35710000000000003)" title="-33"></i><i style="background:rgba(230,59,78,0.61635)" title="-63"></i><i style="background:rgba(230,59,78,0.37835)" title="-35"></i><i style="background:rgba(230,59,78,0.23809999999999992)" title="-19"></i><i style="background:rgba(230,59,78,0.23470000000000002)" title="-18"></i><i style="background:rgba(230,59,78,0.23129999999999995)" title="-18"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.1236436806864559)" title="-5"></i><i style="background:rgba(230,59,78,0.46845000000000003)" title="-46"></i><i style="background:rgba(230,59,78,0.351915)" title="-32"></i></div></div><div class="hrow"><span>GBPJPY</span><div class="hcells"><i style="background:rgba(230,59,78,0.6699)" title="-69"></i><i style="background:rgba(230,59,78,0.6503499999999999)" title="-67"></i><i style="background:rgba(230,59,78,0.3911)" title="-37"></i><i style="background:rgba(230,59,78,0.3299)" title="-29"></i><i style="background:rgba(230,59,78,0.3418)" title="-31"></i><i style="background:rgba(230,59,78,0.2738)" title="-23"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.13495822738830282)" title="-6"></i><i style="background:rgba(230,59,78,0.5644999999999999)" title="-57"></i><i style="background:rgba(230,59,78,0.41914999999999997)" title="-40"></i></div></div></section>
+      3,594.99 <span class="down-t">-0.67%</span></div></section>
+    <section class="panel a-heat"><h3>SETUP HEATMAP <span class="live">LIVE</span></h3><div class="hrow"><span>GOLD</span><div class="hcells"><i style="background:rgba(230,59,78,0.6885999999999999)" title="-72"></i><i style="background:rgba(230,59,78,0.68945)" title="-72"></i><i style="background:rgba(230,59,78,0.7158)" title="-75"></i><i style="background:rgba(230,59,78,0.28059999999999996)" title="-24"></i><i style="background:rgba(230,59,78,0.3911)" title="-37"></i><i style="background:rgba(230,59,78,0.36390000000000006)" title="-33"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.24980764528148547)" title="-20"></i><i style="background:rgba(230,59,78,0.6988)" title="-73"></i><i style="background:rgba(230,59,78,0.51316)" title="-51"></i></div></div><div class="hrow"><span>NASDAQ</span><div class="hcells"><i style="background:rgba(230,59,78,0.6936999999999999)" title="-72"></i><i style="background:rgba(230,59,78,0.61635)" title="-63"></i><i style="background:rgba(10,157,92,0.33585)" title="+30"></i><i style="background:rgba(230,59,78,0.4217)" title="-40"></i><i style="background:rgba(230,59,78,0.26870000000000005)" title="-22"></i><i style="background:rgba(10,157,92,0.26359999999999995)" title="+22"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.28664772543828626)" title="-24"></i><i style="background:rgba(230,59,78,0.35879999999999995)" title="-33"></i><i style="background:rgba(230,59,78,0.27515999999999996)" title="-23"></i></div></div><div class="hrow"><span>SPX500</span><div class="hcells"><i style="background:rgba(10,157,92,0.3894)" title="+36"></i><i style="background:rgba(10,157,92,0.6588499999999999)" title="+68"></i><i style="background:rgba(10,157,92,0.6189)" title="+63"></i><i style="background:rgba(10,157,92,0.3503000000000001)" title="+32"></i><i style="background:rgba(10,157,92,0.522)" title="+52"></i><i style="background:rgba(10,157,92,0.28740000000000004)" title="+24"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.24704696267666276)" title="+20"></i><i style="background:rgba(10,157,92,0.5772499999999999)" title="+58"></i><i style="background:rgba(10,157,92,0.428075)" title="+41"></i></div></div><div class="hrow"><span>EURUSD</span><div class="hcells"><i style="background:rgba(230,59,78,0.33415)" title="-30"></i><i style="background:rgba(230,59,78,0.6095499999999999)" title="-62"></i><i style="background:rgba(230,59,78,0.3775)" title="-35"></i><i style="background:rgba(230,59,78,0.16670000000000001)" title="-10"></i><i style="background:rgba(230,59,78,0.18879999999999997)" title="-13"></i><i style="background:rgba(230,59,78,0.23129999999999995)" title="-18"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.11289153923804388)" title="-4"></i><i style="background:rgba(230,59,78,0.4591)" title="-45"></i><i style="background:rgba(230,59,78,0.34537)" title="-31"></i></div></div><div class="hrow"><span>GBPUSD</span><div class="hcells"><i style="background:rgba(230,59,78,0.63505)" title="-65"></i><i style="background:rgba(230,59,78,0.65545)" title="-68"></i><i style="background:rgba(230,59,78,0.38855)" title="-36"></i><i style="background:rgba(230,59,78,0.22109999999999996)" title="-17"></i><i style="background:rgba(230,59,78,0.27209999999999995)" title="-23"></i><i style="background:rgba(230,59,78,0.28909999999999997)" title="-25"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.120328515728985)" title="-5"></i><i style="background:rgba(230,59,78,0.5568500000000001)" title="-56"></i><i style="background:rgba(230,59,78,0.41379499999999997)" title="-39"></i></div></div><div class="hrow"><span>USDJPY</span><div class="hcells"><i style="background:rgba(230,59,78,0.64695)" title="-67"></i><i style="background:rgba(230,59,78,0.6172)" title="-63"></i><i style="background:rgba(230,59,78,0.54495)" title="-55"></i><i style="background:rgba(230,59,78,0.2092)" title="-15"></i><i style="background:rgba(230,59,78,0.20070000000000002)" title="-14"></i><i style="background:rgba(230,59,78,0.11570000000000003)" title="-4"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.09593168335817973)" title="-2"></i><i style="background:rgba(230,59,78,0.5993499999999999)" title="-61"></i><i style="background:rgba(230,59,78,0.44354499999999997)" title="-43"></i></div></div><div class="hrow"><span>AUDUSD</span><div class="hcells"><i style="background:rgba(10,157,92,0.6545999999999998)" title="+68"></i><i style="background:rgba(10,157,92,0.37835)" title="+35"></i><i style="background:rgba(10,157,92,0.6256999999999999)" title="+64"></i><i style="background:rgba(10,157,92,0.2228)" title="+17"></i><i style="background:rgba(10,157,92,0.2092)" title="+15"></i><i style="background:rgba(10,157,92,0.25)" title="+20"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.08589313776846452)" title="-1"></i><i style="background:rgba(10,157,92,0.5339)" title="+53"></i><i style="background:rgba(10,157,92,0.39773)" title="+37"></i></div></div><div class="hrow"><span>USDCAD</span><div class="hcells"><i style="background:rgba(10,157,92,0.6197499999999999)" title="+64"></i><i style="background:rgba(230,59,78,0.27294999999999997)" title="-23"></i><i style="background:rgba(230,59,78,0.57045)" title="-58"></i><i style="background:rgba(10,157,92,0.31290000000000007)" title="+27"></i><i style="background:rgba(230,59,78,0.12929999999999997)" title="-6"></i><i style="background:rgba(230,59,78,0.2092)" title="-15"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.09472583439437066)" title="+2"></i><i style="background:rgba(230,59,78,0.19390000000000002)" title="-13"></i><i style="background:rgba(230,59,78,0.15972999999999998)" title="-9"></i></div></div><div class="hrow"><span>USDCHF</span><div class="hcells"><i style="background:rgba(10,157,92,0.61125)" title="+62"></i><i style="background:rgba(10,157,92,0.1599)" title="+9"></i><i style="background:rgba(230,59,78,0.5177499999999999)" title="-52"></i><i style="background:rgba(10,157,92,0.23979999999999996)" title="+19"></i><i style="background:rgba(10,157,92,0.11570000000000003)" title="+4"></i><i style="background:rgba(230,59,78,0.09190000000000005)" title="-1"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.10031286077118683)" title="+2"></i><i style="background:rgba(10,157,92,0.0919)" title="+1"></i><i style="background:rgba(10,157,92,0.08833)" title="+1"></i></div></div><div class="hrow"><span>NZDUSD</span><div class="hcells"><i style="background:rgba(10,157,92,0.2857)" title="+24"></i><i style="background:rgba(230,59,78,0.5679)" title="-57"></i><i style="background:rgba(10,157,92,0.52285)" title="+52"></i><i style="background:rgba(230,59,78,0.1225)" title="-5"></i><i style="background:rgba(230,59,78,0.10379999999999998)" title="-3"></i><i style="background:rgba(10,157,92,0.12929999999999997)" title="+6"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.1094479213232038)" title="-3"></i><i style="background:rgba(10,157,92,0.09105)" title="+1"></i><i style="background:rgba(10,157,92,0.08773500000000001)" title="+1"></i></div></div><div class="hrow"><span>EURGBP</span><div class="hcells"><i style="background:rgba(10,157,92,0.6137999999999999)" title="+63"></i><i style="background:rgba(10,157,92,0.38175)" title="+36"></i><i style="background:rgba(10,157,92,0.6256999999999999)" title="+64"></i><i style="background:rgba(10,157,92,0.20409999999999995)" title="+15"></i><i style="background:rgba(10,157,92,0.22109999999999996)" title="+17"></i><i style="background:rgba(10,157,92,0.16670000000000001)" title="+10"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(10,157,92,0.08791490580904063)" title="+1"></i><i style="background:rgba(10,157,92,0.5254)" title="+52"></i><i style="background:rgba(10,157,92,0.39178)" title="+37"></i></div></div><div class="hrow"><span>EURJPY</span><div class="hcells"><i style="background:rgba(230,59,78,0.38175)" title="-36"></i><i style="background:rgba(230,59,78,0.61805)" title="-63"></i><i style="background:rgba(230,59,78,0.3809)" title="-35"></i><i style="background:rgba(230,59,78,0.28059999999999996)" title="-24"></i><i style="background:rgba(230,59,78,0.26359999999999995)" title="-22"></i><i style="background:rgba(230,59,78,0.2415)" title="-19"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.12718235749887147)" title="-6"></i><i style="background:rgba(230,59,78,0.4761)" title="-47"></i><i style="background:rgba(230,59,78,0.35727)" title="-33"></i></div></div><div class="hrow"><span>GBPJPY</span><div class="hcells"><i style="background:rgba(230,59,78,0.6749999999999999)" title="-70"></i><i style="background:rgba(230,59,78,0.6529)" title="-67"></i><i style="background:rgba(230,59,78,0.3919500000000001)" title="-37"></i><i style="background:rgba(230,59,78,0.34520000000000006)" title="-31"></i><i style="background:rgba(230,59,78,0.35029999999999994)" title="-32"></i><i style="background:rgba(230,59,78,0.2755)" title="-23"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(230,59,78,0.59)" title="-60"></i><i style="background:rgba(10,157,92,0.59)" title="+60"></i><i style="background:rgba(230,59,78,0.13693425354158906)" title="-7"></i><i style="background:rgba(230,59,78,0.5670499999999999)" title="-57"></i><i style="background:rgba(230,59,78,0.42093499999999995)" title="-40"></i></div></div></section>
     <section class="panel a-tape"><h3>NIGHT TAPE <span class="live">SIM</span></h3>
       <div class="tape-grid"><div class="tape down"><b>NASDAQ</b>
-        <span>-0.79%</span><small>27,654.20</small></div><div class="tape up"><b>SPX500</b>
-        <span>+0.66%</span><small>7,349.16</small></div><div class="tape down"><b>GOLD</b>
-        <span>-0.48%</span><small>3,601.68</small></div><div class="tape down"><b>GBPJPY</b>
-        <span>-0.22%</span><small>206.030</small></div><div class="tape down"><b>GBPUSD</b>
-        <span>-0.17%</span><small>1.27507</small></div><div class="tape down"><b>EURJPY</b>
-        <span>-0.17%</span><small>172.650</small></div><div class="tape down"><b>NZDUSD</b>
-        <span>-0.14%</span><small>0.53614</small></div><div class="tape down"><b>EURUSD</b>
-        <span>-0.12%</span><small>1.06857</small></div><div class="tape up"><b>USDCHF</b>
-        <span>+0.07%</span><small>0.86684</small></div></div></section>
+        <span>-0.81%</span><small>27,649.80</small></div><div class="tape down"><b>GOLD</b>
+        <span>-0.67%</span><small>3,594.99</small></div><div class="tape up"><b>SPX500</b>
+        <span>+0.66%</span><small>7,349.16</small></div><div class="tape down"><b>GBPJPY</b>
+        <span>-0.22%</span><small>206.014</small></div><div class="tape down"><b>EURJPY</b>
+        <span>-0.19%</span><small>172.626</small></div><div class="tape down"><b>GBPUSD</b>
+        <span>-0.16%</span><small>1.27524</small></div><div class="tape down"><b>EURUSD</b>
+        <span>-0.13%</span><small>1.06850</small></div><div class="tape down"><b>NZDUSD</b>
+        <span>-0.12%</span><small>0.53626</small></div><div class="tape up"><b>USDCHF</b>
+        <span>+0.08%</span><small>0.86689</small></div></div></section>
 </div>
 
 <section class="panel" style="margin-top:10px"><h3>⏳ TIME MACHINE · 2,000 SIMULATIONS × NEXT 20 TRADES <span class="live">SIM</span></h3>
@@ -236,14 +260,14 @@ html,body{overflow-x:hidden}
     <div class="wnums">
       <div><b>224</b><small>orders (slices)</small></div>
       <div><b class="green">0 / 0</b><small>closes green</small></div>
-      <div><b class="green">-0.97</b><small>open PnL $, 2 positions</small></div>
+      <div><b class="green">-0.52</b><small>open PnL $, 2 positions</small></div>
     </div><div class="wrow"><b>GOLD</b>
             <span class="down-t">SHORT</span>
             <span>3,593.43</span>
-            <b class="down-t">-0.42R</b></div><div class="wrow"><b>USDJPY</b>
+            <b class="down-t">-0.08R</b></div><div class="wrow"><b>USDJPY</b>
             <span class="down-t">SHORT</span>
             <span>161.476</span>
-            <b class="down-t">-0.55R</b></div></div>
+            <b class="down-t">-0.44R</b></div></div>
     <div class="wside">
       <div><small>24H PNL</small><b>+0.00</b></div>
       <div><small>7D PNL</small><b>+0.00</b></div>
@@ -252,24 +276,24 @@ html,body{overflow-x:hidden}
     </div></div></section>
 
 <section class="panel" style="margin-top:10px"><h3>ROUTINE BOT · ROUTINE LOG <span class="live">SIM</span></h3>
-  <div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">GBPJPY 206.030 score -57 Grade B votes 5/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">EURJPY 172.650 score -46 Grade B votes 5/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">EURGBP 0.83804 score +54 Grade B votes 5/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">NZDUSD 0.53614 score +0 Grade C votes 3/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">USDCHF 0.86684 score +1 Grade C votes 1/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">USDCAD 1.43820 score -3 Grade C votes 3/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">AUDUSD 0.64875 score +51 Grade B votes 5/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">USDJPY 161.580 score -61 Grade B votes 6/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">GBPUSD 1.27507 score -56 Grade B votes 5/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:27+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">EURUSD 1.06857 score -43 Grade C votes 5/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:27+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">SPX500 7,349.16 score +58 Grade B votes 4/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:27+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">NASDAQ 27,654.20 score -32 Grade C votes 4/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:27+00:00">10:36</span>
-        <b>SCAN</b><span class="grow">GOLD 3,601.68 score -69 Grade A votes 6/7 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:29:11+00:00">10:29</span>
-        <b>SCAN</b><span class="grow">GBPJPY 205.968 score -60 Grade B votes 5/7 -&gt; NO TRADE</span><span></span></div></section>
+  <div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">GBPJPY 206.014 score -57 Grade B votes 9/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">EURJPY 172.626 score -47 Grade B votes 9/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">EURGBP 0.83792 score +52 Grade B votes 9/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">NZDUSD 0.53626 score +1 Grade C votes 5/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">USDCHF 0.86689 score +1 Grade C votes 4/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">USDCAD 1.43810 score -13 Grade C votes 7/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">AUDUSD 0.64891 score +53 Grade B votes 9/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">USDJPY 161.558 score -61 Grade B votes 9/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">GBPUSD 1.27524 score -56 Grade B votes 7/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">EURUSD 1.06850 score -45 Grade C votes 7/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">SPX500 7,349.16 score +58 Grade B votes 9/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">NASDAQ 27,649.80 score -33 Grade C votes 9/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:41:17+00:00">10:41</span>
+        <b>SCAN</b><span class="grow">GOLD 3,594.99 score -73 Grade A votes 10/13 -&gt; NO TRADE</span><span></span></div><div class="lrow"><span class="tz-time" data-t="2026-12-22T07:36:28+00:00">10:36</span>
+        <b>SCAN</b><span class="grow">GBPJPY 206.030 score -57 Grade B votes 5/7 -&gt; NO TRADE</span><span></span></div></section>
 
 <div id="alert-bg"><div id="alert-card" role="alertdialog" aria-label="Grade A setup alert">
-<h2>🚨 Grade A/A+ Setup</h2><div class="sub">Routine Desk · paper only · <span class="tz-time" data-t="2026-12-22T07:36:28+00:00"></span> <span id="alert-tz"></span></div>
+<h2>🚨 Grade A/A+ Setup</h2><div class="sub">Routine Desk · paper only · <span class="tz-time" data-t="2026-12-22T07:41:17+00:00"></span> <span id="alert-tz"></span></div>
 <div id="alert-list"></div>
 <div style="display:flex;gap:9px;margin-top:6px">
 <button id="alert-notify">🔔 Enable notifications</button>
@@ -277,12 +301,12 @@ html,body{overflow-x:hidden}
 <div style="font-size:11px;color:#7a948a;margin-top:9px">Dismissed setups won't pop up again today. A new A, or an upgrade to A+, will.</div>
 </div></div>
 
-<footer>Generated <span class="tz-time" data-t="2026-12-22T07:36:28+00:00" data-full="1">2026-12-22T07:36:28+00:00</span> · Universe: Gold, Nasdaq (US100), S&P 500 + forex EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD, USDCHF, NZDUSD, EURGBP, EURJPY, GBPJPY
-(TradingView scanner) + RSS headlines. Paper only: $100 start, 1% risk, Grade A/A+ + 5/7 votes + no Skeptic veto, max 2 open / 2 per day.
+<footer>Generated <span class="tz-time" data-t="2026-12-22T07:41:17+00:00" data-full="1">2026-12-22T07:41:17+00:00</span> · Universe: Gold, Nasdaq (US100), S&P 500 + forex EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD, USDCHF, NZDUSD, EURGBP, EURJPY, GBPJPY
+(TradingView scanner) + RSS headlines. Paper only: $100 start, 1% risk, Grade A/A+ + 9/13 votes + no veto, max 2 open / 2 per day.
 BOOK is a labelled liquidity proxy, not a real order book. Simulated/paper results do not guarantee profit.</footer>
 </div>
 <script>
-const pts=[{"name": "GOLD", "score": -68.7, "chg": -0.4811976474781669}, {"name": "NASDAQ", "score": -32.3, "chg": -0.7945988800281248}, {"name": "SPX500", "score": 58.5, "chg": 0.6550861281437755}, {"name": "EURUSD", "score": -42.7, "chg": -0.12244363853889431}, {"name": "GBPUSD", "score": -56.5, "chg": -0.1714607832391319}, {"name": "USDJPY", "score": -60.6, "chg": -0.048868296847054175}, {"name": "AUDUSD", "score": 50.9, "chg": -0.04776137799277747}, {"name": "USDCAD", "score": -3.1, "chg": 0.06470600513472594}, {"name": "USDCHF", "score": 1.3, "chg": 0.07388593858232337}, {"name": "NZDUSD", "score": 0.1, "chg": -0.13783340783789189}, {"name": "EURGBP", "score": 54.3, "chg": 0.0453644676837914}, {"name": "EURJPY", "score": -45.7, "chg": -0.17115168896649374}, {"name": "GBPJPY", "score": -57.0, "chg": -0.21552246034628558}];
+const pts=[{"name": "GOLD", "score": -72.8, "chg": -0.665912334437198}, {"name": "NASDAQ", "score": -32.8, "chg": -0.8103832370128874}, {"name": "SPX500", "score": 58.5, "chg": 0.6550861281437755}, {"name": "EURUSD", "score": -44.6, "chg": -0.12898642838448582}, {"name": "GBPUSD", "score": -56.1, "chg": -0.158151042074451}, {"name": "USDJPY", "score": -61.1, "chg": -0.06247718963992051}, {"name": "AUDUSD", "score": 53.4, "chg": -0.023110344190056926}, {"name": "USDCAD", "score": -13.4, "chg": 0.05774837017400254}, {"name": "USDCHF", "score": 1.4, "chg": 0.07965827753406597}, {"name": "NZDUSD", "score": 1.3, "chg": -0.11548204440472079}, {"name": "EURGBP", "score": 52.4, "chg": 0.03103884630996323}, {"name": "EURJPY", "score": -46.6, "chg": -0.1850288529367509}, {"name": "GBPJPY", "score": -57.3, "chg": -0.22327158251603552}];
 const store={get(k){try{return localStorage.getItem(k);}catch(e){return null;}},
  set(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
 const tzSel=document.getElementById('tz');
@@ -346,14 +370,14 @@ function vortex(){vt+=1;const cx=450,cy=380;vx.clearRect(0,0,900,760);
  requestAnimationFrame(vortex);}vortex();
 
 // DATA FLOW chart: market data + news -> agents -> gate -> slices -> wallet
-const FLOW={"markets": 13, "focus": "GOLD", "score": -68.7, "grade": "A", "agree": 6, "decision": "NO TRADE", "news": -1, "orders": 224, "slices": 112, "balance": 100.0, "open": 2, "closed": 0, "vetoes": 15, "scanned": 105};
+const FLOW={"markets": 13, "focus": "GOLD", "score": -72.8, "grade": "A", "agree": 10, "decision": "NO TRADE", "news": -1, "orders": 224, "slices": 112, "balance": 100.0, "open": 2, "closed": 0, "vetoes": 22, "scanned": 118};
 const fc=document.getElementById('dataflow'),fx=fc.getContext('2d');let ft=0;
 const trade=FLOW.decision!=='NO TRADE';
 const nodes=[
  {x:30,y:70,w:200,h:86,t:'MARKET DATA',c:'#2456e6',l:[FLOW.markets+' markets · Gold/Nasdaq/SPX/FX','TradingView 15m · 1h · 4h','focus '+FLOW.focus+' score '+(FLOW.score>=0?'+':'')+FLOW.score]},
  {x:30,y:196,w:200,h:86,t:'NEWS / FUND',c:'#7b3fe4',l:['RSS headlines','sentiment '+(FLOW.news>=0?'+':'')+FLOW.news,'feeds FUND agent']},
- {x:330,y:130,w:220,h:96,t:'AGENT ROOM',c:'#0a9d7a',l:['SCAN · FUND · BOOK','SKEPTIC · SIZER · UNLOAD · ⏳',FLOW.agree+'/7 YES on '+FLOW.focus]},
- {x:650,y:130,w:220,h:96,t:'DECISION GATE',c:trade?'#0a9d5c':'#e67e22',l:['Grade A/A+ · 5/7 votes','Skeptic no veto','→ '+FLOW.decision+' (Grade '+FLOW.grade+')']},
+ {x:330,y:130,w:220,h:96,t:'AGENT ROOM',c:'#0a9d7a',l:['SCAN · FUND · BOOK','13 AGENTS VOTING',FLOW.agree+'/13 YES on '+FLOW.focus]},
+ {x:650,y:130,w:220,h:96,t:'DECISION GATE',c:trade?'#0a9d5c':'#e67e22',l:['Grade A/A+ · 9/13 votes','Skeptic no veto','→ '+FLOW.decision+' (Grade '+FLOW.grade+')']},
  {x:970,y:130,w:220,h:96,t:'POSITION BUILD',c:trade?'#0a9d5c':'#9db8ac',l:[FLOW.slices+' micro-slices','1% risk · SL 1.5xATR','TP 2.5xATR · BE +1R']},
  {x:1240,y:130,w:190,h:96,t:'WALLET + LOG',c:'#101613',l:['$'+FLOW.balance.toFixed(2)+' paper',FLOW.open+' open · '+FLOW.closed+' closed',FLOW.orders+' slice orders']}];
 const links=[[0,2],[1,2],[2,3],[3,4],[4,5]];
@@ -389,7 +413,7 @@ function dataflow(){ft+=1;fx.clearRect(0,0,1460,320);
  requestAnimationFrame(dataflow);}dataflow();
 
 // A/A+ POP-UP ALERTS (sound + vibration after first tap, like Market Monitor)
-const A_SETUPS=[{"name": "GOLD", "dir": "SHORT", "price": "3,601.68", "score": -68.7, "grade": "A", "agree": 6, "decision": "NO TRADE", "change": -0.48, "entry": "3,593.43", "sl": "3,613.03", "tp": "3,560.76", "key": "gold-S-A-2026-12-22"}];
+const A_SETUPS=[{"name": "GOLD", "dir": "SHORT", "price": "3,594.99", "score": -72.8, "grade": "A", "agree": 10, "decision": "NO TRADE", "change": -0.67, "entry": "3,593.43", "sl": "3,613.03", "tp": "3,560.76", "key": "gold-S-A-2026-12-22"}];
 const alertBg=document.getElementById('alert-bg');
 function dismissed(){try{return JSON.parse(store.get('routine-alert-dismissed')||'[]');}catch(e){return [];}}
 function beep(strong){try{const ctx=new (window.AudioContext||window.webkitAudioContext)();
@@ -404,14 +428,14 @@ function showAlerts(force){const seen=dismissed();
   '<div class="alert-row"><div class="t"><span class="gradeA">Grade '+s.grade+'</span> '+s.name+
   ' <span style="color:'+(s.dir==='LONG'?'#0a7d4c':'#c62f45')+'">'+s.dir+'</span></div>'+
   '<div class="d">Price '+s.price+' ('+(s.change>=0?'+':'')+s.change+'%) · score '+(s.score>=0?'+':'')+s.score+
-  ' · agents '+s.agree+'/7 YES<br>'+(s.entry?('Paper trade OPEN @ '+s.entry+' · SL '+s.sl+' · TP '+s.tp):'Decision: '+s.decision)+'</div></div>').join('');
+  ' · agents '+s.agree+'/13 YES<br>'+(s.entry?('Paper trade OPEN @ '+s.entry+' · SL '+s.sl+' · TP '+s.tp):'Decision: '+s.decision)+'</div></div>').join('');
  document.getElementById('alert-tz').textContent=tzLabel();
  alertBg.style.display='flex';
  if(navigator.vibrate)navigator.vibrate([200,90,200,90,320]);
  beep(fresh.some(s=>s.grade==='A+'));
  if(window.Notification&&Notification.permission==='granted'){
   fresh.forEach(s=>new Notification('Grade '+s.grade+' '+s.name+' '+s.dir,
-   {body:'Score '+(s.score>=0?'+':'')+s.score+' · '+s.agree+'/7 agents · paper only'}));}
+   {body:'Score '+(s.score>=0?'+':'')+s.score+' · '+s.agree+'/13 agents · paper only'}));}
  return true;}
 document.getElementById('alert-ok').addEventListener('click',function(){
  const seen=dismissed();A_SETUPS.forEach(s=>{if(!seen.includes(s.key))seen.push(s.key);});
@@ -425,7 +449,7 @@ document.getElementById('bell').addEventListener('click',function(){beep(false);
  if(!showAlerts(true))alert('No Grade A/A+ setup in the latest scan.');});
 showAlerts(false);
 // TIME MACHINE fan chart
-const TM={"focus": "GOLD", "fan": {"p10": [100.0, 99.0, 98.01, 97.03, 98.65, 97.66, 96.68, 98.3, 97.31, 96.34, 97.94, 96.97, 98.58, 97.6, 96.62, 98.23, 97.25, 98.87, 97.88, 99.51, 98.52], "median": [100.0, 99.0, 100.65, 99.64, 101.3, 100.29, 101.96, 100.94, 102.63, 101.6, 103.29, 102.26, 103.96, 102.92, 104.64, 103.59, 105.32, 104.27, 106.0, 104.94, 106.69], "p90": [100.0, 101.67, 103.36, 105.08, 104.03, 105.77, 107.53, 106.45, 108.23, 107.15, 108.93, 107.84, 109.64, 111.47, 110.35, 112.19, 111.07, 112.92, 114.8, 113.66, 115.55]}, "median": 106.69, "p10": 98.52, "p90": 115.55, "ev": 0.31, "pwin": 0.491, "balance": 100.0};
+const TM={"focus": "GOLD", "fan": {"p10": [100.0, 99.0, 98.01, 97.03, 98.65, 97.66, 96.68, 98.3, 97.31, 98.93, 97.94, 96.97, 98.58, 97.6, 99.22, 98.23, 97.25, 98.87, 97.88, 99.51, 98.52], "median": [100.0, 101.67, 100.65, 99.64, 101.3, 102.99, 101.96, 103.66, 102.63, 104.34, 103.29, 102.26, 103.96, 102.92, 104.64, 103.59, 105.32, 104.27, 106.0, 107.77, 106.69], "p90": [100.0, 101.67, 103.36, 105.08, 104.03, 105.77, 104.71, 106.45, 108.23, 107.15, 108.93, 110.75, 109.64, 111.47, 110.35, 112.19, 114.06, 112.92, 114.8, 113.66, 115.55]}, "median": 106.69, "p10": 98.52, "p90": 115.55, "ev": 0.334, "pwin": 0.5, "balance": 100.0};
 (function(){const c=document.getElementById('timemachine');if(!c||!TM.fan.median)return;
  const x=c.getContext('2d'),W=1100,H=240,pad=46;
  const all=TM.fan.p10.concat(TM.fan.p90);let lo=Math.min.apply(null,all),hi=Math.max.apply(null,all);
