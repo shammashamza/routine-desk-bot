@@ -58,13 +58,13 @@ def write_dashboard(desk, path):
         for v in best["votes"]:
             is_yes = v["vote"] in ("LONG", "SHORT")
             yes += 1 if is_yes else 0
-            pill = "YES" if is_yes else ("VETO" if v["vote"] == "VETO" else "—")
+            pill = "YES" if is_yes else ("VETO" if v["vote"] == "VETO" else "NO")
             col = AGENT_COLORS.get(v["agent"], "#333")
-            agent_rows += f"""<div class="agent">
+            agent_rows += f"""<div class="agent{' is-yes' if is_yes else ' is-veto' if pill=='VETO' else ''}">
               <span class="dot" style="background:{col}">{esc(v['agent'][0])}</span>
-              <span class="aname" style="color:{col}">{esc(v['agent'])}<small>{esc(v['reason'][:64])}</small></span>
+              <span class="aname" style="color:{col}">{esc(v['agent'])}<small title="{esc(v['reason'])}">{esc(v['reason'][:64])}</small></span>
               <span class="abar"><i style="width:{v['conf']}%;background:{col}"></i></span>
-              <span class="pill {'yes' if is_yes else 'veto' if pill=='VETO' else ''}">{pill}</span></div>"""
+              <span class="pill {'yes' if is_yes else 'veto' if pill=='VETO' else 'no'}">{pill}</span></div>"""
     yes_pct = round(yes / 13 * 100) if best else 0
     in_trade = "IN TRADE" if desk["open"] else "WAITING"
 
@@ -104,10 +104,10 @@ def write_dashboard(desk, path):
     # ---- wallet positions ----
     if desk["open"]:
         wallet_rows = "".join(
-            f"""<div class="wrow"><b>{esc(p['name'])}</b>
-            <span class="{'up-t' if p['side']=='LONG' else 'down-t'}">{p['side']}</span>
-            <span>{pf(p['entry'])}</span>
-            <b class="{'up-t' if p.get('r_now',0)>=0 else 'down-t'}">{p.get('r_now',0):+.2f}R</b></div>"""
+            f"""<div class="wrow"><b class="wname">{esc(p['name'])}</b>
+            <span class="side {'long' if p['side']=='LONG' else 'short'}">{p['side']}</span>
+            <span class="wpx">@ {pf(p['entry'])}<small>SL {pf(p['sl'])} · TP {pf(p['tp'])}</small></span>
+            <b class="rbadge {'pos' if p.get('r_now',0)>=0 else 'neg'}">{p.get('r_now',0):+.2f}R</b></div>"""
             for p in desk["open"])
     else:
         wallet_rows = '<div class="wrow dim">No open paper positions — desk is waiting for Grade A/A+</div>'
@@ -118,8 +118,9 @@ def write_dashboard(desk, path):
     for l in reversed(desk["log"][-14:]):
         amt = f"${l['amt']:,.2f}" if "amt" in l else ""
         lt = datetime.fromisoformat(l["t"]).astimezone(ZoneInfo("Asia/Qatar")).strftime("%H:%M")
+        kind = str(l.get('kind', 'SCAN')).upper()
         log_rows += f"""<div class="lrow"><span class="tz-time" data-t="{esc(l['t'])}">{lt}</span>
-        <b>{esc(l.get('kind','SCAN'))}</b><span class="grow">{esc(l['msg'])}</span><span>{amt}</span></div>"""
+        <b class="kind k-{esc(kind.lower())}">{esc(kind)}</b><span class="grow">{esc(l['msg'])}</span><span class="lamt">{amt}</span></div>"""
 
     hist = [h["p"] for h in desk.get("price_history", {}).get(best["id"], [])] if best else []
     if len(hist) < 2 and best:
@@ -155,6 +156,34 @@ def write_dashboard(desk, path):
     qatar_now = datetime.now(ZoneInfo("Asia/Qatar")).strftime("%H:%M") + " Qatar"
     focus_name = best["name"] if best else "—"
     building = f"{'BUILDING' if desk['open'] else 'WATCHING'} {focus_name}"
+    # ---- KPI strip ----
+    if best:
+        bdir = "LONG" if best["score"] > 0 else "SHORT"
+        grade_cls = "g-" + best["grade"].replace("+", "plus").lower()
+        vetoed = any(v["vote"] == "VETO" for v in best["votes"])
+        sizer_ok = any(v["agent"] == "SIZER" and v["vote"] in ("LONG", "SHORT") for v in best["votes"])
+        if best["decision"] in ("LONG", "SHORT"):
+            gate_txt, gate_cls, gate_why = f"TRADE · {best['decision']}", "gate-go", "Grade A/A+ · 9/13 votes · no veto · SIZER approved"
+        else:
+            reasons = []
+            if abs(best["score"]) < 65:
+                reasons.append(f"Grade {best['grade']} — below A")
+            if best["agree"] < 9:
+                reasons.append(f"votes {best['agree']}/13 < 9")
+            if vetoed:
+                reasons.append("Skeptic veto")
+            if not sizer_ok:
+                reasons.append("SIZER risk gate closed")
+            gate_txt, gate_cls = "NO TRADE", "gate-wait"
+            gate_why = " · ".join(reasons) or "waiting for Grade A/A+"
+        kpi_best = (f'<b>{esc(best["name"])} <span class="{"up-t" if bdir=="LONG" else "down-t"}">{bdir}</span></b>'
+                    f'<span class="grade {grade_cls}">Grade {esc(best["grade"])}</span>'
+                    f'<small>score {best["score"]:+.0f} · {best["agree"]}/13 votes · {pf(best["price"])}</small>')
+    else:
+        gate_txt, gate_cls, gate_why, kpi_best = "NO TRADE", "gate-wait", "no market data", "<b>—</b><small>no scan yet</small>"
+    open_names = " · ".join(f"{esc(p['name'])} {p['side']}" for p in desk["open"]) or "waiting for Grade A/A+"
+    pnl_cls = "pos" if open_pnl >= 0 else "neg"
+    pnl_txt = f"{'+' if open_pnl >= 0 else '-'}${abs(open_pnl):,.2f}"
 
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -297,6 +326,123 @@ html,body{{overflow-x:hidden}}
  .routine{{gap:10px}}.big{{font-size:24px}}
  .aname{{width:34%}}
 }}
+
+/* ===== UI polish (2026-12-22): hierarchy, KPI strip, badges ===== */
+:root{{--ink:#12211b;--mut:#6d8a7d;--line:#cfe3d8;--grn:#0a9d5c;--grn-d:#0a7d4c;--red:#c62f45;
+ --shadow:0 1px 2px rgba(18,60,44,.05),0 10px 26px -14px rgba(18,60,44,.22)}}
+body{{background:radial-gradient(1100px 480px at 50% -120px,rgba(255,255,255,.85),rgba(255,255,255,0) 60%),
+ linear-gradient(180deg,#e6f2ec,#d3e7db 55%,#cfe6da);padding:14px 12px 8px;
+ font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',sans-serif;
+ -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}}
+.wrap{{max-width:1520px}}
+header{{background:rgba(255,255,255,.72);backdrop-filter:blur(14px) saturate(1.25);
+ -webkit-backdrop-filter:blur(14px) saturate(1.25);border-color:rgba(255,255,255,.8);
+ border-radius:18px;box-shadow:var(--shadow);padding:12px 18px}}
+@media(min-width:641px){{header{{position:sticky;top:10px;z-index:60}}}}
+.logo b{{font-size:21px;letter-spacing:-.3px}}
+.routine{{background:rgba(255,255,255,.85);box-shadow:inset 0 0 0 1px #e3efe8}}
+.big{{font-variant-numeric:tabular-nums}}
+.chips span,.chips button,.chips select{{vertical-align:middle}}
+#bell:hover{{background:#e6f2ec}}
+button:focus-visible,select:focus-visible{{outline:2px solid var(--grn);outline-offset:2px}}
+/* KPI strip */
+.kpis{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}}
+.kpi{{background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.9);border-radius:16px;
+ box-shadow:var(--shadow);padding:11px 15px;display:flex;flex-direction:column;gap:2px;min-width:0}}
+.kpi>small:first-child{{font-size:9.5px;font-weight:800;letter-spacing:1.7px;color:var(--mut)}}
+.kpi b{{font-size:21px;font-weight:900;letter-spacing:-.3px;line-height:1.15;font-variant-numeric:tabular-nums}}
+.kpi small{{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.kof{{color:var(--mut);font-size:15px}}
+.kdelta{{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}}
+.kdelta.pos{{color:var(--grn-d)}}.kdelta.neg{{color:var(--red)}}
+.grade{{display:inline-block;align-self:flex-start;padding:2px 9px;border-radius:7px;font-size:11px;font-weight:900}}
+.g-aplus{{background:#067a45;color:#fff}}.g-a{{background:var(--grn);color:#fff}}
+.g-b{{background:#fdeeda;color:#b96a00}}.g-c{{background:#eef2f0;color:#7a948a}}
+.kpi.gate-go{{border-color:#9fd8bb;background:linear-gradient(180deg,#f0fbf4,#e2f6ea)}}
+.kpi.gate-go b{{color:var(--grn-d)}}
+.kpi.gate-wait b{{color:#b96a00}}
+/* panels */
+.panel{{border-color:rgba(255,255,255,.9);border-radius:18px;box-shadow:var(--shadow);padding:13px 15px}}
+.panel h3{{font-size:10.5px;letter-spacing:2px;color:#5f7f70;align-items:center;
+ padding-bottom:8px;border-bottom:1px solid #e7f1eb;margin-bottom:10px}}
+.live{{display:inline-flex;align-items:center;gap:5px;background:#e6f6ee;color:var(--grn-d);
+ padding:2px 8px;border-radius:20px;font-size:9px;letter-spacing:1.2px}}
+.live:before{{content:'';width:6px;height:6px;border-radius:50%;background:var(--grn);
+ animation:pulse 2s ease-in-out infinite}}
+@keyframes pulse{{0%,100%{{opacity:1;box-shadow:0 0 0 0 rgba(10,157,92,.45)}}
+ 50%{{opacity:.65;box-shadow:0 0 0 5px rgba(10,157,92,0)}}}}
+@media(hover:hover) and (min-width:981px){{
+ .panel{{transition:transform .18s ease,box-shadow .18s ease}}
+ .panel:hover{{transform:translateY(-2px);
+  box-shadow:0 2px 3px rgba(18,60,44,.06),0 18px 34px -16px rgba(18,60,44,.30)}}}}
+/* agent room: 2 columns on wide screens */
+.agents{{display:grid;grid-template-columns:minmax(0,1fr);column-gap:22px}}
+@media(min-width:1240px){{.agents{{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}}}
+.agent{{padding:5px 6px;border-radius:9px;border-bottom:1px solid #eef4f0;gap:8px}}
+.agent.is-yes{{background:linear-gradient(90deg,rgba(10,157,92,.07),rgba(10,157,92,0) 70%)}}
+.agent.is-veto{{background:linear-gradient(90deg,rgba(230,59,78,.10),rgba(230,59,78,0) 70%)}}
+.aname{{flex:1 1 auto;width:auto;font-size:12.5px}}
+.aname small{{font-size:10.5px}}
+.abar{{flex:0 1 74px;min-width:34px;height:6px}}
+.pill{{flex:none;width:40px;padding:3px 0;border-radius:7px;font-size:10px;letter-spacing:.6px}}
+.pill.yes{{background:#dff5e9;color:var(--grn-d)}}
+.pill.no{{background:#eef2f0;color:#93aca0}}
+.pill.veto{{background:#e63b4e;color:#fff}}
+.afoot{{font-size:10.5px;padding-top:10px}}
+.a-chart{{display:flex;flex-direction:column}}
+.a-chart svg{{flex:1;min-height:90px}}
+/* build / equity / tape */
+.build-t{{font-size:21px;letter-spacing:-.3px}}
+.bars i{{border-radius:3px 3px 0 0}}
+.eq-big{{font-size:27px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}}
+.tape{{border-radius:11px;background:linear-gradient(180deg,#fbfefc,#f0f8f3);border-color:#e0eee5}}
+.tape span{{font-variant-numeric:tabular-nums}}
+.hcells i{{border-radius:3px}}
+/* wallet */
+.wnums b{{font-variant-numeric:tabular-nums}}
+.wrow{{align-items:center;gap:12px;padding:7px 2px}}
+.wname{{font-size:13px;min-width:64px}}
+.side{{font-size:10px;font-weight:900;letter-spacing:.8px;padding:3px 8px;border-radius:7px}}
+.side.long{{background:#dff5e9;color:var(--grn-d)}}.side.short{{background:#fde3e7;color:var(--red)}}
+.wpx{{flex:1;font-weight:700;font-variant-numeric:tabular-nums}}
+.wpx small{{display:block;color:var(--mut);font-weight:500;font-size:10.5px}}
+.rbadge{{font-variant-numeric:tabular-nums;padding:3px 9px;border-radius:8px;font-size:12.5px}}
+.rbadge.pos{{background:#dff5e9;color:var(--grn-d)}}.rbadge.neg{{background:#fde3e7;color:var(--red)}}
+.wside b{{font-variant-numeric:tabular-nums}}
+/* log */
+.lrow{{align-items:center;gap:12px;padding:5.5px 2px;border-radius:8px}}
+.lrow:nth-child(even){{background:rgba(230,242,236,.45)}}
+.lrow .tz-time{{font-variant-numeric:tabular-nums;color:var(--mut);font-weight:700;font-size:11px}}
+.kind{{flex:none;width:58px;text-align:center;font-size:9.5px;font-weight:900;letter-spacing:.8px;
+ padding:3px 0;border-radius:6px;background:#e6f2ec;color:#33514a}}
+.k-opened,.k-open,.k-buy{{background:#dff5e9;color:var(--grn-d)}}
+.k-closed,.k-close,.k-sell,.k-veto{{background:#fde3e7;color:var(--red)}}
+.k-alert,.k-news{{background:#fdeeda;color:#b96a00}}
+.lamt{{font-weight:800;font-variant-numeric:tabular-nums}}
+/* responsive KPI + spacing */
+@media(max-width:980px){{.kpis{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}
+@media(max-width:640px){{
+ body{{padding:8px 6px 4px}}
+ .kpis{{gap:7px;margin-top:8px}}
+ .kpi{{padding:9px 11px;border-radius:13px}}
+ .kpi b{{font-size:17px}}.kpi small{{font-size:10px}}
+ .panel{{border-radius:14px;padding:11px 12px}}
+ .agent{{padding:4.5px 2px}}
+ .abar{{flex-basis:44px}}
+ .pill{{width:34px}}
+ .kind{{width:50px}}
+ .lrow{{gap:8px}}
+ .wname{{min-width:52px}}
+}}
+.lrow .grow,.wpx{{min-width:0}}
+@media(max-width:640px){{
+ .kpi small{{white-space:normal}}
+ .wpx{{flex:1 1 130px}}
+}}
+@media(prefers-reduced-motion:reduce){{
+ .live:before,#alert-card{{animation:none}}
+ .panel{{transition:none}}
+}}
 </style></head><body><div class="wrap">
 <header>
   <div class="logo"><div class="face"></div><div><b>Routine Bot</b><span>Routine Desk</span></div></div>
@@ -316,6 +462,15 @@ html,body{{overflow-x:hidden}}
 <option value="Australia/Sydney">🇦🇺 Sydney</option><option value="local">📱 Device local</option></select></div></div>
 </header>
 
+<div class="kpis">
+  <div class="kpi"><small>PAPER BALANCE</small><b>{money(bal)}</b>
+    <span class="kdelta {pnl_cls}">open PnL {pnl_txt}</span><small>{mult:.2f}x from {money(start)} start</small></div>
+  <div class="kpi"><small>BEST SETUP</small>{kpi_best}</div>
+  <div class="kpi {gate_cls}"><small>DECISION GATE</small><b>{gate_txt}</b><small>{esc(gate_why)}</small></div>
+  <div class="kpi"><small>OPEN POSITIONS</small><b>{len(desk['open'])}<span class="kof"> / {desk['rules'].get('max_open',2)}</span></b>
+    <small>{open_names}</small></div>
+</div>
+
 <div class="grid">
     <section class="panel a-radar"><h3>RADAR <span class="live">LIVE</span></h3>
       <canvas id="radar" width="560" height="430"></canvas></section>
@@ -326,7 +481,7 @@ html,body{{overflow-x:hidden}}
       <div class="eq-big">{money(bal)}</div><div class="eq-x">{mult:.2f}x from {money(start)} paper start</div>
       {spark(eq,260,86)}</section>
     <section class="panel a-agents"><h3>AGENT ROOM · 13 VOTES PER SLICE <span class="live">LIVE</span></h3>
-      {agent_rows}
+      <div class="agents">{agent_rows}</div>
       <div class="afoot"><span>SKEPTIC VETOES <b>{desk.get('skeptic_vetoes',0)}</b></span>
       <span>SETUPS SCANNED <b>{desk.get('setups_scanned',0):,}</b></span>
       <span><b>{yes_pct}%</b> YES · {in_trade}</span></div></section>
