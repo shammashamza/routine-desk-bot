@@ -688,8 +688,8 @@
         }
       ],
       "opened_at": "2026-12-22T07:05:02+00:00",
-      "now": 3589.4,
-      "r_now": 0.21,
+      "now": 3610.485,
+      "r_now": -0.87,
       "be": false
     },
     {
@@ -1379,8 +1379,8 @@
         }
       ],
       "opened_at": "2026-12-23T15:08:05+00:00",
-      "now": 0.8374,
-      "r_now": -0.27,
+      "now": 0.83728,
+      "r_now": -0.42,
       "be": false
     }
   ],
@@ -1405,201 +1405,6 @@
     "2026-12-23": 2
   },
   "log": [
-    {
-      "t": "2026-12-23T10:56:19+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.371 score -44 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,608.05 score +28 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,554.00 score +32 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,318.07 score +52 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06843 score -31 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27634 score -57 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.724 score +46 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64972 score +30 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43650 score +1 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86575 score -12 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53734 score +16 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83714 score +37 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.792 score -31 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:07:59+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.391 score -55 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,608.37 score +28 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,528.40 score +19 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,318.07 score +52 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06827 score -33 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27594 score -58 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.750 score +55 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64935 score +5 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43682 score +11 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:22:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86596 score -8 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:23:00+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53717 score +12 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:23:00+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83726 score +38 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:23:00+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.788 score -32 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:23:00+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.365 score -56 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,604.99 score +16 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,529.00 score +19 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,318.07 score +52 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06793 score -57 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27559 score -59 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.744 score +55 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64900 score -22 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43753 score +26 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86602 score -0 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53697 score -10 Grade C votes 4/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83724 score +38 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T11:38:00+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.733 score -43 Grade C votes 8/13 -> NO TRADE"
-    },
     {
       "t": "2026-12-23T11:38:00+00:00",
       "kind": "SCAN",
@@ -3516,6 +3321,201 @@
       "t": "2026-12-23T16:56:42+00:00",
       "kind": "SCAN",
       "msg": "GBPJPY 206.302 score -43 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,601.89 score -4 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,653.85 score +54 Grade B votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,334.84 score +54 Grade B votes 11/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06726 score -56 Grade B votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27471 score -58 Grade B votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.852 score +48 Grade B votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.64983 score +21 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43658 score -19 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86628 score +1 Grade C votes 3/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53698 score -11 Grade C votes 3/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83728 score +19 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 172.737 score -18 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T17:23:33+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 206.293 score -43 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:36+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,602.28 score +6 Grade C votes 4/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:36+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,730.15 score +58 Grade B votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:36+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,346.59 score +54 Grade B votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:36+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06748 score -36 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:36+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27516 score -48 Grade B votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:36+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.716 score +4 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:37+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.65007 score +64 Grade B votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:37+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43626 score -18 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:37+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86587 score -38 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:37+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53738 score +30 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:37+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83716 score +44 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:37+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 172.624 score -54 Grade B votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T18:12:37+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 206.186 score -65 Grade A votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,610.49 score +32 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,759.25 score +56 Grade B votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,361.07 score +56 Grade B votes 10/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06724 score -58 Grade B votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27467 score -59 Grade B votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.856 score +68 Grade A votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.65006 score +65 Grade A votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43697 score -24 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86595 score -37 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53747 score +32 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83728 score +42 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 172.740 score -32 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-23T19:52:15+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 206.306 score -21 Grade C votes 5/13 -> NO TRADE"
     }
   ],
   "closed_today": [
@@ -3528,10 +3528,10 @@
   "scans": {
     "2026-12-21": 3,
     "2026-12-22": 64,
-    "2026-12-23": 27
+    "2026-12-23": 30
   },
-  "setups_scanned": 1220,
-  "skeptic_vetoes": 451,
+  "setups_scanned": 1259,
+  "skeptic_vetoes": 464,
   "price_history": {
     "gold": [
       {
@@ -3905,6 +3905,18 @@
       {
         "t": "2026-12-23T16:56:41+00:00",
         "p": 3589.4
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 3601.895
+      },
+      {
+        "t": "2026-12-23T18:12:36+00:00",
+        "p": 3602.28
+      },
+      {
+        "t": "2026-12-23T19:52:14+00:00",
+        "p": 3610.485
       }
     ],
     "us100": [
@@ -4289,6 +4301,18 @@
       {
         "t": "2026-12-23T16:56:41+00:00",
         "p": 7332.16
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 7334.84
+      },
+      {
+        "t": "2026-12-23T18:12:36+00:00",
+        "p": 7346.59
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 7361.07
       }
     ],
     "nvda": [
@@ -4735,6 +4759,18 @@
       {
         "t": "2026-12-23T16:56:41+00:00",
         "p": 27636.75
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 27653.85
+      },
+      {
+        "t": "2026-12-23T18:12:36+00:00",
+        "p": 27730.15
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 27759.25
       }
     ],
     "eurusd": [
@@ -5105,6 +5141,18 @@
       {
         "t": "2026-12-23T16:56:41+00:00",
         "p": 1.06708
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 1.06726
+      },
+      {
+        "t": "2026-12-23T18:12:36+00:00",
+        "p": 1.06748
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 1.06724
       }
     ],
     "usdjpy": [
@@ -5479,6 +5527,18 @@
       {
         "t": "2026-12-23T16:56:42+00:00",
         "p": 161.902
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 161.852
+      },
+      {
+        "t": "2026-12-23T18:12:36+00:00",
+        "p": 161.716
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 161.856
       }
     ],
     "audusd": [
@@ -5853,6 +5913,18 @@
       {
         "t": "2026-12-23T16:56:42+00:00",
         "p": 0.64938
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 0.64983
+      },
+      {
+        "t": "2026-12-23T18:12:36+00:00",
+        "p": 0.65007
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 0.65006
       }
     ],
     "usdcad": [
@@ -6223,6 +6295,18 @@
       {
         "t": "2026-12-23T16:56:42+00:00",
         "p": 1.43799
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 1.43658
+      },
+      {
+        "t": "2026-12-23T18:12:37+00:00",
+        "p": 1.43626
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 1.43697
       }
     ],
     "usdchf": [
@@ -6597,6 +6681,18 @@
       {
         "t": "2026-12-23T16:56:42+00:00",
         "p": 0.86664
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 0.86628
+      },
+      {
+        "t": "2026-12-23T18:12:37+00:00",
+        "p": 0.86587
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 0.86595
       }
     ],
     "nzdusd": [
@@ -6971,6 +7067,18 @@
       {
         "t": "2026-12-23T16:56:42+00:00",
         "p": 0.53654
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 0.53698
+      },
+      {
+        "t": "2026-12-23T18:12:37+00:00",
+        "p": 0.53738
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 0.53747
       }
     ],
     "eurgbp": [
@@ -7345,6 +7453,18 @@
       {
         "t": "2026-12-23T16:56:42+00:00",
         "p": 0.8374
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 0.83728
+      },
+      {
+        "t": "2026-12-23T18:12:37+00:00",
+        "p": 0.83716
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 0.83728
       }
     ],
     "eurjpy": [
@@ -7719,6 +7839,18 @@
       {
         "t": "2026-12-23T16:56:42+00:00",
         "p": 172.776
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 172.737
+      },
+      {
+        "t": "2026-12-23T18:12:37+00:00",
+        "p": 172.624
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 172.74
       }
     ],
     "gbpjpy": [
@@ -8093,6 +8225,18 @@
       {
         "t": "2026-12-23T16:56:42+00:00",
         "p": 206.302
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 206.293
+      },
+      {
+        "t": "2026-12-23T18:12:37+00:00",
+        "p": 206.186
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 206.306
       }
     ],
     "gbpusd": [
@@ -8463,6 +8607,18 @@
       {
         "t": "2026-12-23T16:56:41+00:00",
         "p": 1.2744
+      },
+      {
+        "t": "2026-12-23T17:23:33+00:00",
+        "p": 1.27471
+      },
+      {
+        "t": "2026-12-23T18:12:36+00:00",
+        "p": 1.27516
+      },
+      {
+        "t": "2026-12-23T19:52:15+00:00",
+        "p": 1.27467
       }
     ]
   },
