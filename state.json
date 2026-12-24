@@ -688,8 +688,699 @@
         }
       ],
       "opened_at": "2026-12-24T01:52:46+00:00",
-      "now": 0.65157,
-      "r_now": 0.57,
+      "now": 0.65153,
+      "r_now": 0.53,
+      "be": false
+    },
+    {
+      "market": "usdjpy",
+      "name": "USDJPY",
+      "side": "LONG",
+      "entry": 161.916,
+      "sl": 161.77875,
+      "tp": 162.14475,
+      "qty": 6.994628,
+      "risk_usd": 0.96,
+      "score": 70.2,
+      "grade": "A",
+      "votes": "10/13",
+      "slices": [
+        {
+          "n": 1,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 2,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 3,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 4,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 5,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 6,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 7,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 8,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 9,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 10,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 11,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 12,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 13,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 14,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 15,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 16,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 17,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 18,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 19,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 20,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 21,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 22,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 23,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 24,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 25,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 26,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 27,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 28,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 29,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 30,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 31,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 32,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 33,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 34,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 35,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 36,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 37,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 38,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 39,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 40,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 41,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 42,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 43,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 44,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 45,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 46,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 47,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 48,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 49,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 50,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 51,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 52,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 53,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 54,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 55,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 56,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 57,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 58,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 59,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 60,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 61,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 62,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 63,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 64,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 65,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 66,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 67,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 68,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 69,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 70,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 71,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 72,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 73,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 74,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 75,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 76,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 77,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 78,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 79,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 80,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 81,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 82,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 83,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 84,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 85,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 86,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 87,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 88,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 89,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 90,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 91,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 92,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 93,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 94,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 95,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 96,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 97,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 98,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 99,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 100,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 101,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 102,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 103,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 104,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 105,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 106,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 107,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 108,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 109,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 110,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 111,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        },
+        {
+          "n": 112,
+          "price": 161.916,
+          "qty": 0.062452,
+          "risk": 0.0086
+        }
+      ],
+      "opened_at": "2026-12-24T07:38:27+00:00",
+      "now": 161.916,
+      "r_now": 0.0,
       "be": false
     }
   ],
@@ -720,651 +1411,9 @@
   "trades_today": {
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "log": [
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 101/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 102/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 103/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 104/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 105/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 106/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 107/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 108/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 109/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 110/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 111/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "ORDER",
-      "msg": "$EURGBP buy slice 112/112",
-      "amt": 0.01
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "OPEN",
-      "msg": "OPENED EURGBP LONG @ 0.83763 Grade A votes 11/13 SL 0.83679 TP 0.83904 risk $0.98 in 112 slices"
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83763 score +70 Grade A votes 11/13 -> LONG"
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.718 score -53 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:08:05+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.190 score -57 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:42+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,580.40 score -70 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:42+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,637.85 score +55 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:42+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,318.37 score +49 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:42+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06677 score -68 Grade A votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:42+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27368 score -71 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:42+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.872 score +68 Grade A votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:43+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64872 score -31 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:43+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.44006 score +49 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:43+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86654 score +34 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:43+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53667 score -42 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:43+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83755 score +51 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:43+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.680 score -54 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:34:43+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.164 score -58 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,578.03 score -70 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,611.65 score +53 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,324.07 score +51 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06697 score -66 Grade A votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27366 score -72 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.886 score +69 Grade A votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64863 score -35 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.44009 score +50 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86643 score +27 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53664 score -43 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83769 score +70 Grade A votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.731 score -44 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:39:24+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.185 score -56 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:02+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,581.54 score -70 Grade A votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:02+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,636.35 score +54 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:02+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,327.26 score +52 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:02+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06690 score -66 Grade A votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27360 score -71 Grade A votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.889 score +69 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64878 score -32 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43999 score +49 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86660 score +35 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53656 score -44 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83776 score +70 Grade A votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.722 score -36 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T15:53:03+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.168 score -56 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,586.71 score -56 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,656.05 score +56 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,330.00 score +52 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06695 score -58 Grade B votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27458 score -57 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.901 score +69 Grade A votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64948 score +18 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43772 score +12 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86664 score +36 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53668 score -33 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83717 score +15 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.747 score -22 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:48:30+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.341 score -36 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:41+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,589.40 score -48 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:41+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,636.75 score +54 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:41+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,332.16 score +52 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:41+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06708 score -56 Grade B votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27440 score -59 Grade B votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.902 score +69 Grade A votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64938 score +16 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43799 score +14 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86664 score +34 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53654 score -35 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83740 score +39 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.776 score -20 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T16:56:42+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.302 score -43 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,601.89 score -4 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,653.85 score +54 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,334.84 score +54 Grade B votes 11/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06726 score -56 Grade B votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27471 score -58 Grade B votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.852 score +48 Grade B votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.64983 score +21 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43658 score -19 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86628 score +1 Grade C votes 3/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53698 score -11 Grade C votes 3/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83728 score +19 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.737 score -18 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T17:23:33+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.293 score -43 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:36+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,602.28 score +6 Grade C votes 4/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:36+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,730.15 score +58 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:36+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,346.59 score +54 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:36+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06748 score -36 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:36+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27516 score -48 Grade B votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:36+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.716 score +4 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:37+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.65007 score +64 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:37+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43626 score -18 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:37+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86587 score -38 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:37+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53738 score +30 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:37+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83716 score +44 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:37+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.624 score -54 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T18:12:37+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.186 score -65 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,610.49 score +32 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,759.25 score +56 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,361.07 score +56 Grade B votes 10/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06724 score -58 Grade B votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27467 score -59 Grade B votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.856 score +68 Grade A votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.65006 score +65 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43697 score -24 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86595 score -37 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53747 score +32 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83728 score +42 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.740 score -32 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T19:52:15+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 206.306 score -21 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T20:11:46+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,612.20 score +32 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T20:11:46+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,788.15 score +58 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T20:11:46+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,360.39 score +56 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T20:11:46+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06732 score -43 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T20:11:46+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27473 score -58 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-23T20:11:46+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.836 score +66 Grade A votes 8/13 -> NO TRADE"
-    },
     {
       "t": "2026-12-23T20:11:46+00:00",
       "kind": "SCAN",
@@ -2844,6 +2893,748 @@
       "t": "2026-12-24T07:23:08+00:00",
       "kind": "SCAN",
       "msg": "GBPJPY 206.746 score +39 Grade C votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,652.10 score +41 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,879.70 score +47 Grade B votes 11/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,378.44 score +60 Grade B votes 10/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06870 score +22 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27704 score +21 Grade C votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 1/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 2/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 3/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 4/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 5/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 6/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 7/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 8/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 9/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 10/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 11/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 12/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 13/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 14/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 15/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 16/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 17/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 18/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 19/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 20/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 21/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 22/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 23/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 24/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 25/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 26/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 27/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 28/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 29/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 30/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 31/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 32/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 33/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 34/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 35/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 36/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 37/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 38/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 39/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 40/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 41/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 42/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 43/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 44/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 45/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 46/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 47/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 48/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 49/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 50/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 51/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 52/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 53/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 54/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 55/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 56/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 57/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 58/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 59/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 60/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 61/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 62/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 63/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 64/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 65/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 66/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 67/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 68/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 69/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 70/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 71/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 72/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 73/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 74/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 75/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 76/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 77/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 78/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 79/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 80/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 81/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 82/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 83/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 84/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 85/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 86/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 87/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 88/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 89/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 90/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 91/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 92/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 93/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 94/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 95/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 96/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 97/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 98/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 99/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 100/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 101/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 102/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 103/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 104/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 105/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 106/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 107/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 108/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 109/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 110/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 111/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "ORDER",
+      "msg": "$USDJPY buy slice 112/112",
+      "amt": 0.01
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "OPEN",
+      "msg": "OPENED USDJPY LONG @ 161.916 Grade A votes 10/13 SL 161.779 TP 162.145 risk $0.96 in 112 slices"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.916 score +70 Grade A votes 10/13 -> LONG"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.65153 score +55 Grade B votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43592 score -20 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86478 score -30 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53850 score +54 Grade B votes 10/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83688 score -30 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 173.011 score +47 Grade B votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T07:38:27+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 206.736 score +39 Grade C votes 8/13 -> NO TRADE"
     }
   ],
   "closed_today": [
@@ -2852,15 +3643,15 @@
       "t": "2026-12-24T03:59:06+00:00"
     }
   ],
-  "orders": 560,
+  "orders": 672,
   "scans": {
     "2026-12-21": 3,
     "2026-12-22": 64,
     "2026-12-23": 38,
-    "2026-12-24": 5
+    "2026-12-24": 6
   },
-  "setups_scanned": 1424,
-  "skeptic_vetoes": 503,
+  "setups_scanned": 1437,
+  "skeptic_vetoes": 509,
   "price_history": {
     "gold": [
       {
@@ -3294,6 +4085,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 3654.165
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 3652.1
       }
     ],
     "us100": [
@@ -3741,6 +4536,10 @@
       },
       {
         "t": "2026-12-24T07:23:08+00:00",
+        "p": 7378.44
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
         "p": 7378.44
       }
     ],
@@ -4252,6 +5051,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 27876.2
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 27879.7
       }
     ],
     "eurusd": [
@@ -4686,6 +5489,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 1.06882
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 1.0687
       }
     ],
     "usdjpy": [
@@ -5124,6 +5931,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 161.881
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 161.916
       }
     ],
     "audusd": [
@@ -5562,6 +6373,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 0.65157
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 0.65153
       }
     ],
     "usdcad": [
@@ -5996,6 +6811,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 1.43571
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 1.43592
       }
     ],
     "usdchf": [
@@ -6434,6 +7253,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 0.86434
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 0.86478
       }
     ],
     "nzdusd": [
@@ -6868,6 +7691,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 0.5386
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 0.5385
       }
     ],
     "eurgbp": [
@@ -7302,6 +8129,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 0.8368
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 0.83688
       }
     ],
     "eurjpy": [
@@ -7740,6 +8571,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 173.011
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 173.011
       }
     ],
     "gbpjpy": [
@@ -8174,6 +9009,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 206.746
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 206.736
       }
     ],
     "gbpusd": [
@@ -8608,6 +9447,10 @@
       {
         "t": "2026-12-24T07:23:08+00:00",
         "p": 1.27735
+      },
+      {
+        "t": "2026-12-24T07:38:27+00:00",
+        "p": 1.27704
       }
     ]
   },
