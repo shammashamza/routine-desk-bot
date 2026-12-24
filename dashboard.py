@@ -515,7 +515,7 @@ USD events are shown. Actual values refresh every 15 seconds around each release
     <div id="tape">__TAPE__</div></section>
 </div>
 
-<section class="panel section"><h3>🦶 FOOTPRINT · DERIV TICKS <span class="live">LIVE</span></h3>
+<section class="panel section"><h3>🦶 FOOTPRINT CHART · DERIV TICKS <span class="live">LIVE</span></h3>
 <div id="footprint">Loading footprint…</div>
 <p class="news-note">Last 4 × 15m columns · cell = buy ticks × sell ticks by tick direction (estimated volume, Deriv has no bid/ask volume) · gold row = POC (most ticks) · green = buy imbalance, red = sell imbalance.</p></section>
 <section class="panel section"><h3>⏳ TIME MACHINE · 2,000 SIMULATIONS × NEXT 20 TRADES <span class="live">SIM</span></h3>
@@ -901,28 +901,50 @@ function drawVortex(){
 }
 
 
-/* ---------- footprint ---------- */
+
+/* ---------- footprint chart ---------- */
 function renderFootprint(m){
   const el = $('footprint'); if (!el) return;
   const fp = m.footprint;
   if (!fp || !fp.rows || !fp.rows.length){ el.innerHTML = '<p class="muted">No tick footprint for ' + m.name + ' this scan.</p>'; return; }
   const dec = m.price < 10 ? 5 : m.price < 1000 ? 3 : 2;
-  let h = '<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:12px;text-align:center">';
-  h += '<tr><th style="text-align:left;padding:4px">' + m.name + ' price</th>' +
-    fp.cols.map(c => '<th style="padding:4px">' + fmtT(new Date(c*1000)) + '</th>').join('') + '<th style="padding:4px">Δ total</th></tr>';
-  fp.rows.forEach(r => {
-    const poc = Math.abs(r.price - fp.poc) < fp.step/2;
-    let tot = 0;
-    h += '<tr' + (poc ? ' style="background:rgba(255,209,102,.25);font-weight:800"' : '') +
-      '><td style="text-align:left;padding:3px 4px" class="num">' + r.price.toFixed(dec) + (poc ? ' POC' : '') + '</td>';
-    r.cells.forEach(c => {
-      const b = c[0], s2 = c[1]; tot += b - s2;
-      const bg = b > s2 * 1.5 && b >= 3 ? 'rgba(46,229,157,.28)' : s2 > b * 1.5 && s2 >= 3 ? 'rgba(255,90,90,.28)' : 'transparent';
-      h += '<td class="num" style="padding:3px 4px;background:' + bg + '">' + (b+s2 ? b + '×' + s2 : '·') + '</td>';
-    });
-    h += '<td class="num" style="padding:3px 4px;color:' + (tot>0?'#0a8a5c':tot<0?'#d33':'inherit') + '">' + (tot>0?'+':'') + tot + '</td></tr>';
+  const rows = fp.rows, n = rows.length;
+  const maxCell = Math.max(1, ...rows.flatMap(r => r.cells.map(c => c[0] + c[1])));
+  const W = 720, H = Math.max(300, n * 26 + 70), padL = 86, padT = 34, padB = 46;
+  const colW = (W - padL - 70) / 4, rowH = (H - padT - padB) / n;
+  let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;display:block" role="img" aria-label="Footprint chart ' + m.name + '">';
+  svg += '<text x="' + padL + '" y="20" font-size="15" font-weight="800" fill="currentColor">' + m.name +
+    ' footprint · buy×sell ticks</text>';
+  fp.cols.forEach((c, i) => {
+    const x = padL + i * colW + colW / 2;
+    svg += '<text x="' + x + '" y="' + (H - 24) + '" font-size="12" text-anchor="middle" fill="currentColor" opacity=".7">' +
+      fmtT(new Date(c * 1000)) + '</text>';
+    let d = 0; rows.forEach(r => { d += r.cells[i][0] - r.cells[i][1]; });
+    svg += '<text x="' + x + '" y="' + (H - 6) + '" font-size="12" font-weight="800" text-anchor="middle" fill="' +
+      (d > 0 ? '#0a8a5c' : d < 0 ? '#d33' : 'currentColor') + '">Δ ' + (d > 0 ? '+' : '') + d + '</text>';
   });
-  el.innerHTML = h + '</table></div>';
+  rows.forEach((r, ri) => {
+    const y = padT + ri * rowH;
+    const poc = Math.abs(r.price - fp.poc) < fp.step / 2;
+    if (poc) svg += '<rect x="0" y="' + y + '" width="' + W + '" height="' + rowH + '" fill="rgba(255,209,102,.28)"/>';
+    svg += '<text x="' + (padL - 8) + '" y="' + (y + rowH / 2 + 4) + '" font-size="12" text-anchor="end" ' +
+      (poc ? 'font-weight="800"' : '') + ' fill="currentColor">' + r.price.toFixed(dec) + (poc ? ' POC' : '') + '</text>';
+    let tot = 0;
+    r.cells.forEach((c, ci) => {
+      const b = c[0], s2 = c[1]; tot += b - s2;
+      const x = padL + ci * colW, cx = x + colW / 2;
+      const bw = (b / maxCell) * (colW / 2 - 14), sw = (s2 / maxCell) * (colW / 2 - 14);
+      if (s2) svg += '<rect x="' + (cx - sw) + '" y="' + (y + 2) + '" width="' + sw + '" height="' + (rowH - 4) + '" rx="3" fill="rgba(255,90,90,.75)"/>';
+      if (b) svg += '<rect x="' + cx + '" y="' + (y + 2) + '" width="' + bw + '" height="' + (rowH - 4) + '" rx="3" fill="rgba(46,201,140,.85)"/>';
+      if (b + s2) svg += '<text x="' + cx + '" y="' + (y + rowH / 2 + 4) + '" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor">' +
+        b + '×' + s2 + '</text>';
+      svg += '<line x1="' + cx + '" y1="' + y + '" x2="' + cx + '" y2="' + (y + rowH) + '" stroke="currentColor" opacity=".12"/>';
+    });
+    svg += '<text x="' + (W - 62) + '" y="' + (y + rowH / 2 + 4) + '" font-size="12" font-weight="800" fill="' +
+      (tot > 0 ? '#0a8a5c' : tot < 0 ? '#d33' : 'currentColor') + '">' + (tot > 0 ? '+' : '') + tot + '</text>';
+  });
+  svg += '<text x="' + (W - 62) + '" y="20" font-size="12" font-weight="800" fill="currentColor">Δ level</text>';
+  el.innerHTML = svg + '</svg>';
 }
 
 /* ---------- focus render ---------- */
