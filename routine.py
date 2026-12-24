@@ -82,7 +82,133 @@ def now_iso():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
-def fetch_market(m):
+
+# --- Deriv public feed (Shammas 2026-12-24: switch from TradingView/Yahoo) ---
+DERIV_SYMBOLS = {"gold":"frxXAUUSD","nasdaq":"OTC_NDX","spx":"OTC_SPC","eurusd":"frxEURUSD",
+ "gbpusd":"frxGBPUSD","usdjpy":"frxUSDJPY","audusd":"frxAUDUSD","usdcad":"frxUSDCAD",
+ "usdchf":"frxUSDCHF","nzdusd":"frxNZDUSD","eurgbp":"frxEURGBP","eurjpy":"frxEURJPY","gbpjpy":"frxGBPJPY"}
+
+def _deriv_ws():
+    import socket, ssl, base64, struct, urllib.parse
+    host, path = "api.derivws.com", "/trading/v1/options/ws/public"
+    proxy = os.environ.get("https_proxy") or os.environ.get("HTTPS_PROXY")
+    if proxy:
+        u = urllib.parse.urlparse(proxy)
+        raw = socket.create_connection((u.hostname, u.port or 3128), timeout=15)
+        auth = ""
+        if u.username:
+            auth = "Proxy-Authorization: Basic " + base64.b64encode(f"{u.username}:{u.password}".encode()).decode() + "\r\n"
+        raw.sendall(f"CONNECT {host}:443 HTTP/1.1\r\nHost: {host}:443\r\n{auth}\r\n".encode())
+        buf = b""
+        while b"\r\n\r\n" not in buf: buf += raw.recv(4096)
+        if b"200" not in buf.split(b"\r\n")[0]: raise ConnectionError("proxy CONNECT failed")
+    else:
+        raw = socket.create_connection((host, 443), timeout=15)
+    cafile = "/run/hatch/egress-tls/ca-bundle.pem"
+    ctx = ssl.create_default_context(cafile=cafile) if os.path.exists(cafile) else ssl.create_default_context()
+    s = ctx.wrap_socket(raw, server_hostname=host)
+    key = base64.b64encode(os.urandom(16)).decode()
+    s.sendall(f"GET {path} HTTP/1.1\r\nHost: {host}\r\nUpgrade: websocket\r\nConnection: Upgrade\r\nSec-WebSocket-Key: {key}\r\nSec-WebSocket-Version: 13\r\n\r\n".encode())
+    buf = b""
+    while b"\r\n\r\n" not in buf: buf += s.recv(4096)
+    if b"101" not in buf.split(b"\r\n")[0]: raise ConnectionError("Deriv WS upgrade failed")
+    return s, buf.split(b"\r\n\r\n", 1)[1]
+
+def _ws_send(s, text):
+    import struct
+    data = text.encode(); mask = os.urandom(4)
+    hdr = bytearray([0x81]); n = len(data)
+    if n < 126: hdr.append(0x80 | n)
+    elif n < 65536: hdr.append(0x80 | 126); hdr += struct.pack(">H", n)
+    else: hdr.append(0x80 | 127); hdr += struct.pack(">Q", n)
+    hdr += mask
+    s.sendall(bytes(hdr) + bytes(b ^ mask[i % 4] for i, b in enumerate(data)))
+
+def _ws_recv(s, buf):
+    import struct
+    while True:
+        while len(buf) < 2: buf += s.recv(65536)
+        op = buf[0] & 0x0f; n = buf[1] & 0x7f; i = 2
+        if n == 126:
+            while len(buf) < 4: buf += s.recv(65536)
+            n = struct.unpack(">H", buf[2:4])[0]; i = 4
+        elif n == 127:
+            while len(buf) < 10: buf += s.recv(65536)
+            n = struct.unpack(">Q", buf[2:10])[0]; i = 10
+        while len(buf) < i + n: buf += s.recv(65536)
+        payload = buf[i:i+n]; buf = buf[i+n:]
+        if op == 1: return payload.decode(), buf
+
+def _ema(vals, p):
+    k = 2 / (p + 1); e = vals[0]
+    for v in vals[1:]: e = v * k + e * (1 - k)
+    return e
+
+def _ema_series(vals, p):
+    k = 2 / (p + 1); e = vals[0]; out = [e]
+    for v in vals[1:]: e = v * k + e * (1 - k); out.append(e)
+    return out
+
+def _rsi(closes, p=14):
+    gains = losses = 0.0
+    for i in range(1, len(closes)):
+        d = closes[i] - closes[i-1]
+        gains = (gains * (p-1) + max(d, 0)) / p if i > 1 else max(d, 0)
+        losses = (losses * (p-1) + max(-d, 0)) / p if i > 1 else max(-d, 0)
+    if losses == 0: return 100.0
+    return 100 - 100 / (1 + gains / losses)
+
+def _atr(candles, p=14):
+    trs = []
+    for i in range(1, len(candles)):
+        h, l, pc = candles[i]["high"], candles[i]["low"], candles[i-1]["close"]
+        trs.append(max(h-l, abs(h-pc), abs(l-pc)))
+    a = trs[0]
+    for t in trs[1:]: a = (a * (p-1) + t) / p
+    return a
+
+def fetch_market_deriv(m):
+    sym = DERIV_SYMBOLS[m["id"]]
+    s, buf = _deriv_ws()
+    try:
+        reads = []; price = None; day_high = day_low = change = None
+        for label, gran in (("15m", 900), ("1h", 3600), ("4h", 14400)):
+            _ws_send(s, json.dumps({"ticks_history": sym, "style": "candles",
+                                    "granularity": gran, "count": 120, "end": "latest"}))
+            msg, buf = _ws_recv(s, buf)
+            candles = json.loads(msg).get("candles") or []
+            if len(candles) < 30: raise ValueError(f"Deriv {sym} {label}: {len(candles)} candles")
+            closes = [float(c["close"]) for c in candles]
+            price = closes[-1]
+            e9, e21, r = _ema(closes, 9), _ema(closes, 21), _rsi(closes)
+            macd = [a-b for a, b in zip(_ema_series(closes, 12), _ema_series(closes, 26))]
+            mh = macd[-1] - _ema(macd[-60:], 9)
+            score = (30 if e9 > e21 else -30) + (15 if price > e21 else -15)
+            score += max(-20, min(20, (r - 50) * 0.8))
+            if r > 75: score -= 15
+            if r < 25: score += 15
+            score += 20 if mh > 0 else -20
+            last = candles[-1]
+            reads.append({"label": label, "ema9": e9, "ema21": e21, "rsi": round(r, 1),
+                          "macd_hist": mh, "score": round(score, 1), "atr": _atr(candles),
+                          "open": float(last["open"]), "high": float(last["high"]),
+                          "low": float(last["low"]), "close": price})
+            if label == "1h":
+                day = candles[-24:]
+                day_high = max(float(c["high"]) for c in day)
+                day_low = min(float(c["low"]) for c in day)
+                change = (price / float(day[0]["open"]) - 1) * 100
+    finally:
+        try: s.close()
+        except Exception: pass
+    composite = round(reads[0]["score"] * 0.25 + reads[1]["score"] * 0.4 + reads[2]["score"] * 0.35, 1)
+    aligned = sum(1 for r in reads if (r["score"] > 0) == (composite > 0) and abs(r["score"]) >= 20)
+    return {**m, "price": price, "change_pct": change or 0,
+            "day_high": day_high or price, "day_low": day_low or price,
+            "reads": reads, "score": composite, "aligned": aligned,
+            "atr1h": reads[1]["atr"], "adx1h": 25.0, "bid": 0, "ask": 0, "feed": "Deriv"}
+
+def fetch_market_tv(m):
     suffixes = [("15m", "|15"), ("1h", "|60"), ("4h", "|240")]
     fields = ["close", "change", "high", "low", "volume", "bid", "ask", "ADX|60"]
     for _, s in suffixes:
@@ -119,6 +245,14 @@ def fetch_market(m):
             "atr1h": reads[1]["atr"], "adx1h": float(d.get("ADX|60") or 0),
             "bid": float(d.get("bid") or 0), "ask": float(d.get("ask") or 0)}
 
+
+
+def fetch_market(m):
+    try:
+        return fetch_market_deriv(m)
+    except Exception as e:
+        print(f"  (Deriv feed failed for {m['name']}: {e} — TradingView fallback)", file=sys.stderr)
+        return fetch_market_tv(m)
 
 def scan_news(limit=20):
     feeds = ["https://www.investing.com/rss/news_11.rss", "https://www.fxstreet.com/rss/news"]
