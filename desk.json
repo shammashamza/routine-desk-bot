@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:21:30+00:00",
+  "generated_at": "2026-12-24T14:23:26+00:00",
   "paper": true,
   "balance": 96.03,
   "start_balance": 100.0,
@@ -691,8 +691,8 @@
         }
       ],
       "opened_at": "2026-12-24T01:52:46+00:00",
-      "now": 0.65244,
-      "r_now": 1440000.0,
+      "now": 0.65242,
+      "r_now": 1420000.0,
       "be": true
     },
     {
@@ -1382,8 +1382,8 @@
         }
       ],
       "opened_at": "2026-12-24T07:38:27+00:00",
-      "now": 161.862,
-      "r_now": -0.39,
+      "now": 161.86,
+      "r_now": -0.41,
       "be": false
     }
   ],
@@ -1415,52 +1415,52 @@
     {
       "id": "gold",
       "name": "GOLD",
-      "price": 3636.685,
-      "change_pct": 0.30477419817493284,
+      "price": 3638.055,
+      "change_pct": 0.3425606824735423,
       "day_high": 3662.565,
       "day_low": 3606.64,
-      "score": 12.6,
+      "score": 12.9,
       "aligned": 2,
       "atr1h": 11.723877725738186,
       "reads": [
         {
           "label": "15m",
-          "ema9": 3640.9258375103664,
-          "ema21": 3643.328840641511,
-          "rsi": 39.1,
-          "macd_hist": -0.9064534812529861,
-          "score": -63.0,
-          "atr": 5.22883180177822,
+          "ema9": 3641.1108375103663,
+          "ema21": 3643.4129315506016,
+          "rsi": 40.9,
+          "macd_hist": -0.8474221422217785,
+          "score": -62.7,
+          "atr": 5.288117516063929,
           "open": 3637.395,
-          "high": 3638.285,
+          "high": 3639.115,
           "low": 3634.44,
-          "close": 3637.4
+          "close": 3638.325
         },
         {
           "label": "1h",
-          "ema9": 3642.3597530955135,
-          "ema21": 3634.0566870788266,
-          "rsi": 54.6,
-          "macd_hist": -1.1321020599111957,
-          "score": 25.2,
+          "ema9": 3642.5447530955134,
+          "ema21": 3634.1407779879173,
+          "rsi": 55.3,
+          "macd_hist": -1.0730707208799881,
+          "score": 25.5,
           "atr": 11.723877725738186,
           "open": 3643.805,
           "high": 3643.975,
           "low": 3634.44,
-          "close": 3637.4
+          "close": 3638.325
         },
         {
           "label": "4h",
-          "ema9": 3630.149713820854,
-          "ema21": 3627.7662954567313,
-          "rsi": 51.9,
-          "macd_hist": 8.004894218186521,
-          "score": 52.3,
+          "ema9": 3630.3347138208537,
+          "ema21": 3627.850386365822,
+          "rsi": 52.1,
+          "macd_hist": 8.063925557218093,
+          "score": 52.5,
           "atr": 25.753498741287956,
           "open": 3643.805,
           "high": 3643.975,
           "low": 3634.44,
-          "close": 3637.4
+          "close": 3638.325
         }
       ],
       "grade": "C",
@@ -1470,21 +1470,21 @@
           "role": "Trend scanner",
           "vote": "NO",
           "conf": 13,
-          "reason": "2/3 TF aligned, score +13 (15m -63 / 1h +25 / 4h +52)"
+          "reason": "2/3 TF aligned, score +13 (15m -63 / 1h +26 / 4h +52)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 22,
-          "reason": "Headline sentiment +1, day +0.30%"
+          "conf": 39,
+          "reason": "Headline sentiment +2, day +0.34%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "LONG",
-          "conf": 46,
-          "reason": "Price at 54% of day range, ATR 0.32% (proxy, no order-book feed)"
+          "conf": 44,
+          "reason": "Price at 56% of day range, ATR 0.32% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -1526,7 +1526,7 @@
           "role": "Trend regime + session",
           "vote": "LONG",
           "conf": 53,
-          "reason": "ADX(1h) 21 (weak trend), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 21 (weak trend), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -1546,22 +1546,22 @@
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "LONG",
-          "conf": 54,
-          "reason": "15m body 0% in direction, rejection wick 77% \u2014 confirmed"
+          "conf": 58,
+          "reason": "15m body 20% in direction, rejection wick 63% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "LONG",
           "conf": 94,
-          "reason": "Spread 1.1% of 1h ATR (acceptable)"
+          "reason": "Spread 1.2% of 1h ATR (acceptable)"
         }
       ],
       "tm": {
         "sims": 2000,
         "trades": 20,
         "p_win": 0.368,
-        "ev_r": -0.019,
+        "ev_r": -0.018,
         "median": 94.61,
         "p10": 89.71,
         "p90": 102.46,
@@ -1605,7 +1605,7 @@
             94.67,
             96.25,
             95.28,
-            94.33,
+            96.87,
             95.9,
             94.94,
             96.53,
@@ -1644,52 +1644,52 @@
     {
       "id": "nasdaq",
       "name": "NASDAQ",
-      "price": 27971.9,
-      "change_pct": 0.2092177620148009,
+      "price": 27970.4,
+      "change_pct": 0.2038440181274346,
       "day_high": 28000.1,
       "day_low": 27785.1,
-      "score": 39.0,
+      "score": 38.2,
       "aligned": 3,
       "atr1h": 68.62160508018181,
       "reads": [
         {
           "label": "15m",
-          "ema9": 27953.194051108694,
-          "ema21": 27940.69602100181,
-          "rsi": 64.3,
-          "macd_hist": -0.186877126444708,
-          "score": 38.5,
+          "ema9": 27952.774051108696,
+          "ema21": 27940.5051119109,
+          "rsi": 63.8,
+          "macd_hist": -0.32089422045985216,
+          "score": 38.1,
           "atr": 26.01374965560427,
           "open": 27954.4,
           "high": 27977.0,
           "low": 27951.4,
-          "close": 27973.0
+          "close": 27970.9
         },
         {
           "label": "1h",
-          "ema9": 27930.34715739419,
-          "ema21": 27863.976341245423,
-          "rsi": 66.2,
-          "macd_hist": -2.427879154530544,
-          "score": 40.5,
+          "ema9": 27929.92715739419,
+          "ema21": 27863.785432154516,
+          "rsi": 66.0,
+          "macd_hist": -2.5618962485486065,
+          "score": 38.6,
           "atr": 68.62160508018181,
           "open": 27953.4,
           "high": 27977.0,
           "low": 27936.2,
-          "close": 27973.0
+          "close": 27970.9
         },
         {
           "label": "4h",
-          "ema9": 27835.610494419154,
-          "ema21": 27667.557082470707,
+          "ema9": 27835.190494419152,
+          "ema21": 27667.366173379796,
           "rsi": 64.0,
-          "macd_hist": -0.11441476257340355,
+          "macd_hist": -0.24843185658852462,
           "score": 37.7,
           "atr": 190.91002651437853,
           "open": 27953.4,
           "high": 27977.0,
           "low": 27936.2,
-          "close": 27973.0
+          "close": 27970.9
         }
       ],
       "grade": "C",
@@ -1698,22 +1698,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "NO",
-          "conf": 39,
-          "reason": "3/3 TF aligned, score +39 (15m +38 / 1h +40 / 4h +38)"
+          "conf": 38,
+          "reason": "3/3 TF aligned, score +38 (15m +38 / 1h +39 / 4h +38)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 20,
-          "reason": "Headline sentiment +1, day +0.21%"
+          "conf": 36,
+          "reason": "Headline sentiment +2, day +0.20%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 13,
-          "reason": "Price at 87% of day range, ATR 0.25% (proxy, no order-book feed)"
+          "conf": 14,
+          "reason": "Price at 86% of day range, ATR 0.25% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -1741,7 +1741,7 @@
           "role": "Monte Carlo simulator",
           "vote": "LONG",
           "conf": 66,
-          "reason": "2,000 sims x 20 trades: median $99.77, 10th $92.12, 90th $105.22, EV +0.14R/trade"
+          "reason": "2,000 sims x 20 trades: median $99.77, 10th $92.12, 90th $105.22, EV +0.13R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -1755,7 +1755,7 @@
           "role": "Trend regime + session",
           "vote": "LONG",
           "conf": 87,
-          "reason": "ADX(1h) 35 (trending), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 35 (trending), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -1769,14 +1769,14 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "No direct USD exposure"
+          "reason": "No duplicate USD exposure (DXY feed unavailable)"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "LONG",
-          "conf": 59,
-          "reason": "15m body 73% in direction, rejection wick 12% \u2014 confirmed"
+          "conf": 53,
+          "reason": "15m body 64% in direction, rejection wick 12% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
@@ -1789,8 +1789,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.426,
-        "ev_r": 0.135,
+        "p_win": 0.424,
+        "ev_r": 0.131,
         "median": 99.77,
         "p10": 92.12,
         "p90": 105.22,
@@ -1825,14 +1825,14 @@
             95.69,
             97.28,
             96.31,
-            95.35,
+            97.91,
             96.94,
             95.97,
             97.57,
             96.59,
             98.2,
             97.22,
-            96.25,
+            98.84,
             97.85,
             96.87,
             98.49,
@@ -1934,8 +1934,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 32,
-          "reason": "Headline sentiment +1, day +0.82%"
+          "conf": 48,
+          "reason": "Headline sentiment +2, day +0.82%"
         },
         {
           "agent": "BOOK",
@@ -1984,7 +1984,7 @@
           "role": "Trend regime + session",
           "vote": "LONG",
           "conf": 100,
-          "reason": "ADX(1h) 43 (trending), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 43 (trending), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -1998,7 +1998,7 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "No direct USD exposure"
+          "reason": "No duplicate USD exposure (DXY feed unavailable)"
         },
         {
           "agent": "CANDLE",
@@ -2037,7 +2037,7 @@
             92.51,
             94.06,
             93.12,
-            92.18,
+            94.67,
             93.72,
             92.78,
             94.33,
@@ -2064,7 +2064,7 @@
             98.84,
             100.49,
             99.48,
-            101.14,
+            98.49,
             100.13,
             99.13,
             100.78,
@@ -2084,7 +2084,7 @@
             104.61,
             103.56,
             105.29,
-            104.23,
+            107.04,
             105.97,
             107.74,
             106.66,
@@ -2102,52 +2102,52 @@
     {
       "id": "eurusd",
       "name": "EURUSD",
-      "price": 1.07074,
-      "change_pct": 0.29411764705881605,
+      "price": 1.07067,
+      "change_pct": 0.28756088422629317,
       "day_high": 1.07078,
       "day_low": 1.06724,
-      "score": 50.2,
+      "score": 49.0,
       "aligned": 2,
       "atr1h": 0.0008762108601519201,
       "reads": [
         {
           "label": "15m",
-          "ema9": 1.0698912805103018,
-          "ema21": 1.0693164661076546,
-          "rsi": 76.3,
-          "macd_hist": 0.00016754930167753182,
+          "ema9": 1.0698772805103018,
+          "ema21": 1.069310102471291,
+          "rsi": 75.8,
+          "macd_hist": 0.0001630820652102114,
           "score": 68.1,
           "atr": 0.000464287376635207,
           "open": 1.0704,
           "high": 1.07078,
           "low": 1.07039,
-          "close": 1.07074
+          "close": 1.07067
         },
         {
           "label": "1h",
-          "ema9": 1.0692991323701222,
-          "ema21": 1.0687463765146474,
-          "rsi": 67.9,
-          "macd_hist": 0.0002860686957279739,
-          "score": 73.3,
+          "ema9": 1.0692851323701222,
+          "ema21": 1.0687400128782838,
+          "rsi": 67.6,
+          "macd_hist": 0.0002816014592608311,
+          "score": 71.7,
           "atr": 0.0008762108601519201,
           "open": 1.07019,
           "high": 1.07078,
           "low": 1.06986,
-          "close": 1.07074
+          "close": 1.07067
         },
         {
           "label": "4h",
-          "ema9": 1.0691732350879215,
-          "ema21": 1.0693512220230466,
-          "rsi": 53.9,
-          "macd_hist": 0.0003624470410767423,
-          "score": 11.0,
+          "ema9": 1.0691592350879215,
+          "ema21": 1.069344858386683,
+          "rsi": 53.7,
+          "macd_hist": 0.00035797980460959956,
+          "score": 9.5,
           "atr": 0.0019071121082152001,
           "open": 1.07019,
           "high": 1.07078,
           "low": 1.06986,
-          "close": 1.07074
+          "close": 1.07067
         }
       ],
       "grade": "B",
@@ -2156,22 +2156,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "LONG",
-          "conf": 50,
-          "reason": "2/3 TF aligned, score +50 (15m +68 / 1h +73 / 4h +11)"
+          "conf": 49,
+          "reason": "2/3 TF aligned, score +49 (15m +68 / 1h +72 / 4h +10)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 22,
-          "reason": "Headline sentiment +1, day +0.29%"
+          "conf": 38,
+          "reason": "Headline sentiment +2, day +0.29%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 1,
-          "reason": "Price at 99% of day range, ATR 0.08% (proxy, no order-book feed)"
+          "conf": 3,
+          "reason": "Price at 97% of day range, ATR 0.08% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -2198,8 +2198,8 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "LONG",
-          "conf": 74,
-          "reason": "2,000 sims x 20 trades: median $99.77, 10th $92.12, 90th $108.05, EV +0.20R/trade"
+          "conf": 73,
+          "reason": "2,000 sims x 20 trades: median $99.77, 10th $92.12, 90th $108.05, EV +0.19R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -2213,7 +2213,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 44,
-          "reason": "ADX(1h) 18 (chop), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 18 (chop), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -2233,8 +2233,8 @@
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "LONG",
-          "conf": 63,
-          "reason": "15m body 87% in direction, rejection wick 3% \u2014 confirmed"
+          "conf": 50,
+          "reason": "15m body 69% in direction, rejection wick 3% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
@@ -2247,8 +2247,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.45,
-        "ev_r": 0.201,
+        "p_win": 0.448,
+        "ev_r": 0.194,
         "median": 99.77,
         "p10": 92.12,
         "p90": 108.05,
@@ -2303,12 +2303,12 @@
             96.03,
             97.63,
             99.26,
-            98.27,
+            100.91,
             99.9,
             101.57,
             100.55,
             102.23,
-            101.21,
+            103.93,
             102.89,
             104.61,
             103.56,
@@ -2319,7 +2319,7 @@
             106.66,
             105.59,
             107.35,
-            106.28,
+            109.14,
             108.05
           ]
         }
@@ -2331,52 +2331,52 @@
     {
       "id": "gbpusd",
       "name": "GBPUSD",
-      "price": 1.27862,
-      "change_pct": 0.24303813346714304,
+      "price": 1.27852,
+      "change_pct": 0.23519819367788147,
       "day_high": 1.27887,
       "day_low": 1.27488,
-      "score": 47.8,
+      "score": 45.5,
       "aligned": 2,
       "atr1h": 0.0011717283882342595,
       "reads": [
         {
           "label": "15m",
-          "ema9": 1.2782668251090565,
-          "ema21": 1.2778304185430793,
-          "rsi": 62.5,
-          "macd_hist": 6.375186266097832e-05,
-          "score": 70.7,
+          "ema9": 1.2782388251090566,
+          "ema21": 1.277817691270352,
+          "rsi": 61.3,
+          "macd_hist": 5.481738972651519e-05,
+          "score": 69.9,
           "atr": 0.000640183208200427,
           "open": 1.27843,
           "high": 1.27876,
           "low": 1.27834,
-          "close": 1.27868
+          "close": 1.27854
         },
         {
           "label": "1h",
-          "ema9": 1.2776992494978057,
-          "ema21": 1.277060232449643,
-          "rsi": 61.7,
-          "macd_hist": 0.00027658768271391997,
-          "score": 68.0,
+          "ema9": 1.2776712494978057,
+          "ema21": 1.2770475051769157,
+          "rsi": 60.7,
+          "macd_hist": 0.0002676532097794568,
+          "score": 64.2,
           "atr": 0.0011717283882342595,
           "open": 1.27864,
           "high": 1.27876,
           "low": 1.27796,
-          "close": 1.27868
+          "close": 1.27854
         },
         {
           "label": "4h",
-          "ema9": 1.2774601903572766,
-          "ema21": 1.2776791811742927,
-          "rsi": 52.0,
-          "macd_hist": 0.0004026238704410792,
-          "score": 8.4,
+          "ema9": 1.2774321903572767,
+          "ema21": 1.2776664539015654,
+          "rsi": 51.5,
+          "macd_hist": 0.0003936893975064384,
+          "score": 6.8,
           "atr": 0.0024171020687807744,
           "open": 1.27864,
           "high": 1.27876,
           "low": 1.27796,
-          "close": 1.27868
+          "close": 1.27854
         }
       ],
       "grade": "B",
@@ -2385,22 +2385,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "LONG",
-          "conf": 48,
-          "reason": "2/3 TF aligned, score +48 (15m +71 / 1h +68 / 4h +8)"
+          "conf": 46,
+          "reason": "2/3 TF aligned, score +46 (15m +70 / 1h +64 / 4h +7)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 21,
-          "reason": "Headline sentiment +1, day +0.24%"
+          "conf": 37,
+          "reason": "Headline sentiment +2, day +0.24%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 6,
-          "reason": "Price at 94% of day range, ATR 0.09% (proxy, no order-book feed)"
+          "conf": 9,
+          "reason": "Price at 91% of day range, ATR 0.09% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -2427,8 +2427,8 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "LONG",
-          "conf": 72,
-          "reason": "2,000 sims x 20 trades: median $99.77, 10th $92.12, 90th $108.05, EV +0.19R/trade"
+          "conf": 71,
+          "reason": "2,000 sims x 20 trades: median $99.77, 10th $92.12, 90th $108.05, EV +0.17R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -2442,7 +2442,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 46,
-          "reason": "ADX(1h) 18 (weak trend), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 18 (weak trend), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -2461,23 +2461,23 @@
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "LONG",
-          "conf": 57,
-          "reason": "15m body 60% in direction, rejection wick 21% \u2014 confirmed"
+          "vote": "NO",
+          "conf": 33,
+          "reason": "15m body 26% in direction, rejection wick 21% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "LONG",
-          "conf": 87,
-          "reason": "Spread 2.6% of 1h ATR (acceptable)"
+          "conf": 96,
+          "reason": "Spread 0.9% of 1h ATR (acceptable)"
         }
       ],
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.445,
-        "ev_r": 0.187,
+        "p_win": 0.44,
+        "ev_r": 0.174,
         "median": 99.77,
         "p10": 92.12,
         "p90": 108.05,
@@ -2490,7 +2490,7 @@
             94.73,
             93.78,
             92.85,
-            94.39,
+            91.92,
             93.45,
             92.51,
             91.59,
@@ -2541,7 +2541,7 @@
             102.89,
             101.86,
             103.56,
-            102.53,
+            105.29,
             104.23,
             105.97,
             104.91,
@@ -2553,59 +2553,59 @@
           ]
         }
       },
-      "agree": 8,
+      "agree": 7,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "usdjpy",
       "name": "USDJPY",
-      "price": 161.862,
-      "change_pct": 0.022246116198881123,
+      "price": 161.86,
+      "change_pct": 0.021010220854510545,
       "day_high": 161.988,
       "day_low": 161.715,
-      "score": 17.5,
+      "score": 17.1,
       "aligned": 2,
-      "atr1h": 0.0794065157976513,
+      "atr1h": 0.07983508722622275,
       "reads": [
         {
           "label": "15m",
-          "ema9": 161.9321884812782,
-          "ema21": 161.93587387215933,
-          "rsi": 34.2,
-          "macd_hist": -0.012023179272422486,
-          "score": -67.0,
-          "atr": 0.03210055664107569,
+          "ema9": 161.93178848127818,
+          "ema21": 161.9356920539775,
+          "rsi": 33.9,
+          "macd_hist": -0.012150814600057774,
+          "score": -67.2,
+          "atr": 0.03252912806964713,
           "open": 161.907,
           "high": 161.911,
-          "low": 161.858,
-          "close": 161.867
+          "low": 161.852,
+          "close": 161.865
         },
         {
           "label": "1h",
-          "ema9": 161.9138636357953,
-          "ema21": 161.87250128622247,
-          "rsi": 51.5,
-          "macd_hist": 0.0005799095198510615,
-          "score": 32.3,
-          "atr": 0.0794065157976513,
+          "ema9": 161.9134636357953,
+          "ema21": 161.87231946804067,
+          "rsi": 51.3,
+          "macd_hist": 0.00045227419223851234,
+          "score": 31.5,
+          "atr": 0.07983508722622275,
           "open": 161.958,
           "high": 161.96,
-          "low": 161.858,
-          "close": 161.867
+          "low": 161.852,
+          "close": 161.865
         },
         {
           "label": "4h",
-          "ema9": 161.84002291055052,
-          "ema21": 161.76919223873406,
-          "rsi": 54.3,
-          "macd_hist": 0.021828872774325783,
+          "ema9": 161.83962291055053,
+          "ema21": 161.76901042055223,
+          "rsi": 54.2,
+          "macd_hist": 0.02170123744669049,
           "score": 60.9,
-          "atr": 0.20587522558180563,
+          "atr": 0.20630379701037707,
           "open": 161.958,
           "high": 161.96,
-          "low": 161.858,
-          "close": 161.867
+          "low": 161.852,
+          "close": 161.865
         }
       ],
       "grade": "C",
@@ -2614,22 +2614,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "NO",
-          "conf": 18,
-          "reason": "2/3 TF aligned, score +18 (15m -67 / 1h +32 / 4h +61)"
+          "conf": 17,
+          "reason": "2/3 TF aligned, score +17 (15m -67 / 1h +32 / 4h +61)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 16,
-          "reason": "Headline sentiment +1, day +0.02%"
+          "conf": 32,
+          "reason": "Headline sentiment +2, day +0.02%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "LONG",
-          "conf": 46,
-          "reason": "Price at 54% of day range, ATR 0.05% (proxy, no order-book feed)"
+          "conf": 47,
+          "reason": "Price at 53% of day range, ATR 0.05% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -2671,7 +2671,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 40,
-          "reason": "ADX(1h) 16 (chop), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 16 (chop), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -2683,16 +2683,16 @@
         {
           "agent": "CORRELATION",
           "role": "DXY + exposure check",
-          "vote": "NO",
+          "vote": "LONG",
           "conf": 60,
-          "reason": "DXY -0.25% today \u2014 against this USD direction"
+          "reason": "No duplicate USD exposure (DXY feed unavailable)"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "NO",
           "conf": 0,
-          "reason": "15m body -75% in direction, rejection wick 17% \u2014 no confirmation yet"
+          "reason": "15m body -71% in direction, rejection wick 22% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -2705,8 +2705,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.379,
-        "ev_r": 0.009,
+        "p_win": 0.378,
+        "ev_r": 0.007,
         "median": 94.61,
         "p10": 89.71,
         "p90": 102.46,
@@ -2731,7 +2731,7 @@
             90.94,
             90.03,
             89.13,
-            88.24,
+            90.61,
             89.71
           ],
           "median": [
@@ -2774,7 +2774,7 @@
             101.5,
             103.19,
             102.16,
-            103.86,
+            101.14,
             102.82,
             101.8,
             103.49,
@@ -2782,59 +2782,59 @@
           ]
         }
       },
-      "agree": 5,
+      "agree": 6,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "audusd",
       "name": "AUDUSD",
-      "price": 0.65244,
-      "change_pct": 0.2858987365120312,
+      "price": 0.65242,
+      "change_pct": 0.2828245565495331,
       "day_high": 0.65247,
       "day_low": 0.64931,
-      "score": 70.5,
+      "score": 70.3,
       "aligned": 3,
       "atr1h": 0.0006490210130203721,
       "reads": [
         {
           "label": "15m",
-          "ema9": 0.6520066541732895,
-          "ema21": 0.6517866754313065,
-          "rsi": 66.1,
-          "macd_hist": 8.891966780384227e-05,
-          "score": 71.2,
+          "ema9": 0.6520026541732895,
+          "ema21": 0.6517848572494883,
+          "rsi": 65.8,
+          "macd_hist": 8.764331452752847e-05,
+          "score": 71.0,
           "atr": 0.0003189889119681476,
           "open": 0.65236,
           "high": 0.65247,
           "low": 0.65234,
-          "close": 0.65244
+          "close": 0.65242
         },
         {
           "label": "1h",
-          "ema9": 0.6517488903358127,
-          "ema21": 0.6512163813209154,
-          "rsi": 66.1,
-          "macd_hist": 5.405949543297532e-05,
-          "score": 71.7,
+          "ema9": 0.6517448903358127,
+          "ema21": 0.6512145631390972,
+          "rsi": 66.0,
+          "macd_hist": 5.2783142156572686e-05,
+          "score": 71.6,
           "atr": 0.0006490210130203721,
           "open": 0.65229,
           "high": 0.65247,
           "low": 0.65206,
-          "close": 0.65244
+          "close": 0.65242
         },
         {
           "label": "4h",
-          "ema9": 0.651204291847856,
-          "ema21": 0.6498855211551736,
-          "rsi": 66.7,
-          "macd_hist": 0.00020007561196830705,
-          "score": 68.5,
+          "ema9": 0.651200291847856,
+          "ema21": 0.6498837029733554,
+          "rsi": 66.6,
+          "macd_hist": 0.0001987992586919931,
+          "score": 68.4,
           "atr": 0.0014029337825232685,
           "open": 0.65229,
           "high": 0.65247,
           "low": 0.65206,
-          "close": 0.65244
+          "close": 0.65242
         }
       ],
       "grade": "A",
@@ -2850,15 +2850,15 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 22,
-          "reason": "Headline sentiment +1, day +0.29%"
+          "conf": 38,
+          "reason": "Headline sentiment +2, day +0.28%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 1,
-          "reason": "Price at 99% of day range, ATR 0.10% (proxy, no order-book feed)"
+          "conf": 2,
+          "reason": "Price at 98% of day range, ATR 0.10% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -2900,7 +2900,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 50,
-          "reason": "ADX(1h) 20 (weak trend), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 20 (weak trend), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -2914,28 +2914,28 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "DXY -0.25% today \u2014 supports this USD direction"
+          "reason": "No duplicate USD exposure (DXY feed unavailable)"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "LONG",
-          "conf": 54,
-          "reason": "15m body 62% in direction, rejection wick 15% \u2014 confirmed"
+          "conf": 43,
+          "reason": "15m body 46% in direction, rejection wick 15% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "LONG",
-          "conf": 92,
-          "reason": "Spread 1.5% of 1h ATR (acceptable)"
+          "conf": 55,
+          "reason": "No bid/ask in feed \u2014 session liquidity proxy: New York killzone"
         }
       ],
       "tm": {
         "sims": 2000,
         "trades": 20,
         "p_win": 0.495,
-        "ev_r": 0.32,
+        "ev_r": 0.319,
         "median": 102.46,
         "p10": 94.61,
         "p90": 110.96,
@@ -2955,7 +2955,7 @@
             93.12,
             94.67,
             93.72,
-            95.28,
+            92.78,
             94.33,
             93.39,
             94.94,
@@ -2967,7 +2967,7 @@
             96.03,
             97.63,
             96.65,
-            98.27,
+            95.69,
             97.28,
             96.31,
             97.91,
@@ -2998,7 +2998,7 @@
             103.93,
             102.89,
             104.61,
-            103.56,
+            106.35,
             105.29,
             107.04,
             105.97,
@@ -3018,52 +3018,52 @@
     {
       "id": "usdcad",
       "name": "USDCAD",
-      "price": 1.43405,
-      "change_pct": -0.19278684873539756,
+      "price": 1.43409,
+      "change_pct": -0.19000292312188716,
       "day_high": 1.43731,
       "day_low": 1.43369,
-      "score": -69.5,
+      "score": -68.9,
       "aligned": 3,
       "atr1h": 0.001009837116073917,
       "reads": [
         {
           "label": "15m",
-          "ema9": 1.4349513752097682,
-          "ema21": 1.43547482441566,
-          "rsi": 30.6,
-          "macd_hist": -0.00027770698075921295,
-          "score": -71.5,
+          "ema9": 1.4349593752097682,
+          "ema21": 1.4354784607792965,
+          "rsi": 31.3,
+          "macd_hist": -0.0002751542742065853,
+          "score": -71.1,
           "atr": 0.0006146780428945692,
           "open": 1.43392,
           "high": 1.43424,
           "low": 1.43369,
-          "close": 1.43405
+          "close": 1.43409
         },
         {
           "label": "1h",
-          "ema9": 1.4353645404035915,
-          "ema21": 1.4358384299351716,
-          "rsi": 35.8,
-          "macd_hist": -0.00016405664020518746,
-          "score": -71.3,
+          "ema9": 1.4353725404035915,
+          "ema21": 1.435842066298808,
+          "rsi": 36.1,
+          "macd_hist": -0.00016150393365255985,
+          "score": -71.1,
           "atr": 0.001009837116073917,
           "open": 1.43404,
           "high": 1.43424,
           "low": 1.43369,
-          "close": 1.43405
+          "close": 1.43409
         },
         {
           "label": "4h",
-          "ema9": 1.4354330499885002,
-          "ema21": 1.4367965250325272,
-          "rsi": 38.7,
-          "macd_hist": -5.082185089532896e-05,
-          "score": -65.9,
+          "ema9": 1.4354410499885002,
+          "ema21": 1.4368001613961634,
+          "rsi": 38.8,
+          "macd_hist": -4.826914434270151e-05,
+          "score": -64.9,
           "atr": 0.00213295802494838,
           "open": 1.43404,
           "high": 1.43424,
           "low": 1.43369,
-          "close": 1.43405
+          "close": 1.43409
         }
       ],
       "grade": "A",
@@ -3072,22 +3072,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "SHORT",
-          "conf": 70,
-          "reason": "3/3 TF aligned, score -70 (15m -72 / 1h -71 / 4h -66)"
+          "conf": 69,
+          "reason": "3/3 TF aligned, score -69 (15m -71 / 1h -71 / 4h -65)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 12,
-          "reason": "Headline sentiment +1, day -0.19%"
+          "conf": 28,
+          "reason": "Headline sentiment +2, day -0.19%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 10,
-          "reason": "Price at 10% of day range, ATR 0.07% (proxy, no order-book feed)"
+          "conf": 11,
+          "reason": "Price at 11% of day range, ATR 0.07% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -3114,7 +3114,7 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "SHORT",
-          "conf": 88,
+          "conf": 87,
           "reason": "2,000 sims x 20 trades: median $102.46, 10th $94.61, 90th $110.96, EV +0.31R/trade"
         },
         {
@@ -3129,7 +3129,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 38,
-          "reason": "ADX(1h) 15 (chop), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 15 (chop), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -3149,8 +3149,8 @@
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "NO",
-          "conf": 8,
-          "reason": "15m body -24% in direction, rejection wick 35% \u2014 no confirmation yet"
+          "conf": 0,
+          "reason": "15m body -31% in direction, rejection wick 27% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -3163,8 +3163,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.493,
-        "ev_r": 0.314,
+        "p_win": 0.492,
+        "ev_r": 0.311,
         "median": 102.46,
         "p10": 94.61,
         "p90": 110.96,
@@ -3234,7 +3234,7 @@
             107.74,
             106.66,
             108.44,
-            110.25,
+            107.35,
             109.14,
             110.96
           ]
@@ -3247,52 +3247,52 @@
     {
       "id": "usdchf",
       "name": "USDCHF",
-      "price": 0.86334,
-      "change_pct": -0.23342886197652096,
+      "price": 0.86342,
+      "change_pct": -0.2241841545715139,
       "day_high": 0.86577,
       "day_low": 0.8633,
-      "score": -71.1,
+      "score": -69.4,
       "aligned": 3,
       "atr1h": 0.0008322129726989175,
       "reads": [
         {
           "label": "15m",
-          "ema9": 0.864105828233018,
-          "ema21": 0.8644936805425222,
-          "rsi": 29.6,
-          "macd_hist": -0.00020444711574099862,
-          "score": -75.8,
+          "ema9": 0.864121828233018,
+          "ema21": 0.8645009532697948,
+          "rsi": 30.3,
+          "macd_hist": -0.00019934170263556574,
+          "score": -73.5,
           "atr": 0.0004630097104877196,
           "open": 0.86356,
           "high": 0.86358,
           "low": 0.8633,
-          "close": 0.86334
+          "close": 0.86342
         },
         {
           "label": "1h",
-          "ema9": 0.8644087020100579,
-          "ema21": 0.8647791590102194,
-          "rsi": 33.7,
-          "macd_hist": -7.857063322892928e-05,
-          "score": -74.5,
+          "ema9": 0.8644247020100579,
+          "ema21": 0.8647864317374921,
+          "rsi": 34.2,
+          "macd_hist": -7.34652201235852e-05,
+          "score": -73.3,
           "atr": 0.0008322129726989175,
           "open": 0.86374,
           "high": 0.86406,
           "low": 0.8633,
-          "close": 0.86334
+          "close": 0.86342
         },
         {
           "label": "4h",
-          "ema9": 0.8645877961910948,
-          "ema21": 0.8654063274598015,
-          "rsi": 40.6,
-          "macd_hist": -0.00020585434369886516,
-          "score": -63.8,
+          "ema9": 0.8646037961910948,
+          "ema21": 0.8654136001870741,
+          "rsi": 40.8,
+          "macd_hist": -0.00020074893059343233,
+          "score": -61.9,
           "atr": 0.001734060188860957,
           "open": 0.86374,
           "high": 0.86406,
           "low": 0.8633,
-          "close": 0.86334
+          "close": 0.86342
         }
       ],
       "grade": "A",
@@ -3301,22 +3301,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "SHORT",
-          "conf": 71,
-          "reason": "3/3 TF aligned, score -71 (15m -76 / 1h -74 / 4h -64)"
+          "conf": 69,
+          "reason": "3/3 TF aligned, score -69 (15m -74 / 1h -73 / 4h -62)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 11,
-          "reason": "Headline sentiment +1, day -0.23%"
+          "conf": 28,
+          "reason": "Headline sentiment +2, day -0.22%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 2,
-          "reason": "Price at 2% of day range, ATR 0.10% (proxy, no order-book feed)"
+          "conf": 5,
+          "reason": "Price at 5% of day range, ATR 0.10% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -3343,8 +3343,8 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "SHORT",
-          "conf": 89,
-          "reason": "2,000 sims x 20 trades: median $102.46, 10th $94.61, 90th $110.96, EV +0.32R/trade"
+          "conf": 88,
+          "reason": "2,000 sims x 20 trades: median $102.46, 10th $94.61, 90th $110.96, EV +0.31R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -3358,7 +3358,7 @@
           "role": "Trend regime + session",
           "vote": "SHORT",
           "conf": 54,
-          "reason": "ADX(1h) 22 (weak trend), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 22 (weak trend), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -3378,8 +3378,8 @@
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "SHORT",
-          "conf": 60,
-          "reason": "15m body 79% in direction, rejection wick 7% \u2014 confirmed"
+          "conf": 40,
+          "reason": "15m body 50% in direction, rejection wick 7% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
@@ -3392,8 +3392,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.496,
-        "ev_r": 0.324,
+        "p_win": 0.493,
+        "ev_r": 0.314,
         "median": 102.46,
         "p10": 94.61,
         "p90": 110.96,
@@ -3418,12 +3418,12 @@
             93.39,
             94.94,
             93.99,
-            95.56,
+            93.05,
             94.61
           ],
           "median": [
             96.03,
-            95.07,
+            97.63,
             96.65,
             95.69,
             97.28,
@@ -3461,7 +3461,7 @@
             107.04,
             105.97,
             107.74,
-            109.53,
+            106.66,
             108.44,
             110.25,
             109.14,
@@ -3480,48 +3480,48 @@
       "change_pct": 0.30866493120120975,
       "day_high": 0.53949,
       "day_low": 0.53734,
-      "score": 72.7,
+      "score": 73.0,
       "aligned": 3,
       "atr1h": 0.0005952162961497532,
       "reads": [
         {
           "label": "15m",
-          "ema9": 0.5390249225329866,
-          "ema21": 0.5387564286000452,
-          "rsi": 70.7,
-          "macd_hist": 0.00010707342884791021,
-          "score": 74.2,
+          "ema9": 0.5390289225329865,
+          "ema21": 0.5387582467818635,
+          "rsi": 71.0,
+          "macd_hist": 0.00010834978212431284,
+          "score": 75.3,
           "atr": 0.00030539817711529044,
           "open": 0.53942,
           "high": 0.53949,
           "low": 0.53938,
-          "close": 0.53946
+          "close": 0.53948
         },
         {
           "label": "1h",
-          "ema9": 0.5387286674750191,
-          "ema21": 0.5383284644211856,
-          "rsi": 65.7,
-          "macd_hist": 8.44822179103087e-05,
-          "score": 74.1,
+          "ema9": 0.5387326674750191,
+          "ema21": 0.5383302826030039,
+          "rsi": 65.8,
+          "macd_hist": 8.575857118671133e-05,
+          "score": 74.2,
           "atr": 0.0005952162961497532,
           "open": 0.53922,
           "high": 0.53949,
           "low": 0.53902,
-          "close": 0.53946
+          "close": 0.53948
         },
         {
           "label": "4h",
-          "ema9": 0.5384676203991318,
-          "ema21": 0.5376790446471772,
-          "rsi": 63.6,
-          "macd_hist": 0.00013356567784165584,
+          "ema9": 0.5384716203991318,
+          "ema21": 0.5376808628289954,
+          "rsi": 63.7,
+          "macd_hist": 0.00013484203111805847,
           "score": 70.1,
           "atr": 0.0012376457185090254,
           "open": 0.53922,
           "high": 0.53949,
           "low": 0.53902,
-          "close": 0.53946
+          "close": 0.53948
         }
       ],
       "grade": "A",
@@ -3531,14 +3531,14 @@
           "role": "Trend scanner",
           "vote": "LONG",
           "conf": 73,
-          "reason": "3/3 TF aligned, score +73 (15m +74 / 1h +74 / 4h +70)"
+          "reason": "3/3 TF aligned, score +73 (15m +75 / 1h +74 / 4h +70)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 22,
-          "reason": "Headline sentiment +1, day +0.31%"
+          "conf": 38,
+          "reason": "Headline sentiment +2, day +0.31%"
         },
         {
           "agent": "BOOK",
@@ -3573,7 +3573,7 @@
           "role": "Monte Carlo simulator",
           "vote": "LONG",
           "conf": 90,
-          "reason": "2,000 sims x 20 trades: median $102.46, 10th $94.61, 90th $110.96, EV +0.33R/trade"
+          "reason": "2,000 sims x 20 trades: median $102.46, 10th $94.61, 90th $110.96, EV +0.34R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -3587,7 +3587,7 @@
           "role": "Trend regime + session",
           "vote": "LONG",
           "conf": 51,
-          "reason": "ADX(1h) 21 (weak trend), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 21 (weak trend), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -3607,22 +3607,22 @@
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "LONG",
-          "conf": 51,
-          "reason": "15m body 36% in direction, rejection wick 36% \u2014 confirmed"
+          "conf": 64,
+          "reason": "15m body 55% in direction, rejection wick 36% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "LONG",
-          "conf": 66,
-          "reason": "Spread 6.7% of 1h ATR (acceptable)"
+          "conf": 58,
+          "reason": "Spread 8.4% of 1h ATR (acceptable)"
         }
       ],
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.5,
-        "ev_r": 0.333,
+        "p_win": 0.501,
+        "ev_r": 0.335,
         "median": 102.46,
         "p10": 94.61,
         "p90": 110.96,
@@ -3637,7 +3637,7 @@
             92.85,
             94.39,
             93.45,
-            95.01,
+            92.51,
             94.06,
             93.12,
             94.67,
@@ -3662,7 +3662,7 @@
             98.55,
             97.57,
             99.19,
-            100.85,
+            98.2,
             99.84,
             98.84,
             100.49,
@@ -3683,14 +3683,14 @@
             103.26,
             102.23,
             103.93,
-            105.66,
+            102.89,
             104.61,
-            106.35,
+            103.56,
             105.29,
             107.04,
             105.97,
             107.74,
-            109.53,
+            106.66,
             108.44,
             110.25,
             109.14,
@@ -3705,52 +3705,52 @@
     {
       "id": "eurgbp",
       "name": "EURGBP",
-      "price": 0.83744,
-      "change_pct": 0.038226299694188046,
-      "day_high": 0.83746,
+      "price": 0.83746,
+      "change_pct": 0.04061544342507729,
+      "day_high": 0.83748,
       "day_low": 0.83626,
-      "score": 69.5,
+      "score": 69.1,
       "aligned": 3,
-      "atr1h": 0.0004913122079721432,
+      "atr1h": 0.0004927407794007161,
       "reads": [
         {
           "label": "15m",
-          "ema9": 0.8370300592213954,
-          "ema21": 0.8368591699221772,
-          "rsi": 66.7,
-          "macd_hist": 9.283811189154668e-05,
-          "score": 72.9,
-          "atr": 0.0002845936338610427,
+          "ema9": 0.8370260592213954,
+          "ema21": 0.836857351740359,
+          "rsi": 66.3,
+          "macd_hist": 9.156175861523286e-05,
+          "score": 71.8,
+          "atr": 0.00028602220528961553,
           "open": 0.83732,
-          "high": 0.83746,
+          "high": 0.83748,
           "low": 0.83729,
-          "close": 0.83746
+          "close": 0.83744
         },
         {
           "label": "1h",
-          "ema9": 0.8369389064426337,
-          "ema21": 0.8369189830216341,
-          "rsi": 60.5,
-          "macd_hist": 4.438162019341029e-05,
-          "score": 69.9,
-          "atr": 0.0004913122079721432,
+          "ema9": 0.8369349064426337,
+          "ema21": 0.8369171648398159,
+          "rsi": 60.2,
+          "macd_hist": 4.3105266917007656e-05,
+          "score": 69.7,
+          "atr": 0.0004927407794007161,
           "open": 0.83698,
-          "high": 0.83746,
+          "high": 0.83748,
           "low": 0.83694,
-          "close": 0.83746
+          "close": 0.83744
         },
         {
           "label": "4h",
-          "ema9": 0.8369995445295606,
-          "ema21": 0.8369797309267198,
-          "rsi": 54.0,
-          "macd_hist": 2.4592801746196892e-05,
-          "score": 66.6,
-          "atr": 0.0010620854822924793,
+          "ema9": 0.8369955445295606,
+          "ema21": 0.8369779127449017,
+          "rsi": 53.8,
+          "macd_hist": 2.331644846988308e-05,
+          "score": 66.5,
+          "atr": 0.0010635140537210521,
           "open": 0.83698,
-          "high": 0.83746,
+          "high": 0.83748,
           "low": 0.83694,
-          "close": 0.83746
+          "close": 0.83744
         }
       ],
       "grade": "A",
@@ -3759,15 +3759,15 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "LONG",
-          "conf": 70,
-          "reason": "3/3 TF aligned, score +70 (15m +73 / 1h +70 / 4h +67)"
+          "conf": 69,
+          "reason": "3/3 TF aligned, score +69 (15m +72 / 1h +70 / 4h +66)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 17,
-          "reason": "Headline sentiment +1, day +0.04%"
+          "conf": 33,
+          "reason": "Headline sentiment +2, day +0.04%"
         },
         {
           "agent": "BOOK",
@@ -3801,7 +3801,7 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "LONG",
-          "conf": 88,
+          "conf": 87,
           "reason": "2,000 sims x 20 trades: median $102.46, 10th $94.61, 90th $110.96, EV +0.31R/trade"
         },
         {
@@ -3816,7 +3816,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 36,
-          "reason": "ADX(1h) 14 (chop), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 14 (chop), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -3830,28 +3830,28 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "No direct USD exposure"
+          "reason": "No duplicate USD exposure (DXY feed unavailable)"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "LONG",
-          "conf": 70,
-          "reason": "15m body 82% in direction, rejection wick 18% \u2014 confirmed"
+          "conf": 55,
+          "reason": "15m body 63% in direction, rejection wick 16% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "LONG",
           "conf": 49,
-          "reason": "Spread 10.2% of 1h ATR (acceptable)"
+          "reason": "Spread 10.1% of 1h ATR (acceptable)"
         }
       ],
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.493,
-        "ev_r": 0.314,
+        "p_win": 0.492,
+        "ev_r": 0.312,
         "median": 102.46,
         "p10": 94.61,
         "p90": 110.96,
@@ -3871,7 +3871,7 @@
             93.12,
             94.67,
             93.72,
-            92.78,
+            95.28,
             94.33,
             93.39,
             94.94,
@@ -3881,11 +3881,11 @@
           ],
           "median": [
             96.03,
-            97.63,
+            95.07,
             96.65,
             95.69,
             97.28,
-            96.31,
+            98.9,
             97.91,
             96.94,
             98.55,
@@ -3897,9 +3897,9 @@
             100.49,
             99.48,
             101.14,
-            100.13,
+            102.82,
             101.8,
-            100.78,
+            103.49,
             102.46
           ],
           "p90": [
@@ -3909,7 +3909,7 @@
             100.91,
             99.9,
             101.57,
-            103.26,
+            100.55,
             102.23,
             103.93,
             102.89,
@@ -3934,52 +3934,52 @@
     {
       "id": "eurjpy",
       "name": "EURJPY",
-      "price": 173.306,
-      "change_pct": 0.3108196493583954,
+      "price": 173.293,
+      "change_pct": 0.303295151329232,
       "day_high": 173.322,
       "day_low": 172.619,
-      "score": 69.3,
+      "score": 67.8,
       "aligned": 3,
       "atr1h": 0.1326475059157398,
       "reads": [
         {
           "label": "15m",
-          "ema9": 173.23629683709015,
-          "ema21": 173.14724025405255,
-          "rsi": 74.3,
-          "macd_hist": 0.0143647711436959,
-          "score": 77.4,
+          "ema9": 173.23269683709015,
+          "ema21": 173.1456038904162,
+          "rsi": 72.8,
+          "macd_hist": 0.013216053194978289,
+          "score": 71.9,
           "atr": 0.06566251913737789,
           "open": 173.29,
           "high": 173.312,
           "low": 173.278,
-          "close": 173.306
+          "close": 173.288
         },
         {
           "label": "1h",
-          "ema9": 173.1216056047368,
-          "ema21": 172.9904162579615,
-          "rsi": 70.4,
-          "macd_hist": 0.04708402496853338,
+          "ema9": 173.1180056047368,
+          "ema21": 172.98877989432512,
+          "rsi": 69.0,
+          "macd_hist": 0.04593530701981577,
           "score": 70.3,
           "atr": 0.1326475059157398,
           "open": 173.311,
           "high": 173.312,
           "low": 173.251,
-          "close": 173.306
+          "close": 173.288
         },
         {
           "label": "4h",
-          "ema9": 173.02678371857505,
-          "ema21": 172.98298109405536,
-          "rsi": 57.0,
-          "macd_hist": 0.08059269830930613,
-          "score": 62.3,
+          "ema9": 173.02318371857504,
+          "ema21": 172.981344730419,
+          "rsi": 56.5,
+          "macd_hist": 0.07944398036061126,
+          "score": 62.0,
           "atr": 0.30123832554435664,
           "open": 173.311,
           "high": 173.312,
           "low": 173.251,
-          "close": 173.306
+          "close": 173.288
         }
       ],
       "grade": "A",
@@ -3988,22 +3988,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "LONG",
-          "conf": 69,
-          "reason": "3/3 TF aligned, score +69 (15m +77 / 1h +70 / 4h +62)"
+          "conf": 68,
+          "reason": "3/3 TF aligned, score +68 (15m +72 / 1h +70 / 4h +62)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 22,
-          "reason": "Headline sentiment +1, day +0.31%"
+          "conf": 38,
+          "reason": "Headline sentiment +2, day +0.30%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 2,
-          "reason": "Price at 98% of day range, ATR 0.08% (proxy, no order-book feed)"
+          "conf": 4,
+          "reason": "Price at 96% of day range, ATR 0.08% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -4030,8 +4030,8 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "LONG",
-          "conf": 88,
-          "reason": "2,000 sims x 20 trades: median $102.46, 10th $94.61, 90th $110.96, EV +0.31R/trade"
+          "conf": 86,
+          "reason": "2,000 sims x 20 trades: median $102.46, 10th $94.61, 90th $110.96, EV +0.30R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -4045,7 +4045,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 33,
-          "reason": "ADX(1h) 13 (chop), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 13 (chop), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -4059,14 +4059,14 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "No direct USD exposure"
+          "reason": "No duplicate USD exposure (DXY feed unavailable)"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "LONG",
-          "conf": 58,
-          "reason": "15m body 47% in direction, rejection wick 35% \u2014 confirmed"
+          "vote": "NO",
+          "conf": 16,
+          "reason": "15m body -6% in direction, rejection wick 29% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -4079,8 +4079,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.492,
-        "ev_r": 0.313,
+        "p_win": 0.489,
+        "ev_r": 0.304,
         "median": 102.46,
         "p10": 94.61,
         "p90": 110.96,
@@ -4156,59 +4156,59 @@
           ]
         }
       },
-      "agree": 9,
+      "agree": 8,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "gbpjpy",
       "name": "GBPJPY",
-      "price": 206.93,
-      "change_pct": 0.265527032396237,
+      "price": 206.912,
+      "change_pct": 0.2568053415511048,
       "day_high": 207.104,
       "day_low": 206.185,
-      "score": 52.2,
+      "score": 51.3,
       "aligned": 3,
-      "atr1h": 0.1849650326806131,
+      "atr1h": 0.1852507469663267,
       "reads": [
         {
           "label": "15m",
-          "ema9": 206.9611593613779,
-          "ema21": 206.895190757235,
-          "rsi": 56.3,
-          "macd_hist": -0.00481576776612494,
-          "score": 29.4,
-          "atr": 0.09688881702915271,
+          "ema9": 206.9549593613779,
+          "ema21": 206.89237257541683,
+          "rsi": 54.0,
+          "macd_hist": -0.006794115344471913,
+          "score": 26.1,
+          "atr": 0.09717453131486632,
           "open": 206.957,
           "high": 206.977,
-          "low": 206.91,
-          "close": 206.946
+          "low": 206.906,
+          "close": 206.915
         },
         {
           "label": "1h",
-          "ema9": 206.8468933823822,
-          "ema21": 206.69291488671496,
-          "rsi": 61.1,
-          "macd_hist": 0.0464880996874949,
+          "ema9": 206.8406933823822,
+          "ema21": 206.6900967048968,
+          "rsi": 59.8,
+          "macd_hist": 0.04450975210914791,
           "score": 64.0,
-          "atr": 0.1849650326806131,
+          "atr": 0.1852507469663267,
           "open": 207.058,
           "high": 207.059,
-          "low": 206.91,
-          "close": 206.946
+          "low": 206.906,
+          "close": 206.915
         },
         {
           "label": "4h",
-          "ema9": 206.71902370457215,
-          "ema21": 206.67205701619594,
-          "rsi": 54.0,
-          "macd_hist": 0.09086687946284103,
-          "score": 55.0,
-          "atr": 0.4072505267252775,
+          "ema9": 206.71282370457214,
+          "ema21": 206.66923883437775,
+          "rsi": 53.5,
+          "macd_hist": 0.08888853188449404,
+          "score": 54.7,
+          "atr": 0.4075362410109911,
           "open": 207.058,
           "high": 207.059,
-          "low": 206.91,
-          "close": 206.946
+          "low": 206.906,
+          "close": 206.915
         }
       ],
       "grade": "B",
@@ -4217,22 +4217,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "LONG",
-          "conf": 52,
-          "reason": "3/3 TF aligned, score +52 (15m +29 / 1h +64 / 4h +55)"
+          "conf": 51,
+          "reason": "3/3 TF aligned, score +51 (15m +26 / 1h +64 / 4h +55)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 21,
-          "reason": "Headline sentiment +1, day +0.27%"
+          "conf": 37,
+          "reason": "Headline sentiment +2, day +0.26%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 19,
-          "reason": "Price at 81% of day range, ATR 0.09% (proxy, no order-book feed)"
+          "conf": 21,
+          "reason": "Price at 79% of day range, ATR 0.09% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -4259,7 +4259,7 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "LONG",
-          "conf": 76,
+          "conf": 75,
           "reason": "2,000 sims x 20 trades: median $99.77, 10th $92.12, 90th $108.05, EV +0.21R/trade"
         },
         {
@@ -4274,7 +4274,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 38,
-          "reason": "ADX(1h) 15 (chop), New York killzone 14.3h UTC"
+          "reason": "ADX(1h) 15 (chop), New York killzone 14.4h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -4288,28 +4288,28 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "No direct USD exposure"
+          "reason": "No duplicate USD exposure (DXY feed unavailable)"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "NO",
-          "conf": 26,
-          "reason": "15m body -16% in direction, rejection wick 54% \u2014 no confirmation yet"
+          "conf": 0,
+          "reason": "15m body -59% in direction, rejection wick 13% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "LONG",
-          "conf": 51,
-          "reason": "Spread 9.7% of 1h ATR (acceptable)"
+          "conf": 70,
+          "reason": "Spread 5.9% of 1h ATR (acceptable)"
         }
       ],
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.455,
-        "ev_r": 0.213,
+        "p_win": 0.453,
+        "ev_r": 0.208,
         "median": 99.77,
         "p10": 92.12,
         "p90": 108.05,
@@ -4322,7 +4322,7 @@
             94.73,
             93.78,
             92.85,
-            94.39,
+            91.92,
             93.45,
             92.51,
             94.06,
@@ -4333,7 +4333,7 @@
             91.86,
             93.39,
             92.45,
-            91.53,
+            93.99,
             93.05,
             92.12
           ],
@@ -4369,7 +4369,7 @@
             101.57,
             100.55,
             102.23,
-            103.93,
+            101.21,
             102.89,
             104.61,
             103.56,
@@ -4380,7 +4380,7 @@
             106.66,
             105.59,
             107.35,
-            109.14,
+            106.28,
             108.05
           ]
         }
@@ -4395,74 +4395,45 @@
       "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
       "score": 1,
       "tag": "Bullish"
+    },
+    {
+      "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
+      "score": 0,
+      "tag": "Neutral"
+    },
+    {
+      "title": "United States Dollar Index remains range-bound near 21-month highs",
+      "score": 0,
+      "tag": "Neutral"
+    },
+    {
+      "title": "Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices",
+      "score": 0,
+      "tag": "Neutral"
+    },
+    {
+      "title": "Japanese Yen dips towards 162.00 as US data backs Fed tightening bets",
+      "score": 0,
+      "tag": "Neutral"
+    },
+    {
+      "title": "Euro holds near 21-month lows against Canadian Dollar amid thin holiday trade",
+      "score": 0,
+      "tag": "Neutral"
+    },
+    {
+      "title": "Dow Jones futures advance as chipmakers rally despite Fed rate hike odds",
+      "score": 1,
+      "tag": "Bullish"
+    },
+    {
+      "title": "US Dollar Index Pride Forecast: Needs fresh trigger to extend rally beyond trendline near 106.60",
+      "score": 1,
+      "tag": "Bullish"
     }
   ],
-  "news_score": 1,
+  "news_score": 2,
   "log": [
-    {
-      "t": "2026-12-24T13:38:11+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 173.248 score +53 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:38:11+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 207.002 score +66 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "msg": "AUDUSD LONG +1R \u2014 stop moved to breakeven"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,643.24 score +17 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,955.60 score +36 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,378.44 score +60 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06985 score +49 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.964 score +59 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.65223 score +70 Grade A votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86398 score -55 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53917 score +71 Grade A votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83694 score -1 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-24T13:53:17+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 173.266 score +71 Grade A votes 9/13 -> NO TRADE"
-    },
     {
       "t": "2026-12-24T13:53:17+00:00",
       "kind": "SCAN",
@@ -4597,19 +4568,80 @@
       "t": "2026-12-24T14:21:30+00:00",
       "kind": "SCAN",
       "msg": "GBPJPY 206.930 score +52 Grade B votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:25+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,638.05 score +13 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:25+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,970.40 score +38 Grade C votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:25+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,378.44 score +60 Grade B votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:25+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.07067 score +49 Grade B votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:25+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27852 score +46 Grade B votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:25+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.860 score +17 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:25+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.65242 score +70 Grade A votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:26+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43409 score -69 Grade A votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:26+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86342 score -69 Grade A votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:26+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53946 score +73 Grade A votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:26+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83746 score +69 Grade A votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:26+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 173.293 score +68 Grade A votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-24T14:23:26+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 206.912 score +51 Grade B votes 8/13 -> NO TRADE"
     }
   ],
   "errors": [],
   "orders": 672,
-  "loop": 31,
-  "setups_scanned": 1760,
-  "skeptic_vetoes": 664,
+  "loop": 32,
+  "setups_scanned": 1773,
+  "skeptic_vetoes": 670,
   "price_history": {
     "gold": [
-      {
-        "t": "2026-12-22T10:47:15+00:00",
-        "p": 3589.97
-      },
       {
         "t": "2026-12-22T10:53:25+00:00",
         "p": 3588.14
@@ -5085,6 +5117,10 @@
       {
         "t": "2026-12-24T14:21:29+00:00",
         "p": 3636.685
+      },
+      {
+        "t": "2026-12-24T14:23:25+00:00",
+        "p": 3638.055
       }
     ],
     "us100": [
@@ -5094,10 +5130,6 @@
       }
     ],
     "spx": [
-      {
-        "t": "2026-12-22T11:08:00+00:00",
-        "p": 7349.16
-      },
       {
         "t": "2026-12-22T11:23:12+00:00",
         "p": 7349.16
@@ -5573,6 +5605,10 @@
       {
         "t": "2026-12-24T14:21:29+00:00",
         "p": 7378.44
+      },
+      {
+        "t": "2026-12-24T14:23:25+00:00",
+        "p": 7378.44
       }
     ],
     "nvda": [
@@ -5648,10 +5684,6 @@
       }
     ],
     "nasdaq": [
-      {
-        "t": "2026-12-22T11:08:00+00:00",
-        "p": 27583.0
-      },
       {
         "t": "2026-12-22T11:23:12+00:00",
         "p": 27558.3
@@ -6127,13 +6159,13 @@
       {
         "t": "2026-12-24T14:21:29+00:00",
         "p": 27971.9
+      },
+      {
+        "t": "2026-12-24T14:23:25+00:00",
+        "p": 27970.4
       }
     ],
     "eurusd": [
-      {
-        "t": "2026-12-22T10:53:25+00:00",
-        "p": 1.07009
-      },
       {
         "t": "2026-12-22T11:08:00+00:00",
         "p": 1.06979
@@ -6609,13 +6641,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 1.07074
+      },
+      {
+        "t": "2026-12-24T14:23:25+00:00",
+        "p": 1.07067
       }
     ],
     "usdjpy": [
-      {
-        "t": "2026-12-22T11:08:00+00:00",
-        "p": 161.566
-      },
       {
         "t": "2026-12-22T11:23:13+00:00",
         "p": 161.6
@@ -7091,13 +7123,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 161.862
+      },
+      {
+        "t": "2026-12-24T14:23:25+00:00",
+        "p": 161.86
       }
     ],
     "audusd": [
-      {
-        "t": "2026-12-22T11:08:00+00:00",
-        "p": 0.64999
-      },
       {
         "t": "2026-12-22T11:23:13+00:00",
         "p": 0.65009
@@ -7573,13 +7605,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 0.65244
+      },
+      {
+        "t": "2026-12-24T14:23:25+00:00",
+        "p": 0.65242
       }
     ],
     "usdcad": [
-      {
-        "t": "2026-12-22T10:47:15+00:00",
-        "p": 1.43568
-      },
       {
         "t": "2026-12-22T10:53:25+00:00",
         "p": 1.43607
@@ -8055,13 +8087,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 1.43405
+      },
+      {
+        "t": "2026-12-24T14:23:25+00:00",
+        "p": 1.43409
       }
     ],
     "usdchf": [
-      {
-        "t": "2026-12-22T11:08:00+00:00",
-        "p": 0.8652
-      },
       {
         "t": "2026-12-22T11:23:13+00:00",
         "p": 0.86509
@@ -8537,13 +8569,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 0.86334
+      },
+      {
+        "t": "2026-12-24T14:23:26+00:00",
+        "p": 0.86342
       }
     ],
     "nzdusd": [
-      {
-        "t": "2026-12-22T10:53:25+00:00",
-        "p": 0.53774
-      },
       {
         "t": "2026-12-22T11:08:00+00:00",
         "p": 0.5377
@@ -9019,13 +9051,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 0.53946
+      },
+      {
+        "t": "2026-12-24T14:23:26+00:00",
+        "p": 0.53946
       }
     ],
     "eurgbp": [
-      {
-        "t": "2026-12-22T10:53:25+00:00",
-        "p": 0.83748
-      },
       {
         "t": "2026-12-22T11:08:00+00:00",
         "p": 0.837
@@ -9501,13 +9533,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 0.83744
+      },
+      {
+        "t": "2026-12-24T14:23:26+00:00",
+        "p": 0.83746
       }
     ],
     "eurjpy": [
-      {
-        "t": "2026-12-22T11:08:00+00:00",
-        "p": 172.844
-      },
       {
         "t": "2026-12-22T11:23:13+00:00",
         "p": 172.855
@@ -9983,13 +10015,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 173.306
+      },
+      {
+        "t": "2026-12-24T14:23:26+00:00",
+        "p": 173.293
       }
     ],
     "gbpjpy": [
-      {
-        "t": "2026-12-22T10:53:25+00:00",
-        "p": 206.416
-      },
       {
         "t": "2026-12-22T11:08:00+00:00",
         "p": 206.512
@@ -10465,13 +10497,13 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 206.93
+      },
+      {
+        "t": "2026-12-24T14:23:26+00:00",
+        "p": 206.912
       }
     ],
     "gbpusd": [
-      {
-        "t": "2026-12-22T10:53:25+00:00",
-        "p": 1.27784
-      },
       {
         "t": "2026-12-22T11:08:00+00:00",
         "p": 1.27817
@@ -10947,6 +10979,10 @@
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 1.27862
+      },
+      {
+        "t": "2026-12-24T14:23:25+00:00",
+        "p": 1.27852
       }
     ]
   },
