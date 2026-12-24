@@ -515,6 +515,9 @@ USD events are shown. Actual values refresh every 15 seconds around each release
     <div id="tape">__TAPE__</div></section>
 </div>
 
+<section class="panel section"><h3>🦶 FOOTPRINT · DERIV TICKS <span class="live">LIVE</span></h3>
+<div id="footprint">Loading footprint…</div>
+<p class="news-note">Last 4 × 15m columns · cell = buy ticks × sell ticks by tick direction (estimated volume, Deriv has no bid/ask volume) · gold row = POC (most ticks) · green = buy imbalance, red = sell imbalance.</p></section>
 <section class="panel section"><h3>⏳ TIME MACHINE · 2,000 SIMULATIONS × NEXT 20 TRADES <span class="live">SIM</span></h3>
   <div class="tm-grid"><div class="tm-cards" id="tm-cards"></div>
   <canvas id="timemachine" width="1000" height="240"></canvas></div>
@@ -897,6 +900,31 @@ function drawVortex(){
   requestAnimationFrame(drawVortex);
 }
 
+
+/* ---------- footprint ---------- */
+function renderFootprint(m){
+  const el = $('footprint'); if (!el) return;
+  const fp = m.footprint;
+  if (!fp || !fp.rows || !fp.rows.length){ el.innerHTML = '<p class="muted">No tick footprint for ' + m.name + ' this scan.</p>'; return; }
+  const dec = m.price < 10 ? 5 : m.price < 1000 ? 3 : 2;
+  let h = '<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:12px;text-align:center">';
+  h += '<tr><th style="text-align:left;padding:4px">' + m.name + ' price</th>' +
+    fp.cols.map(c => '<th style="padding:4px">' + fmtT(new Date(c*1000)) + '</th>').join('') + '<th style="padding:4px">Δ total</th></tr>';
+  fp.rows.forEach(r => {
+    const poc = Math.abs(r.price - fp.poc) < fp.step/2;
+    let tot = 0;
+    h += '<tr' + (poc ? ' style="background:rgba(255,209,102,.25);font-weight:800"' : '') +
+      '><td style="text-align:left;padding:3px 4px" class="num">' + r.price.toFixed(dec) + (poc ? ' POC' : '') + '</td>';
+    r.cells.forEach(c => {
+      const b = c[0], s2 = c[1]; tot += b - s2;
+      const bg = b > s2 * 1.5 && b >= 3 ? 'rgba(46,229,157,.28)' : s2 > b * 1.5 && s2 >= 3 ? 'rgba(255,90,90,.28)' : 'transparent';
+      h += '<td class="num" style="padding:3px 4px;background:' + bg + '">' + (b+s2 ? b + '×' + s2 : '·') + '</td>';
+    });
+    h += '<td class="num" style="padding:3px 4px;color:' + (tot>0?'#0a8a5c':tot<0?'#d33':'inherit') + '">' + (tot>0?'+':'') + tot + '</td></tr>';
+  });
+  el.innerHTML = h + '</table></div>';
+}
+
 /* ---------- focus render ---------- */
 function renderFocus(){
   const m = byId(selectedId);
@@ -911,7 +939,7 @@ function renderFocus(){
     ? pos.side + ' ' + pos.name + ' · ' + money(pos.risk_usd) + ' risk · paper · order ' +
       pos.slices + '/' + DATA.slices
     : dirOf(m) + ' ' + m.name + ' · Grade ' + m.grade + ' · ' + (m.agree || 0) + '/13 · paper';
-  renderAgents(m); renderChart(m); renderBuild(m); renderTM(m); renderFlow(m); renderWallet();
+  renderAgents(m); renderChart(m); renderFootprint(m); renderBuild(m); renderTM(m); renderFlow(m); renderWallet();
 }
 renderFocus(); drawRadar(); drawVortex();
 

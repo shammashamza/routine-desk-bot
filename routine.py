@@ -198,6 +198,38 @@ def fetch_market_deriv(m):
                 day_high = max(float(c["high"]) for c in day)
                 day_low = min(float(c["low"]) for c in day)
                 change = (price / float(day[0]["open"]) - 1) * 100
+
+        # footprint: last 3000 ticks, 4x15m columns, buy=sell by tick direction
+        footprint = None
+        try:
+            _ws_send(s, json.dumps({"ticks_history": sym, "style": "ticks",
+                                    "count": 3000, "end": "latest"}))
+            msg, buf = _ws_recv(s, buf)
+            hist = json.loads(msg).get("history") or {}
+            prices = [float(p) for p in hist.get("prices", [])]
+            times = [int(t) for t in hist.get("times", [])]
+            if len(prices) > 50:
+                step = max(reads[0]["atr"] / 8, price * 1e-6)
+                t_end = times[-1]; col0 = (t_end // 900) * 900 - 3 * 900
+                rows = {}
+                for i in range(1, len(prices)):
+                    if times[i] < col0: continue
+                    col = min(3, (times[i] - col0) // 900)
+                    lvl = round(prices[i] / step) * step
+                    cell = rows.setdefault(lvl, [[0, 0] for _ in range(4)])[col]
+                    if prices[i] > prices[i-1]: cell[0] += 1
+                    elif prices[i] < prices[i-1]: cell[1] += 1
+                levels = sorted(rows, reverse=True)
+                poc = max(levels, key=lambda l: sum(a+b for a, b in rows[l])) if levels else None
+                if len(levels) > 16 and poc is not None:
+                    idx = levels.index(poc)
+                    lo = max(0, min(idx - 8, len(levels) - 16))
+                    levels = levels[lo:lo+16]
+                footprint = {"step": step, "poc": poc, "cols": [col0 + i*900 for i in range(4)],
+                             "rows": [{"price": l, "cells": rows[l]} for l in levels],
+                             "ticks": len(prices)}
+        except Exception:
+            footprint = None
     finally:
         try: s.close()
         except Exception: pass
@@ -206,7 +238,7 @@ def fetch_market_deriv(m):
     return {**m, "price": price, "change_pct": change or 0,
             "day_high": day_high or price, "day_low": day_low or price,
             "reads": reads, "score": composite, "aligned": aligned,
-            "atr1h": reads[1]["atr"], "adx1h": 25.0, "bid": 0, "ask": 0, "feed": "Deriv"}
+            "atr1h": reads[1]["atr"], "adx1h": 25.0, "bid": 0, "ask": 0, "feed": "Deriv", "footprint": footprint}
 
 def fetch_market_tv(m):
     suffixes = [("15m", "|15"), ("1h", "|60"), ("4h", "|240")]
@@ -595,7 +627,7 @@ def scan():
             opened = open_paper(state, mk, decision, agree, today)
         desk_markets.append({**{k: mk[k] for k in ("id", "name", "price", "change_pct",
                                                    "day_high", "day_low", "score", "aligned", "atr1h", "reads")},
-                             "grade": grade(mk["score"]), "votes": votes, "tm": mk.get("tm"),
+                             "grade": grade(mk["score"]), "votes": votes, "tm": mk.get("tm"), "footprint": mk.get("footprint"),
                              "agree": agree, "decision": decision,
                              "opened": bool(opened)})
         state["log"].append({"t": now_iso(), "kind": "SCAN", "msg": f"{mk['name']} {fmt_price(mk['price'])} score {mk['score']:+.0f} Grade {grade(mk['score'])} votes {agree}/13 -> {decision}"})
