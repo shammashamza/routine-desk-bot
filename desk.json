@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:41:29+00:00",
+  "generated_at": "2026-12-26T03:12:28+00:00",
   "paper": true,
   "balance": 97.65,
   "start_balance": 100.0,
@@ -789,8 +789,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 86,
-          "reason": "Headline sentiment +5, day +0.31%"
+          "conf": 22,
+          "reason": "Headline sentiment +1, day +0.31%"
         },
         {
           "agent": "BOOK",
@@ -837,9 +837,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 49,
-          "reason": "ADX(1h) 19 (weak trend), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -888,7 +888,7 @@
             95.37,
             94.41,
             93.47,
-            95.03,
+            92.53,
             94.08,
             93.13,
             92.2,
@@ -914,12 +914,12 @@
             97.59,
             99.21,
             98.22,
-            97.24,
+            99.86,
             98.86,
             97.87,
             99.5,
             98.51,
-            97.52,
+            100.15,
             99.15,
             98.15,
             99.79,
@@ -933,9 +933,9 @@
             101.59,
             100.57,
             102.25,
-            101.23,
+            103.95,
             102.91,
-            101.88,
+            104.63,
             103.58,
             105.31,
             104.26,
@@ -943,7 +943,7 @@
             104.93,
             106.68,
             105.62,
-            107.38,
+            104.56,
             106.3,
             105.24,
             106.99
@@ -982,9 +982,9 @@
         {
           "label": "1h",
           "ema9": 27992.25417966866,
-          "ema21": 27921.718050703344,
+          "ema21": 27921.71805072304,
           "rsi": 59.2,
-          "macd_hist": -2.525871943978956,
+          "macd_hist": -2.525871796388813,
           "score": 29.1,
           "atr": 82.5668292559108,
           "open": 28008.85,
@@ -994,10 +994,10 @@
         },
         {
           "label": "4h",
-          "ema9": 27869.774376819794,
-          "ema21": 27698.717422499965,
+          "ema9": 27869.77439553532,
+          "ema21": 27698.71924852709,
           "rsi": 63.5,
-          "macd_hist": 1.1986551247993305,
+          "macd_hist": 1.1998045720524715,
           "score": 69.4,
           "atr": 194.2210450286577,
           "open": 28008.85,
@@ -1019,8 +1019,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 85,
-          "reason": "Headline sentiment +5, day +0.23%"
+          "conf": 21,
+          "reason": "Headline sentiment +1, day +0.23%"
         },
         {
           "agent": "BOOK",
@@ -1055,7 +1055,7 @@
           "role": "Monte Carlo simulator",
           "vote": "LONG",
           "conf": 62,
-          "reason": "2,000 sims x 20 trades: median $98.79, 10th $93.68, 90th $106.99, EV +0.10R/trade"
+          "reason": "2,000 sims x 20 trades: median $98.79, 10th $91.22, 90th $106.99, EV +0.10R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -1067,9 +1067,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "LONG",
+          "vote": "VETO",
           "conf": 96,
-          "reason": "ADX(1h) 38 (trending), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -1106,7 +1106,7 @@
         "p_win": 0.414,
         "ev_r": 0.104,
         "median": 98.79,
-        "p10": 93.68,
+        "p10": 91.22,
         "p90": 106.99,
         "fan": {
           "p10": [
@@ -1121,16 +1121,16 @@
             95.03,
             94.08,
             93.13,
-            94.69,
+            92.2,
             93.74,
             92.8,
             91.87,
             93.41,
             92.47,
-            94.01,
+            91.55,
             93.07,
             92.14,
-            93.68
+            91.22
           ],
           "median": [
             97.65,
@@ -1139,7 +1139,7 @@
             97.3,
             98.92,
             97.93,
-            99.57,
+            96.95,
             98.57,
             97.59,
             99.21,
@@ -1151,7 +1151,7 @@
             98.51,
             100.15,
             99.15,
-            100.8,
+            98.15,
             99.79,
             98.79
           ],
@@ -1181,7 +1181,7 @@
         }
       },
       "footprint": null,
-      "agree": 9,
+      "agree": 8,
       "decision": "NO TRADE",
       "opened": false
     },
@@ -1249,8 +1249,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 94,
-          "reason": "Headline sentiment +5, day +0.71%"
+          "conf": 30,
+          "reason": "Headline sentiment +1, day +0.71%"
         },
         {
           "agent": "BOOK",
@@ -1297,9 +1297,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "LONG",
+          "vote": "VETO",
           "conf": 100,
-          "reason": "ADX(1h) 48 (trending), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -1326,8 +1326,8 @@
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "NO",
-          "conf": 25,
-          "reason": "No bid/ask in feed \u2014 session liquidity proxy: off-session"
+          "conf": 0,
+          "reason": "Spread 362.5% of 1h ATR (too wide \u2014 cost eats edge)"
         }
       ],
       "tm": {
@@ -1355,7 +1355,7 @@
             93.74,
             95.3,
             94.35,
-            93.41,
+            95.92,
             94.96,
             94.01,
             95.58,
@@ -1379,7 +1379,7 @@
             100.51,
             102.18,
             101.16,
-            100.15,
+            102.84,
             101.82,
             100.8,
             102.48,
@@ -1401,7 +1401,7 @@
             107.06,
             105.99,
             107.76,
-            106.68,
+            109.56,
             108.46,
             110.27,
             109.16,
@@ -1411,7 +1411,7 @@
         }
       },
       "footprint": null,
-      "agree": 8,
+      "agree": 7,
       "decision": "NO TRADE",
       "opened": false
     },
@@ -1479,8 +1479,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 85,
-          "reason": "Headline sentiment +5, day +0.26%"
+          "conf": 21,
+          "reason": "Headline sentiment +1, day +0.26%"
         },
         {
           "agent": "BOOK",
@@ -1527,9 +1527,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 67,
-          "reason": "ADX(1h) 27 (trending), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -1586,7 +1586,7 @@
             92.8,
             91.87,
             90.96,
-            92.47,
+            90.05,
             91.55,
             90.63,
             89.73,
@@ -1608,7 +1608,7 @@
             96.26,
             97.87,
             96.89,
-            95.92,
+            98.51,
             97.52,
             96.55,
             98.15,
@@ -1709,8 +1709,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 86,
-          "reason": "Headline sentiment +5, day +0.28%"
+          "conf": 22,
+          "reason": "Headline sentiment +1, day +0.28%"
         },
         {
           "agent": "BOOK",
@@ -1757,9 +1757,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "LONG",
+          "vote": "VETO",
           "conf": 76,
-          "reason": "ADX(1h) 31 (trending), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -1808,10 +1808,10 @@
             95.37,
             94.41,
             93.47,
-            92.53,
+            95.03,
             94.08,
             93.13,
-            92.2,
+            94.69,
             93.74,
             92.8,
             91.87,
@@ -1834,7 +1834,7 @@
             97.59,
             99.21,
             98.22,
-            97.24,
+            99.86,
             98.86,
             97.87,
             99.5,
@@ -1853,7 +1853,7 @@
             101.59,
             100.57,
             102.25,
-            103.95,
+            101.23,
             102.91,
             104.63,
             103.58,
@@ -1861,17 +1861,17 @@
             104.26,
             105.99,
             104.93,
-            103.88,
+            106.68,
             105.62,
-            104.56,
+            107.38,
             106.3,
-            108.07,
+            105.24,
             106.99
           ]
         }
       },
       "footprint": null,
-      "agree": 8,
+      "agree": 7,
       "decision": "NO TRADE",
       "opened": false
     },
@@ -1939,8 +1939,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 82,
-          "reason": "Headline sentiment +5, day +0.09%"
+          "conf": 18,
+          "reason": "Headline sentiment +1, day +0.09%"
         },
         {
           "agent": "BOOK",
@@ -1987,9 +1987,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 37,
-          "reason": "ADX(1h) 15 (chop), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -2037,10 +2037,10 @@
             96.33,
             95.37,
             94.41,
-            95.99,
+            93.47,
             95.03,
             94.08,
-            95.64,
+            93.13,
             94.69,
             93.74,
             95.3,
@@ -2048,7 +2048,7 @@
             93.41,
             94.96,
             94.01,
-            95.58,
+            93.07,
             94.62,
             93.68
           ],
@@ -2079,7 +2079,7 @@
             97.65,
             99.28,
             100.93,
-            102.61,
+            99.92,
             101.59,
             103.28,
             102.25,
@@ -2169,8 +2169,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 83,
-          "reason": "Headline sentiment +5, day +0.15%"
+          "conf": 19,
+          "reason": "Headline sentiment +1, day +0.15%"
         },
         {
           "agent": "BOOK",
@@ -2217,9 +2217,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 59,
-          "reason": "ADX(1h) 23 (weak trend), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -2269,17 +2269,17 @@
             94.41,
             93.47,
             92.53,
-            94.08,
+            91.61,
             93.13,
             92.2,
             91.28,
             92.8,
             91.87,
             90.96,
-            92.47,
+            90.05,
             91.55,
             90.63,
-            92.14,
+            89.73,
             91.22
           ],
           "median": [
@@ -2287,7 +2287,7 @@
             96.67,
             98.28,
             97.3,
-            98.92,
+            96.33,
             97.93,
             96.95,
             98.57,
@@ -2324,7 +2324,7 @@
             103.88,
             105.62,
             104.56,
-            103.51,
+            106.3,
             105.24,
             104.19
           ]
@@ -2399,8 +2399,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 77,
-          "reason": "Headline sentiment +5, day -0.14%"
+          "conf": 13,
+          "reason": "Headline sentiment +1, day -0.14%"
         },
         {
           "agent": "BOOK",
@@ -2435,7 +2435,7 @@
           "role": "Monte Carlo simulator",
           "vote": "NO",
           "conf": 54,
-          "reason": "2,000 sims x 20 trades: median $98.79, 10th $91.22, 90th $106.99, EV +0.03R/trade"
+          "reason": "2,000 sims x 20 trades: median $98.79, 10th $91.22, 90th $104.19, EV +0.03R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -2447,9 +2447,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 60,
-          "reason": "ADX(1h) 24 (weak trend), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -2487,7 +2487,7 @@
         "ev_r": 0.032,
         "median": 98.79,
         "p10": 91.22,
-        "p90": 106.99,
+        "p90": 104.19,
         "fan": {
           "p10": [
             97.65,
@@ -2502,7 +2502,7 @@
             94.08,
             93.13,
             92.2,
-            91.28,
+            93.74,
             92.8,
             91.87,
             90.96,
@@ -2556,7 +2556,7 @@
             104.56,
             106.3,
             105.24,
-            106.99
+            104.19
           ]
         }
       },
@@ -2628,9 +2628,9 @@
         {
           "agent": "FUND",
           "role": "News / macro",
-          "vote": "LONG",
-          "conf": 74,
-          "reason": "Headline sentiment +5, day -0.32%"
+          "vote": "NO",
+          "conf": 10,
+          "reason": "Headline sentiment +1, day -0.32%"
         },
         {
           "agent": "BOOK",
@@ -2677,9 +2677,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "SHORT",
+          "vote": "VETO",
           "conf": 84,
-          "reason": "ADX(1h) 34 (trending), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -2730,13 +2730,13 @@
             93.47,
             95.03,
             94.08,
-            93.13,
+            95.64,
             94.69,
             93.74,
-            92.8,
+            95.3,
             94.35,
             93.41,
-            92.47,
+            94.96,
             94.01,
             93.07,
             94.62,
@@ -2791,7 +2791,7 @@
         }
       },
       "footprint": null,
-      "agree": 8,
+      "agree": 7,
       "decision": "NO TRADE",
       "opened": false
     },
@@ -2859,8 +2859,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 85,
-          "reason": "Headline sentiment +5, day +0.25%"
+          "conf": 21,
+          "reason": "Headline sentiment +1, day +0.25%"
         },
         {
           "agent": "BOOK",
@@ -2907,9 +2907,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 60,
-          "reason": "ADX(1h) 24 (weak trend), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -2962,13 +2962,13 @@
             94.08,
             93.13,
             92.2,
-            91.28,
+            93.74,
             92.8,
             91.87,
-            90.96,
+            93.41,
             92.47,
             91.55,
-            90.63,
+            93.07,
             92.14,
             91.22
           ],
@@ -2977,17 +2977,17 @@
             96.67,
             98.28,
             97.3,
-            96.33,
+            98.92,
             97.93,
             96.95,
             98.57,
             97.59,
-            96.61,
+            99.21,
             98.22,
             97.24,
             98.86,
             97.87,
-            96.89,
+            99.5,
             98.51,
             97.52,
             99.15,
@@ -3089,8 +3089,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 79,
-          "reason": "Headline sentiment +5, day -0.03%"
+          "conf": 15,
+          "reason": "Headline sentiment +1, day -0.03%"
         },
         {
           "agent": "BOOK",
@@ -3137,9 +3137,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 26,
-          "reason": "ADX(1h) 10 (chop), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -3185,7 +3185,7 @@
             95.71,
             94.75,
             93.8,
-            95.37,
+            92.86,
             94.41,
             93.47,
             92.53,
@@ -3240,7 +3240,7 @@
             102.55,
             104.26,
             103.21,
-            104.93,
+            102.18,
             103.88,
             102.84,
             104.56,
@@ -3319,8 +3319,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 86,
-          "reason": "Headline sentiment +5, day +0.32%"
+          "conf": 22,
+          "reason": "Headline sentiment +1, day +0.32%"
         },
         {
           "agent": "BOOK",
@@ -3367,9 +3367,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 52,
-          "reason": "ADX(1h) 21 (weak trend), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -3414,16 +3414,16 @@
             96.67,
             95.71,
             94.75,
-            93.8,
+            96.33,
             95.37,
             94.41,
-            95.99,
+            93.47,
             95.03,
             94.08,
-            95.64,
+            93.13,
             94.69,
             93.74,
-            95.3,
+            92.8,
             94.35,
             93.41,
             94.96,
@@ -3450,7 +3450,7 @@
             99.5,
             101.16,
             100.15,
-            101.82,
+            99.15,
             100.8,
             99.79,
             101.45
@@ -3549,8 +3549,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 88,
-          "reason": "Headline sentiment +5, day +0.38%"
+          "conf": 24,
+          "reason": "Headline sentiment +1, day +0.38%"
         },
         {
           "agent": "BOOK",
@@ -3597,9 +3597,9 @@
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
-          "vote": "NO",
+          "vote": "VETO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (weak trend), off-session 23.7h UTC"
+          "reason": "Weekend \u2014 markets closed/thin"
         },
         {
           "agent": "JOURNAL",
@@ -3644,7 +3644,7 @@
             96.67,
             95.71,
             94.75,
-            93.8,
+            96.33,
             95.37,
             94.41,
             93.47,
@@ -3700,9 +3700,9 @@
             105.31,
             104.26,
             105.99,
-            107.76,
+            104.93,
             106.68,
-            108.46,
+            105.62,
             107.38,
             109.16,
             108.07,
@@ -3721,111 +3721,11 @@
       "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
       "score": 1,
       "tag": "Bullish"
-    },
-    {
-      "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
-      "score": 0,
-      "tag": "Neutral"
-    },
-    {
-      "title": "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
-      "score": 1,
-      "tag": "Bullish"
-    },
-    {
-      "title": "Euro climbs toward 1.0700 as US Dollar rally stalls",
-      "score": 2,
-      "tag": "Bullish"
-    },
-    {
-      "title": "United States Dollar Index remains range-bound near 21-month highs",
-      "score": 0,
-      "tag": "Neutral"
-    },
-    {
-      "title": "Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices",
-      "score": 0,
-      "tag": "Neutral"
-    },
-    {
-      "title": "Japanese Yen dips towards 162.00 as US data backs Fed tightening bets",
-      "score": 0,
-      "tag": "Neutral"
-    },
-    {
-      "title": "Euro holds near 21-month lows against Canadian Dollar amid thin holiday trade",
-      "score": 0,
-      "tag": "Neutral"
     }
   ],
-  "news_score": 5,
+  "news_score": 1,
   "log": [
     {
-      "t": "2026-12-25T19:17:14+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 207.170 score +46 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,637.03 score +31 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,977.75 score +34 Grade C votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,430.93 score +58 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.07036 score +13 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27908 score +30 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.966 score +54 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.65154 score +16 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43477 score -21 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:48:59+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86261 score -48 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:49:00+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53914 score +23 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:49:00+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83691 score +13 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-25T20:49:00+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 173.328 score +47 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
       "t": "2026-12-25T20:49:00+00:00",
       "kind": "SCAN",
       "msg": "GBPJPY 207.168 score +44 Grade C votes 7/13 -> NO TRADE"
@@ -3957,21 +3857,82 @@
     },
     {
       "t": "2026-12-25T23:41:29+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 207.168 score +44 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,637.03 score +31 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,977.75 score +34 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,430.93 score +58 Grade B votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.07036 score +13 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27908 score +30 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.966 score +54 Grade B votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.65154 score +16 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43477 score -21 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86261 score -48 Grade B votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53914 score +23 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83691 score +13 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:27+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 173.328 score +47 Grade B votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-26T03:12:28+00:00",
       "kind": "SCAN",
       "msg": "GBPJPY 207.168 score +44 Grade C votes 7/13 -> NO TRADE"
     }
   ],
   "errors": [],
   "orders": 672,
-  "loop": 21,
-  "setups_scanned": 2420,
-  "skeptic_vetoes": 811,
+  "loop": 1,
+  "setups_scanned": 2433,
+  "skeptic_vetoes": 824,
   "price_history": {
     "gold": [
-      {
-        "t": "2026-12-22T23:23:07+00:00",
-        "p": 3606.19
-      },
       {
         "t": "2026-12-23T00:53:10+00:00",
         "p": 3607.51
@@ -4447,6 +4408,10 @@
       {
         "t": "2026-12-25T23:41:28+00:00",
         "p": 3637.035
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 3637.035
       }
     ],
     "us100": [
@@ -4456,10 +4421,6 @@
       }
     ],
     "spx": [
-      {
-        "t": "2026-12-22T23:23:07+00:00",
-        "p": 7318.07
-      },
       {
         "t": "2026-12-23T00:53:10+00:00",
         "p": 7318.07
@@ -4935,6 +4896,10 @@
       {
         "t": "2026-12-25T23:41:28+00:00",
         "p": 7430.93
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 7430.93
       }
     ],
     "nvda": [
@@ -5010,10 +4975,6 @@
       }
     ],
     "nasdaq": [
-      {
-        "t": "2026-12-23T00:53:10+00:00",
-        "p": 27571.3
-      },
       {
         "t": "2026-12-23T01:51:56+00:00",
         "p": 27438.5
@@ -5489,13 +5450,13 @@
       {
         "t": "2026-12-25T23:41:28+00:00",
         "p": 27977.75
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 27977.75
       }
     ],
     "eurusd": [
-      {
-        "t": "2026-12-22T23:23:07+00:00",
-        "p": 1.07028
-      },
       {
         "t": "2026-12-23T00:53:10+00:00",
         "p": 1.07023
@@ -5971,13 +5932,13 @@
       {
         "t": "2026-12-25T23:41:28+00:00",
         "p": 1.07036
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 1.07036
       }
     ],
     "usdjpy": [
-      {
-        "t": "2026-12-23T00:53:10+00:00",
-        "p": 161.523
-      },
       {
         "t": "2026-12-23T01:51:56+00:00",
         "p": 161.679
@@ -6453,13 +6414,13 @@
       {
         "t": "2026-12-25T23:41:28+00:00",
         "p": 161.966
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 161.966
       }
     ],
     "audusd": [
-      {
-        "t": "2026-12-23T00:53:10+00:00",
-        "p": 0.65072
-      },
       {
         "t": "2026-12-23T01:51:56+00:00",
         "p": 0.65044
@@ -6935,13 +6896,13 @@
       {
         "t": "2026-12-25T23:41:28+00:00",
         "p": 0.65154
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 0.65154
       }
     ],
     "usdcad": [
-      {
-        "t": "2026-12-22T23:08:33+00:00",
-        "p": 1.43473
-      },
       {
         "t": "2026-12-22T23:23:07+00:00",
         "p": 1.43464
@@ -7417,13 +7378,13 @@
       {
         "t": "2026-12-25T23:41:29+00:00",
         "p": 1.43477
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 1.43477
       }
     ],
     "usdchf": [
-      {
-        "t": "2026-12-23T00:53:10+00:00",
-        "p": 0.86424
-      },
       {
         "t": "2026-12-23T01:51:56+00:00",
         "p": 0.86496
@@ -7899,13 +7860,13 @@
       {
         "t": "2026-12-25T23:41:29+00:00",
         "p": 0.86261
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 0.86261
       }
     ],
     "nzdusd": [
-      {
-        "t": "2026-12-22T23:23:07+00:00",
-        "p": 0.53889
-      },
       {
         "t": "2026-12-23T00:53:10+00:00",
         "p": 0.53895
@@ -8381,13 +8342,13 @@
       {
         "t": "2026-12-25T23:41:29+00:00",
         "p": 0.53914
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 0.53914
       }
     ],
     "eurgbp": [
-      {
-        "t": "2026-12-22T23:23:07+00:00",
-        "p": 0.83637
-      },
       {
         "t": "2026-12-23T00:53:11+00:00",
         "p": 0.83664
@@ -8863,13 +8824,13 @@
       {
         "t": "2026-12-25T23:41:29+00:00",
         "p": 0.83691
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 0.83691
       }
     ],
     "eurjpy": [
-      {
-        "t": "2026-12-23T00:53:11+00:00",
-        "p": 172.864
-      },
       {
         "t": "2026-12-23T01:51:56+00:00",
         "p": 172.936
@@ -9345,13 +9306,13 @@
       {
         "t": "2026-12-25T23:41:29+00:00",
         "p": 173.328
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 173.328
       }
     ],
     "gbpjpy": [
-      {
-        "t": "2026-12-22T23:23:08+00:00",
-        "p": 206.83
-      },
       {
         "t": "2026-12-23T00:53:11+00:00",
         "p": 206.608
@@ -9827,13 +9788,13 @@
       {
         "t": "2026-12-25T23:41:29+00:00",
         "p": 207.168
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
+        "p": 207.168
       }
     ],
     "gbpusd": [
-      {
-        "t": "2026-12-22T23:23:07+00:00",
-        "p": 1.2797
-      },
       {
         "t": "2026-12-23T00:53:10+00:00",
         "p": 1.2792
@@ -10308,6 +10269,10 @@
       },
       {
         "t": "2026-12-25T23:41:28+00:00",
+        "p": 1.27908
+      },
+      {
+        "t": "2026-12-26T03:12:27+00:00",
         "p": 1.27908
       }
     ]
