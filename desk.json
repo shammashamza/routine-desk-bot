@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:15:22+00:00",
+  "generated_at": "2026-12-27T09:26:09+00:00",
   "paper": true,
   "balance": 97.65,
   "start_balance": 100.0,
@@ -789,8 +789,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 100,
-          "reason": "Headline sentiment +5, day +1.09%"
+          "conf": 38,
+          "reason": "Headline sentiment +1, day +1.09%"
         },
         {
           "agent": "BOOK",
@@ -892,7 +892,7 @@
             94.08,
             93.13,
             92.2,
-            93.74,
+            91.28,
             92.8,
             91.87,
             90.96,
@@ -920,7 +920,7 @@
             96.89,
             98.51,
             97.52,
-            99.15,
+            96.55,
             98.15,
             97.17,
             98.79
@@ -1019,8 +1019,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 100,
-          "reason": "Headline sentiment +5, day +1.81%"
+          "conf": 52,
+          "reason": "Headline sentiment +1, day +1.81%"
         },
         {
           "agent": "BOOK",
@@ -1129,7 +1129,7 @@
             92.47,
             94.01,
             93.07,
-            92.14,
+            94.62,
             93.68
           ],
           "median": [
@@ -1170,7 +1170,7 @@
             105.31,
             104.26,
             105.99,
-            107.76,
+            104.93,
             106.68,
             108.46,
             107.38,
@@ -1249,8 +1249,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 100,
-          "reason": "Headline sentiment +5, day +1.50%"
+          "conf": 46,
+          "reason": "Headline sentiment +1, day +1.50%"
         },
         {
           "agent": "BOOK",
@@ -1285,7 +1285,7 @@
           "role": "Monte Carlo simulator",
           "vote": "LONG",
           "conf": 85,
-          "reason": "2,000 sims x 20 trades: median $104.19, 10th $96.20, 90th $112.83, EV +0.29R/trade"
+          "reason": "2,000 sims x 20 trades: median $104.19, 10th $96.20, 90th $109.87, EV +0.29R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -1337,7 +1337,7 @@
         "ev_r": 0.289,
         "median": 104.19,
         "p10": 96.2,
-        "p90": 112.83,
+        "p90": 109.87,
         "fan": {
           "p10": [
             97.65,
@@ -1392,7 +1392,7 @@
             102.61,
             101.59,
             103.28,
-            105.0,
+            102.25,
             103.95,
             105.69,
             104.63,
@@ -1406,7 +1406,7 @@
             110.27,
             109.16,
             110.98,
-            112.83
+            109.87
           ]
         }
       },
@@ -1479,8 +1479,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 85,
-          "reason": "Headline sentiment +5, day +0.26%"
+          "conf": 21,
+          "reason": "Headline sentiment +1, day +0.26%"
         },
         {
           "agent": "BOOK",
@@ -1581,7 +1581,7 @@
             95.03,
             94.08,
             93.13,
-            94.69,
+            92.2,
             93.74,
             92.8,
             94.35,
@@ -1621,7 +1621,7 @@
             100.93,
             99.92,
             101.59,
-            100.57,
+            103.28,
             102.25,
             103.95,
             102.91,
@@ -1709,8 +1709,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 86,
-          "reason": "Headline sentiment +5, day +0.28%"
+          "conf": 22,
+          "reason": "Headline sentiment +1, day +0.28%"
         },
         {
           "agent": "BOOK",
@@ -1811,7 +1811,7 @@
             95.03,
             94.08,
             93.13,
-            94.69,
+            92.2,
             93.74,
             92.8,
             91.87,
@@ -1851,7 +1851,7 @@
             100.93,
             99.92,
             101.59,
-            100.57,
+            103.28,
             102.25,
             103.95,
             102.91,
@@ -1939,8 +1939,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 82,
-          "reason": "Headline sentiment +5, day +0.10%"
+          "conf": 18,
+          "reason": "Headline sentiment +1, day +0.10%"
         },
         {
           "agent": "BOOK",
@@ -2079,12 +2079,12 @@
             97.65,
             99.28,
             100.93,
-            102.61,
+            99.92,
             101.59,
             103.28,
             102.25,
             103.95,
-            105.69,
+            102.91,
             104.63,
             106.37,
             105.31,
@@ -2093,7 +2093,7 @@
             107.76,
             106.68,
             108.46,
-            110.27,
+            107.38,
             109.16,
             110.98,
             109.87
@@ -2169,8 +2169,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 84,
-          "reason": "Headline sentiment +5, day +0.19%"
+          "conf": 20,
+          "reason": "Headline sentiment +1, day +0.19%"
         },
         {
           "agent": "BOOK",
@@ -2264,7 +2264,7 @@
             96.67,
             95.71,
             94.75,
-            93.8,
+            96.33,
             95.37,
             94.41,
             93.47,
@@ -2399,8 +2399,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 77,
-          "reason": "Headline sentiment +5, day -0.14%"
+          "conf": 13,
+          "reason": "Headline sentiment +1, day -0.14%"
         },
         {
           "agent": "BOOK",
@@ -2498,7 +2498,7 @@
             95.37,
             94.41,
             93.47,
-            92.53,
+            95.03,
             94.08,
             93.13,
             92.2,
@@ -2545,7 +2545,7 @@
             102.25,
             101.23,
             102.91,
-            104.63,
+            101.88,
             103.58,
             102.55,
             104.26,
@@ -2629,8 +2629,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 75,
-          "reason": "Headline sentiment +5, day -0.27%"
+          "conf": 11,
+          "reason": "Headline sentiment +1, day -0.27%"
         },
         {
           "agent": "BOOK",
@@ -2749,7 +2749,7 @@
             97.3,
             98.92,
             97.93,
-            96.95,
+            99.57,
             98.57,
             97.59,
             99.21,
@@ -2771,7 +2771,7 @@
             100.93,
             99.92,
             101.59,
-            100.57,
+            103.28,
             102.25,
             103.95,
             102.91,
@@ -2859,8 +2859,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 85,
-          "reason": "Headline sentiment +5, day +0.25%"
+          "conf": 21,
+          "reason": "Headline sentiment +1, day +0.25%"
         },
         {
           "agent": "BOOK",
@@ -2990,7 +2990,7 @@
             96.89,
             98.51,
             97.52,
-            99.15,
+            96.55,
             98.15,
             97.17,
             98.79
@@ -3089,8 +3089,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 79,
-          "reason": "Headline sentiment +5, day -0.05%"
+          "conf": 15,
+          "reason": "Headline sentiment +1, day -0.05%"
         },
         {
           "agent": "BOOK",
@@ -3245,7 +3245,7 @@
             102.84,
             104.56,
             103.51,
-            102.48,
+            105.24,
             104.19
           ]
         }
@@ -3319,8 +3319,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 87,
-          "reason": "Headline sentiment +5, day +0.34%"
+          "conf": 23,
+          "reason": "Headline sentiment +1, day +0.34%"
         },
         {
           "agent": "BOOK",
@@ -3427,7 +3427,7 @@
             94.35,
             95.92,
             94.96,
-            96.55,
+            94.01,
             95.58,
             94.62,
             96.2
@@ -3451,7 +3451,7 @@
             101.16,
             102.84,
             101.82,
-            100.8,
+            103.51,
             102.48,
             101.45
           ],
@@ -3459,7 +3459,7 @@
             97.65,
             99.28,
             100.93,
-            102.61,
+            99.92,
             101.59,
             103.28,
             102.25,
@@ -3469,7 +3469,7 @@
             106.37,
             105.31,
             107.06,
-            108.85,
+            105.99,
             107.76,
             109.56,
             108.46,
@@ -3549,8 +3549,8 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 88,
-          "reason": "Headline sentiment +5, day +0.39%"
+          "conf": 24,
+          "reason": "Headline sentiment +1, day +0.39%"
         },
         {
           "agent": "BOOK",
@@ -3696,9 +3696,9 @@
             103.95,
             102.91,
             104.63,
-            106.37,
+            103.58,
             105.31,
-            107.06,
+            104.26,
             105.99,
             107.76,
             106.68,
@@ -3721,110 +3721,10 @@
       "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
       "score": 1,
       "tag": "Bullish"
-    },
-    {
-      "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
-      "score": 0,
-      "tag": "Neutral"
-    },
-    {
-      "title": "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
-      "score": 1,
-      "tag": "Bullish"
-    },
-    {
-      "title": "Euro climbs toward 1.0700 as US Dollar rally stalls",
-      "score": 2,
-      "tag": "Bullish"
-    },
-    {
-      "title": "United States Dollar Index remains range-bound near 21-month highs",
-      "score": 0,
-      "tag": "Neutral"
-    },
-    {
-      "title": "Canadian Dollar recovery stalls amid hot US inflation, lower Oil prices",
-      "score": 0,
-      "tag": "Neutral"
-    },
-    {
-      "title": "Japanese Yen dips towards 162.00 as US data backs Fed tightening bets",
-      "score": 0,
-      "tag": "Neutral"
-    },
-    {
-      "title": "Euro holds near 21-month lows against Canadian Dollar amid thin holiday trade",
-      "score": 0,
-      "tag": "Neutral"
     }
   ],
-  "news_score": 5,
+  "news_score": 1,
   "log": [
-    {
-      "t": "2026-12-27T02:34:40+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 207.168 score +44 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,637.03 score +31 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,977.75 score +34 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,430.93 score +58 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.07036 score +13 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27908 score +30 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 161.966 score +54 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.65154 score +16 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.43477 score -21 Grade C votes 5/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86261 score -48 Grade B votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53914 score +23 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83691 score +13 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-27T04:05:28+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 173.328 score +47 Grade B votes 7/13 -> NO TRADE"
-    },
     {
       "t": "2026-12-27T04:05:28+00:00",
       "kind": "SCAN",
@@ -3959,19 +3859,80 @@
       "t": "2026-12-27T09:15:22+00:00",
       "kind": "SCAN",
       "msg": "GBPJPY 207.170 score +47 Grade B votes 10/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,630.00 score +22 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 28,010.85 score +42 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,434.60 score +65 Grade A votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.07038 score +35 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27903 score +34 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 161.973 score +56 Grade B votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.65182 score +40 Grade C votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.43470 score -28 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86286 score -38 Grade C votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53913 score +21 Grade C votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83680 score -6 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 173.340 score +62 Grade B votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-27T09:26:09+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 207.170 score +47 Grade B votes 10/13 -> NO TRADE"
     }
   ],
   "errors": [],
   "orders": 672,
-  "loop": 6,
-  "setups_scanned": 2693,
-  "skeptic_vetoes": 1084,
+  "loop": 7,
+  "setups_scanned": 2706,
+  "skeptic_vetoes": 1097,
   "price_history": {
     "gold": [
-      {
-        "t": "2026-12-23T14:53:10+00:00",
-        "p": 3582.77
-      },
       {
         "t": "2026-12-23T15:08:05+00:00",
         "p": 3579.295
@@ -4447,6 +4408,10 @@
       {
         "t": "2026-12-27T09:15:21+00:00",
         "p": 3630.0
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 3630.0
       }
     ],
     "us100": [
@@ -4456,10 +4421,6 @@
       }
     ],
     "spx": [
-      {
-        "t": "2026-12-23T14:53:10+00:00",
-        "p": 7338.91
-      },
       {
         "t": "2026-12-23T15:08:05+00:00",
         "p": 7337.96
@@ -4935,6 +4896,10 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 7434.6
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 7434.6
       }
     ],
     "nvda": [
@@ -5010,10 +4975,6 @@
       }
     ],
     "nasdaq": [
-      {
-        "t": "2026-12-23T15:08:05+00:00",
-        "p": 27652.05
-      },
       {
         "t": "2026-12-23T15:34:42+00:00",
         "p": 27637.85
@@ -5489,13 +5450,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 28010.85
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 28010.85
       }
     ],
     "eurusd": [
-      {
-        "t": "2026-12-23T14:53:10+00:00",
-        "p": 1.06657
-      },
       {
         "t": "2026-12-23T15:08:05+00:00",
         "p": 1.06682
@@ -5971,13 +5932,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 1.07038
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 1.07038
       }
     ],
     "usdjpy": [
-      {
-        "t": "2026-12-23T15:08:05+00:00",
-        "p": 161.898
-      },
       {
         "t": "2026-12-23T15:34:42+00:00",
         "p": 161.872
@@ -6453,13 +6414,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 161.973
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 161.973
       }
     ],
     "audusd": [
-      {
-        "t": "2026-12-23T15:08:05+00:00",
-        "p": 0.64869
-      },
       {
         "t": "2026-12-23T15:34:42+00:00",
         "p": 0.64872
@@ -6935,13 +6896,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 0.65182
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 0.65182
       }
     ],
     "usdcad": [
-      {
-        "t": "2026-12-23T14:37:58+00:00",
-        "p": 1.43873
-      },
       {
         "t": "2026-12-23T14:53:10+00:00",
         "p": 1.44028
@@ -7417,13 +7378,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 1.4347
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 1.4347
       }
     ],
     "usdchf": [
-      {
-        "t": "2026-12-23T15:08:05+00:00",
-        "p": 0.86682
-      },
       {
         "t": "2026-12-23T15:34:43+00:00",
         "p": 0.86654
@@ -7899,13 +7860,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 0.86286
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 0.86286
       }
     ],
     "nzdusd": [
-      {
-        "t": "2026-12-23T14:53:10+00:00",
-        "p": 0.53624
-      },
       {
         "t": "2026-12-23T15:08:05+00:00",
         "p": 0.53638
@@ -8381,13 +8342,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 0.53913
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 0.53913
       }
     ],
     "eurgbp": [
-      {
-        "t": "2026-12-23T14:53:10+00:00",
-        "p": 0.83748
-      },
       {
         "t": "2026-12-23T15:08:05+00:00",
         "p": 0.83763
@@ -8863,13 +8824,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 0.8368
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 0.8368
       }
     ],
     "eurjpy": [
-      {
-        "t": "2026-12-23T15:08:05+00:00",
-        "p": 172.718
-      },
       {
         "t": "2026-12-23T15:34:43+00:00",
         "p": 172.68
@@ -9345,13 +9306,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 173.34
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 173.34
       }
     ],
     "gbpjpy": [
-      {
-        "t": "2026-12-23T14:53:10+00:00",
-        "p": 206.178
-      },
       {
         "t": "2026-12-23T15:08:05+00:00",
         "p": 206.19
@@ -9827,13 +9788,13 @@
       {
         "t": "2026-12-27T09:15:22+00:00",
         "p": 207.17
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
+        "p": 207.17
       }
     ],
     "gbpusd": [
-      {
-        "t": "2026-12-23T14:53:10+00:00",
-        "p": 1.27362
-      },
       {
         "t": "2026-12-23T15:08:05+00:00",
         "p": 1.27369
@@ -10308,6 +10269,10 @@
       },
       {
         "t": "2026-12-27T09:15:22+00:00",
+        "p": 1.27903
+      },
+      {
+        "t": "2026-12-27T09:26:09+00:00",
         "p": 1.27903
       }
     ]
