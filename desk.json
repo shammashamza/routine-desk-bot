@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:21:33+00:00",
+  "generated_at": "2026-12-29T19:35:15+00:00",
   "paper": true,
   "balance": 98.9,
   "start_balance": 100.0,
@@ -691,8 +691,8 @@
         }
       ],
       "opened_at": "2026-12-29T01:16:41+00:00",
-      "now": 0.83494,
-      "r_now": 0.14,
+      "now": 0.83491,
+      "r_now": 0.18,
       "be": false
     }
   ],
@@ -744,52 +744,52 @@
     {
       "id": "gold",
       "name": "GOLD",
-      "price": 3542.98,
-      "change_pct": -1.2550132246008316,
+      "price": 3538.56,
+      "change_pct": -1.378201287064429,
       "day_high": 3624.06,
-      "day_low": 3542.76,
-      "score": -73.1,
+      "day_low": 3537.79,
+      "score": -73.3,
       "aligned": 3,
-      "atr1h": 13.268029345840086,
+      "atr1h": 13.623029345840104,
       "reads": [
         {
           "label": "15m",
-          "ema9": 3548.9914119859936,
-          "ema21": 3558.890907801116,
-          "rsi": 18.9,
-          "macd_hist": -0.02674030418819129,
+          "ema9": 3546.661929588827,
+          "ema21": 3556.9171251230014,
+          "rsi": 16.7,
+          "macd_hist": -0.2296339919826753,
           "score": -70,
-          "atr": 5.253095018735593,
-          "open": 3544.26,
-          "high": 3544.97,
-          "low": 3542.76,
-          "close": 3542.98
+          "atr": 5.323754122792254,
+          "open": 3541.45,
+          "high": 3542.32,
+          "low": 3537.79,
+          "close": 3538.56
         },
         {
           "label": "1h",
-          "ema9": 3563.705511396314,
-          "ema21": 3580.728859309593,
-          "rsi": 16.9,
-          "macd_hist": -6.04294033221586,
+          "ema9": 3562.821511396314,
+          "ema21": 3580.327041127775,
+          "rsi": 16.1,
+          "macd_hist": -6.325014406290123,
           "score": -70,
-          "atr": 13.268029345840086,
+          "atr": 13.623029345840104,
           "open": 3546.55,
           "high": 3547.01,
-          "low": 3542.76,
-          "close": 3542.98
+          "low": 3537.79,
+          "close": 3538.56
         },
         {
           "label": "4h",
-          "ema9": 3585.0949171555335,
-          "ema21": 3600.979060075879,
-          "rsi": 32.7,
-          "macd_hist": -4.361882674526935,
-          "score": -78.8,
-          "atr": 26.464556018023426,
+          "ema9": 3584.2109171555335,
+          "ema21": 3600.5772418940605,
+          "rsi": 32.0,
+          "macd_hist": -4.643956748600834,
+          "score": -79.4,
+          "atr": 26.819556018023444,
           "open": 3563.47,
           "high": 3567.02,
-          "low": 3542.76,
-          "close": 3542.98
+          "low": 3537.79,
+          "close": 3538.56
         }
       ],
       "grade": "A",
@@ -805,22 +805,22 @@
           "agent": "FUND",
           "role": "News / macro",
           "vote": "SHORT",
-          "conf": 9,
-          "reason": "Headline sentiment +1, day -1.26%"
+          "conf": 12,
+          "reason": "Headline sentiment +1, day -1.38%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 0,
-          "reason": "Price at 0% of day range, ATR 0.37% (proxy, no order-book feed)"
+          "conf": 1,
+          "reason": "Price at 1% of day range, ATR 0.38% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
           "role": "Risk critic",
           "vote": "VETO",
           "conf": 90,
-          "reason": "1h RSI 17 oversold"
+          "reason": "1h RSI 16 oversold"
         },
         {
           "agent": "SIZER",
@@ -855,7 +855,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -869,14 +869,14 @@
           "role": "DXY + exposure check",
           "vote": "SHORT",
           "conf": 60,
-          "reason": "DXY +0.34% today \u2014 supports this USD direction"
+          "reason": "DXY +0.35% today \u2014 supports this USD direction"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "SHORT",
-          "conf": 63,
-          "reason": "15m body 58% in direction, rejection wick 32% \u2014 confirmed"
+          "conf": 58,
+          "reason": "15m body 64% in direction, rejection wick 19% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
@@ -890,7 +890,7 @@
         "sims": 2000,
         "trades": 20,
         "p_win": 0.501,
-        "ev_r": 0.336,
+        "ev_r": 0.337,
         "median": 105.52,
         "p10": 97.43,
         "p90": 114.28,
@@ -934,7 +934,7 @@
             102.82,
             101.79,
             103.49,
-            105.21,
+            102.45,
             104.16,
             103.12,
             104.84,
@@ -967,25 +967,25 @@
         }
       },
       "footprint": {
-        "step": 0.6566368773419491,
-        "poc": 3544.5258638918413,
+        "step": 0.6654692653490317,
+        "poc": 3544.289307248943,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 3548.465685155893,
+            "price": 3546.951184310339,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                3,
-                1
+                10,
+                7
               ],
               [
                 0,
@@ -998,19 +998,61 @@
             ]
           },
           {
-            "price": 3547.809048278551,
+            "price": 3546.28571504499,
             "cells": [
               [
                 0,
                 0
+              ],
+              [
+                11,
+                20
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 3545.620245779641,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                12
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 3544.954776514292,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                108,
+                107
               ],
               [
                 29,
-                33
-              ],
-              [
-                0,
-                0
+                22
               ],
               [
                 0,
@@ -1019,154 +1061,175 @@
             ]
           },
           {
-            "price": 3547.152411401209,
+            "price": 3544.289307248943,
             "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                102,
+                98
+              ],
+              [
+                53,
+                69
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 3543.623837983594,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                95,
+                96
+              ],
+              [
+                39,
+                48
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 3542.958368718245,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                14
+              ],
+              [
+                83,
+                85
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 3542.2928994528957,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                49,
+                48
+              ],
+              [
+                23,
+                18
+              ]
+            ]
+          },
+          {
+            "price": 3541.627430187547,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                54,
+                56
+              ],
+              [
+                41,
+                42
+              ]
+            ]
+          },
+          {
+            "price": 3540.9619609221977,
+            "cells": [
+              [
+                0,
+                0
+              ],
               [
                 0,
                 0
               ],
               [
                 45,
-                54
+                53
               ],
               [
-                11,
+                16,
+                21
+              ]
+            ]
+          },
+          {
+            "price": 3540.296491656849,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "price": 3539.6310223914998,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                5,
                 6
-              ],
-              [
-                0,
-                0
               ]
             ]
           },
           {
-            "price": 3546.495774523867,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                133,
-                110
-              ],
-              [
-                48,
-                47
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 3545.839137646525,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                76,
-                59
-              ],
-              [
-                9,
-                20
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 3545.182500769183,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                21,
-                32
-              ],
-              [
-                73,
-                58
-              ],
-              [
-                7,
-                2
-              ]
-            ]
-          },
-          {
-            "price": 3544.5258638918413,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                98,
-                107
-              ],
-              [
-                68,
-                75
-              ]
-            ]
-          },
-          {
-            "price": 3543.8692270144993,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                119,
-                110
-              ],
-              [
-                30,
-                37
-              ]
-            ]
-          },
-          {
-            "price": 3543.2125901371573,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                31,
-                43
-              ],
-              [
-                30,
-                43
-              ]
-            ]
-          },
-          {
-            "price": 3542.5559532598154,
+            "price": 3538.9655531261506,
             "cells": [
               [
                 0,
@@ -1181,8 +1244,50 @@
                 0
               ],
               [
-                11,
-                12
+                12,
+                17
+              ]
+            ]
+          },
+          {
+            "price": 3538.300083860802,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                15,
+                17
+              ]
+            ]
+          },
+          {
+            "price": 3537.6346145954526,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                7
               ]
             ]
           }
@@ -1196,52 +1301,52 @@
     {
       "id": "nasdaq",
       "name": "NASDAQ",
-      "price": 27740.75,
-      "change_pct": -0.7006962217886994,
+      "price": 27702.85,
+      "change_pct": -0.8363610330571168,
       "day_high": 28000.6,
-      "day_low": 27721.85,
-      "score": -45.3,
+      "day_low": 27697.35,
+      "score": -49.0,
       "aligned": 2,
-      "atr1h": 72.07453754137008,
+      "atr1h": 73.82453754137009,
       "reads": [
         {
           "label": "15m",
-          "ema9": 27771.937267377732,
-          "ema21": 27811.338634742835,
-          "rsi": 34.7,
-          "macd_hist": -11.346017116461525,
-          "score": -66.9,
-          "atr": 39.00217433197205,
-          "open": 27727.15,
-          "high": 27745.25,
-          "low": 27724.85,
-          "close": 27737.35
+          "ema9": 27752.279813902187,
+          "ema21": 27798.474378691833,
+          "rsi": 29.8,
+          "macd_hist": -13.50664699976199,
+          "score": -73.7,
+          "atr": 39.32599861438221,
+          "open": 27702.35,
+          "high": 27717.85,
+          "low": 27699.85,
+          "close": 27701.65
         },
         {
           "label": "1h",
-          "ema9": 27825.257399812053,
-          "ema21": 27855.160979199096,
-          "rsi": 35.2,
-          "macd_hist": -19.978785036087675,
-          "score": -67.0,
-          "atr": 72.07453754137008,
+          "ema9": 27818.117399812054,
+          "ema21": 27851.915524653643,
+          "rsi": 32.5,
+          "macd_hist": -22.257075634377134,
+          "score": -69.6,
+          "atr": 73.82453754137009,
           "open": 27762.15,
           "high": 27776.85,
-          "low": 27721.85,
-          "close": 27737.35
+          "low": 27697.35,
+          "close": 27701.65
         },
         {
           "label": "4h",
-          "ema9": 27832.99379697099,
-          "ema21": 27791.01883679224,
-          "rsi": 49.8,
-          "macd_hist": -36.160456925394215,
-          "score": -5.2,
-          "atr": 165.57023659734313,
+          "ema9": 27825.85379697099,
+          "ema21": 27787.773382246785,
+          "rsi": 48.2,
+          "macd_hist": -38.43874752368659,
+          "score": -7.7,
+          "atr": 167.32023659734313,
           "open": 27813.35,
           "high": 27820.35,
-          "low": 27721.85,
-          "close": 27737.35
+          "low": 27697.35,
+          "close": 27701.65
         }
       ],
       "grade": "B",
@@ -1250,22 +1355,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "SHORT",
-          "conf": 45,
-          "reason": "2/3 TF aligned, score -45 (15m -67 / 1h -67 / 4h -5)"
+          "conf": 49,
+          "reason": "2/3 TF aligned, score -49 (15m -74 / 1h -70 / 4h -8)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
-          "vote": "NO",
-          "conf": 2,
-          "reason": "Headline sentiment +1, day -0.70%"
+          "vote": "SHORT",
+          "conf": 1,
+          "reason": "Headline sentiment +1, day -0.84%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 7,
-          "reason": "Price at 7% of day range, ATR 0.26% (proxy, no order-book feed)"
+          "conf": 2,
+          "reason": "Price at 2% of day range, ATR 0.27% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -1292,8 +1397,8 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "SHORT",
-          "conf": 71,
-          "reason": "2,000 sims x 20 trades: median $102.75, 10th $94.88, 90th $111.28, EV +0.17R/trade"
+          "conf": 73,
+          "reason": "2,000 sims x 20 trades: median $102.75, 10th $94.88, 90th $111.28, EV +0.19R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -1306,8 +1411,8 @@
           "agent": "REGIME",
           "role": "Trend regime + session",
           "vote": "NO",
-          "conf": 42,
-          "reason": "ADX(1h) 17 (chop), off-session 19.4h UTC"
+          "conf": 43,
+          "reason": "ADX(1h) 17 (chop), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -1326,23 +1431,23 @@
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "NO",
-          "conf": 0,
-          "reason": "15m body -50% in direction, rejection wick 39% \u2014 no confirmation yet"
+          "vote": "SHORT",
+          "conf": 63,
+          "reason": "15m body 4% in direction, rejection wick 86% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "SHORT",
           "conf": 90,
-          "reason": "Spread 2.1% of 1h ATR (acceptable)"
+          "reason": "Spread 2.0% of 1h ATR (acceptable)"
         }
       ],
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.44,
-        "ev_r": 0.172,
+        "p_win": 0.448,
+        "ev_r": 0.194,
         "median": 102.75,
         "p10": 94.88,
         "p90": 111.28,
@@ -1352,16 +1457,16 @@
             97.91,
             96.93,
             95.96,
-            95.0,
+            97.56,
             96.59,
             95.62,
             94.66,
             96.24,
             95.28,
-            94.33,
+            96.87,
             95.9,
             94.94,
-            93.99,
+            96.52,
             95.56,
             94.6,
             96.18,
@@ -1388,9 +1493,9 @@
             100.77,
             102.45,
             101.43,
-            100.41,
+            103.12,
             102.09,
-            101.07,
+            103.79,
             102.75
           ],
           "p90": [
@@ -1419,59 +1524,59 @@
         }
       },
       "footprint": null,
-      "agree": 7,
+      "agree": 9,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "spx",
       "name": "SPX500",
-      "price": 7386.26,
-      "change_pct": -0.44089678216787553,
+      "price": 7382.79,
+      "change_pct": -0.48766877342812126,
       "day_high": 7418.03,
       "day_low": 7376.74,
-      "score": 17.0,
-      "aligned": 2,
+      "score": 5.9,
+      "aligned": 1,
       "atr1h": 18.202765647022606,
       "reads": [
         {
           "label": "15m",
-          "ema9": 7387.486185666145,
-          "ema21": 7394.283573264147,
-          "rsi": 40.1,
-          "macd_hist": -1.3395653715119193,
-          "score": -61.9,
-          "atr": 6.752164785946186,
-          "open": 7383.24,
-          "high": 7388.77,
-          "low": 7383.19,
-          "close": 7386.45
+          "ema9": 7386.0085485329155,
+          "ema21": 7392.9598599922,
+          "rsi": 35.9,
+          "macd_hist": -1.237669976909844,
+          "score": -64.6,
+          "atr": 6.5816530155214155,
+          "open": 7382.97,
+          "high": 7386.16,
+          "low": 7382.64,
+          "close": 7382.85
         },
         {
           "label": "1h",
-          "ema9": 7396.903221080238,
-          "ema21": 7385.304933522367,
-          "rsi": 55.3,
-          "macd_hist": -9.583537674592918,
-          "score": 27.0,
+          "ema9": 7396.183221080239,
+          "ema21": 7384.977660795094,
+          "rsi": 54.0,
+          "macd_hist": -9.813281264336801,
+          "score": 1.2,
           "atr": 18.202765647022606,
           "open": 7385.36,
           "high": 7388.77,
           "low": 7376.74,
-          "close": 7386.45
+          "close": 7382.85
         },
         {
           "label": "4h",
-          "ema9": 7366.6666656660855,
-          "ema21": 7299.275098657736,
-          "rsi": 60.5,
-          "macd_hist": 19.998098475979475,
-          "score": 61.8,
+          "ema9": 7365.946665666085,
+          "ema21": 7298.947825930462,
+          "rsi": 60.1,
+          "macd_hist": 19.768354886235592,
+          "score": 61.6,
           "atr": 57.07834624739288,
           "open": 7385.36,
           "high": 7388.77,
           "low": 7376.74,
-          "close": 7386.45
+          "close": 7382.85
         }
       ],
       "grade": "C",
@@ -1480,29 +1585,29 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "NO",
-          "conf": 17,
-          "reason": "2/3 TF aligned, score +17 (15m -62 / 1h +27 / 4h +62)"
+          "conf": 6,
+          "reason": "1/3 TF aligned, score +6 (15m -65 / 1h +1 / 4h +62)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
-          "conf": 7,
-          "reason": "Headline sentiment +1, day -0.44%"
+          "conf": 6,
+          "reason": "Headline sentiment +1, day -0.49%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "LONG",
-          "conf": 77,
-          "reason": "Price at 23% of day range, ATR 0.25% (proxy, no order-book feed)"
+          "conf": 85,
+          "reason": "Price at 15% of day range, ATR 0.25% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
           "role": "Risk critic",
-          "vote": "LONG",
-          "conf": 60,
-          "reason": "No red flag"
+          "vote": "VETO",
+          "conf": 90,
+          "reason": "Timeframes disagree"
         },
         {
           "agent": "SIZER",
@@ -1522,22 +1627,22 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "NO",
-          "conf": 51,
-          "reason": "2,000 sims x 20 trades: median $97.43, 10th $92.39, 90th $105.52, EV +0.01R/trade"
+          "conf": 43,
+          "reason": "2,000 sims x 20 trades: median $97.43, 10th $89.97, 90th $105.52, EV -0.06R/trade"
         },
         {
           "agent": "STRUCTURE",
           "role": "SMC sweep/FVG/BOS proxy",
           "vote": "NO",
-          "conf": 0,
-          "reason": "No day-range sweep, no EMA21 reclaim, no 15m BOS (scanner proxy)"
+          "conf": 33,
+          "reason": "Liquidity swept at day low, no EMA21 reclaim, no 15m BOS (scanner proxy)"
         },
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
           "vote": "LONG",
           "conf": 81,
-          "reason": "ADX(1h) 32 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 32 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -1556,25 +1661,25 @@
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "LONG",
-          "conf": 41,
-          "reason": "15m body 58% in direction, rejection wick 1% \u2014 confirmed"
+          "vote": "NO",
+          "conf": 2,
+          "reason": "15m body -3% in direction, rejection wick 6% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
           "role": "Cost / liquidity check",
           "vote": "NO",
-          "conf": 38,
-          "reason": "Spread 12.3% of 1h ATR (too wide \u2014 cost eats edge)"
+          "conf": 25,
+          "reason": "No bid/ask in feed \u2014 session liquidity proxy: off-session"
         }
       ],
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.377,
-        "ev_r": 0.006,
+        "p_win": 0.353,
+        "ev_r": -0.059,
         "median": 97.43,
-        "p10": 92.39,
+        "p10": 89.97,
         "p90": 105.52,
         "fan": {
           "p10": [
@@ -1587,18 +1692,18 @@
             95.62,
             94.66,
             93.72,
-            95.28,
+            92.78,
             94.33,
             93.38,
             92.45,
-            93.99,
+            91.53,
             93.05,
             92.12,
-            93.66,
-            92.72,
+            91.2,
+            90.29,
             91.79,
             90.87,
-            92.39
+            89.97
           ],
           "median": [
             98.9,
@@ -1608,18 +1713,18 @@
             97.56,
             99.19,
             98.2,
-            99.83,
+            97.21,
             98.83,
             97.85,
-            99.48,
+            96.87,
             98.48,
             97.5,
             99.12,
             98.13,
-            99.77,
+            97.15,
             98.77,
             97.78,
-            99.41,
+            96.8,
             98.42,
             97.43
           ],
@@ -1634,74 +1739,74 @@
             102.52,
             104.23,
             103.19,
-            104.91,
+            102.16,
             103.86,
-            105.59,
+            102.82,
             104.53,
-            106.28,
+            103.49,
             105.21,
-            106.97,
-            105.9,
-            107.66,
-            106.59,
+            104.16,
+            103.12,
+            104.84,
+            103.79,
             105.52
           ]
         }
       },
       "footprint": null,
-      "agree": 7,
+      "agree": 5,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "eurusd",
       "name": "EURUSD",
-      "price": 1.06282,
-      "change_pct": -0.40388706155761733,
+      "price": 1.06264,
+      "change_pct": -0.420754734662121,
       "day_high": 1.06909,
       "day_low": 1.0626,
-      "score": -82.1,
+      "score": -82.6,
       "aligned": 3,
-      "atr1h": 0.0011233757941157166,
+      "atr1h": 0.00113909007983001,
       "reads": [
         {
           "label": "15m",
-          "ema9": 1.063363999159218,
-          "ema21": 1.0643855997845584,
-          "rsi": 27.6,
-          "macd_hist": -9.142984192112599e-05,
-          "score": -82.9,
-          "atr": 0.0005974047933150157,
-          "open": 1.06315,
-          "high": 1.06319,
-          "low": 1.06282,
-          "close": 1.06283
+          "ema9": 1.0631983993273744,
+          "ema21": 1.06421616433835,
+          "rsi": 26.5,
+          "macd_hist": -7.787935657774226e-05,
+          "score": -83.8,
+          "atr": 0.0005712259268713555,
+          "open": 1.0627,
+          "high": 1.06271,
+          "low": 1.0626,
+          "close": 1.06264
         },
         {
           "label": "1h",
-          "ema9": 1.0647164353815497,
-          "ema21": 1.0658964870876353,
-          "rsi": 28.5,
-          "macd_hist": -0.00041230852737850654,
-          "score": -82.2,
-          "atr": 0.0011233757941157166,
+          "ema9": 1.0646804353815496,
+          "ema21": 1.0658801234512718,
+          "rsi": 27.9,
+          "macd_hist": -0.00042379570686559734,
+          "score": -82.7,
+          "atr": 0.00113909007983001,
           "open": 1.06325,
           "high": 1.06345,
-          "low": 1.06282,
-          "close": 1.06282
+          "low": 1.0626,
+          "close": 1.06264
         },
         {
           "label": "4h",
-          "ema9": 1.066345348069318,
-          "ema21": 1.0675346780342798,
-          "rsi": 29.5,
-          "macd_hist": -0.00033969180980921885,
-          "score": -81.4,
+          "ema9": 1.0663093480693178,
+          "ema21": 1.0675183143979163,
+          "rsi": 29.1,
+          "macd_hist": -0.00035117898929648724,
+          "score": -81.7,
           "atr": 0.0019505056593968786,
           "open": 1.0659,
           "high": 1.06604,
           "low": 1.0626,
-          "close": 1.06282
+          "close": 1.06264
         }
       ],
       "grade": "A+",
@@ -1710,22 +1815,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "SHORT",
-          "conf": 82,
-          "reason": "3/3 TF aligned, score -82 (15m -83 / 1h -82 / 4h -81)"
+          "conf": 83,
+          "reason": "3/3 TF aligned, score -83 (15m -84 / 1h -83 / 4h -82)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "NO",
           "conf": 8,
-          "reason": "Headline sentiment +1, day -0.40%"
+          "reason": "Headline sentiment +1, day -0.42%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 3,
-          "reason": "Price at 3% of day range, ATR 0.11% (proxy, no order-book feed)"
+          "conf": 1,
+          "reason": "Price at 1% of day range, ATR 0.11% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -1753,7 +1858,7 @@
           "role": "Monte Carlo simulator",
           "vote": "SHORT",
           "conf": 97,
-          "reason": "2,000 sims x 20 trades: median $105.52, 10th $100.06, 90th $114.28, EV +0.39R/trade"
+          "reason": "2,000 sims x 20 trades: median $105.52, 10th $97.43, 90th $114.28, EV +0.39R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -1767,7 +1872,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -1781,14 +1886,14 @@
           "role": "DXY + exposure check",
           "vote": "SHORT",
           "conf": 60,
-          "reason": "DXY +0.34% today \u2014 supports this USD direction"
+          "reason": "DXY +0.35% today \u2014 supports this USD direction"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "SHORT",
-          "conf": 68,
-          "reason": "15m body 86% in direction, rejection wick 11% \u2014 confirmed"
+          "conf": 45,
+          "reason": "15m body 55% in direction, rejection wick 9% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
@@ -1801,10 +1906,10 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.521,
-        "ev_r": 0.388,
+        "p_win": 0.522,
+        "ev_r": 0.391,
         "median": 105.52,
-        "p10": 100.06,
+        "p10": 97.43,
         "p90": 114.28,
         "fan": {
           "p10": [
@@ -1828,7 +1933,7 @@
             97.78,
             99.41,
             98.42,
-            100.06
+            97.43
           ],
           "median": [
             98.9,
@@ -1866,12 +1971,12 @@
             108.82,
             107.73,
             109.53,
-            108.43,
+            111.35,
             110.24,
             112.08,
             110.96,
             112.81,
-            111.68,
+            114.69,
             113.54,
             115.43,
             114.28
@@ -1879,17 +1984,17 @@
         }
       },
       "footprint": {
-        "step": 7.467559916437697e-05,
-        "poc": 1.0631565053032348,
+        "step": 7.140324085891943e-05,
+        "poc": 1.0631942563893104,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 1.0634552076998924,
+            "price": 1.063479869352746,
             "cells": [
               [
                 0,
@@ -1900,7 +2005,7 @@
                 0
               ],
               [
-                2,
+                0,
                 0
               ],
               [
@@ -1910,7 +2015,112 @@
             ]
           },
           {
-            "price": 1.063380532100728,
+            "price": 1.063408466111887,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.0633370628710281,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.0632656596301693,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                34,
+                36
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.0631942563893104,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                49,
+                49
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.0631228531484513,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                32
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.0630514499075925,
             "cells": [
               [
                 0,
@@ -1921,7 +2131,28 @@
                 0
               ],
               [
-                8,
+                6,
+                11
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.0629800466667336,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                7,
                 12
               ],
               [
@@ -1931,7 +2162,7 @@
             ]
           },
           {
-            "price": 1.0633058565015636,
+            "price": 1.0629086434258748,
             "cells": [
               [
                 0,
@@ -1942,8 +2173,8 @@
                 0
               ],
               [
-                29,
-                29
+                23,
+                19
               ],
               [
                 0,
@@ -1952,19 +2183,19 @@
             ]
           },
           {
-            "price": 1.0632311809023993,
+            "price": 1.0628372401850157,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                7,
-                3
+                0,
+                0
               ],
               [
-                45,
-                49
+                30,
+                43
               ],
               [
                 0,
@@ -1973,91 +2204,49 @@
             ]
           },
           {
-            "price": 1.0631565053032348,
+            "price": 1.0627658369441568,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                7,
-                4
+                0,
+                0
               ],
               [
-                48,
-                54
+                28,
+                30
               ],
               [
-                5,
-                5
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 1.0630818297040705,
+            "price": 1.062694433703298,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                45,
-                28
-              ],
-              [
-                2,
-                3
+                0,
+                0
               ],
               [
                 8,
-                11
+                14
+              ],
+              [
+                29,
+                21
               ]
             ]
           },
           {
-            "price": 1.0630071541049062,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                42,
-                49
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                6,
-                10
-              ]
-            ]
-          },
-          {
-            "price": 1.0629324785057417,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                9,
-                7
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                10,
-                11
-              ]
-            ]
-          },
-          {
-            "price": 1.0628578029065774,
+            "price": 1.0626230304624389,
             "cells": [
               [
                 0,
@@ -2072,29 +2261,8 @@
                 0
               ],
               [
-                18,
+                13,
                 25
-              ]
-            ]
-          },
-          {
-            "price": 1.062783127307413,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                2
               ]
             ]
           }
@@ -2108,52 +2276,52 @@
     {
       "id": "gbpusd",
       "name": "GBPUSD",
-      "price": 1.27295,
-      "change_pct": -0.35226427648831216,
+      "price": 1.27277,
+      "change_pct": -0.3663548475478451,
       "day_high": 1.28058,
-      "day_low": 1.27254,
+      "day_low": 1.2725,
       "score": -80.2,
       "aligned": 3,
-      "atr1h": 0.0015042495963633396,
+      "atr1h": 0.0015271067392204894,
       "reads": [
         {
           "label": "15m",
-          "ema9": 1.2735321186037774,
-          "ema21": 1.274937237755142,
-          "rsi": 26.3,
-          "macd_hist": -0.0001459985457366883,
-          "score": -83.9,
-          "atr": 0.0007940313092382783,
-          "open": 1.27305,
-          "high": 1.27314,
-          "low": 1.27287,
-          "close": 1.27295
+          "ema9": 1.273312494883021,
+          "ema21": 1.2747055010826638,
+          "rsi": 27.6,
+          "macd_hist": -0.000118684503335683,
+          "score": -82.9,
+          "atr": 0.0007811738598459118,
+          "open": 1.27254,
+          "high": 1.27278,
+          "low": 1.27251,
+          "close": 1.27277
         },
         {
           "label": "1h",
-          "ema9": 1.275337389680678,
-          "ema21": 1.2765928600622858,
-          "rsi": 29.1,
-          "macd_hist": -0.0006602053386214524,
-          "score": -81.7,
-          "atr": 0.0015042495963633396,
+          "ema9": 1.2753013896806777,
+          "ema21": 1.276576496425922,
+          "rsi": 28.6,
+          "macd_hist": -0.000671692518108543,
+          "score": -82.1,
+          "atr": 0.0015271067392204894,
           "open": 1.27316,
           "high": 1.27333,
-          "low": 1.27282,
-          "close": 1.27295
+          "low": 1.2725,
+          "close": 1.27277
         },
         {
           "label": "4h",
-          "ema9": 1.2767877019001965,
-          "ema21": 1.2772287712264165,
-          "rsi": 36.3,
-          "macd_hist": -0.00014764766070184273,
-          "score": -75.9,
-          "atr": 0.00272107355745801,
+          "ema9": 1.2767517019001964,
+          "ema21": 1.2772124075900528,
+          "rsi": 36.0,
+          "macd_hist": -0.0001591348401891111,
+          "score": -76.2,
+          "atr": 0.0027239307003151555,
           "open": 1.27745,
           "high": 1.27754,
-          "low": 1.27254,
-          "close": 1.27295
+          "low": 1.2725,
+          "close": 1.27277
         }
       ],
       "grade": "A+",
@@ -2163,21 +2331,21 @@
           "role": "Trend scanner",
           "vote": "SHORT",
           "conf": 80,
-          "reason": "3/3 TF aligned, score -80 (15m -84 / 1h -82 / 4h -76)"
+          "reason": "3/3 TF aligned, score -80 (15m -83 / 1h -82 / 4h -76)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "NO",
           "conf": 9,
-          "reason": "Headline sentiment +1, day -0.35%"
+          "reason": "Headline sentiment +1, day -0.37%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 5,
-          "reason": "Price at 5% of day range, ATR 0.12% (proxy, no order-book feed)"
+          "conf": 3,
+          "reason": "Price at 3% of day range, ATR 0.12% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -2205,7 +2373,7 @@
           "role": "Monte Carlo simulator",
           "vote": "SHORT",
           "conf": 95,
-          "reason": "2,000 sims x 20 trades: median $105.52, 10th $100.06, 90th $114.28, EV +0.38R/trade"
+          "reason": "2,000 sims x 20 trades: median $105.52, 10th $97.43, 90th $114.28, EV +0.38R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -2219,7 +2387,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -2233,14 +2401,14 @@
           "role": "DXY + exposure check",
           "vote": "SHORT",
           "conf": 60,
-          "reason": "DXY +0.34% today \u2014 supports this USD direction"
+          "reason": "DXY +0.35% today \u2014 supports this USD direction"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "SHORT",
-          "conf": 49,
-          "reason": "15m body 37% in direction, rejection wick 33% \u2014 confirmed"
+          "vote": "NO",
+          "conf": 0,
+          "reason": "15m body -85% in direction, rejection wick 4% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -2256,7 +2424,7 @@
         "p_win": 0.516,
         "ev_r": 0.377,
         "median": 105.52,
-        "p10": 100.06,
+        "p10": 97.43,
         "p90": 114.28,
         "fan": {
           "p10": [
@@ -2280,7 +2448,7 @@
             97.78,
             99.41,
             98.42,
-            100.06
+            97.43
           ],
           "median": [
             98.9,
@@ -2318,7 +2486,7 @@
             108.82,
             107.73,
             109.53,
-            108.43,
+            111.35,
             110.24,
             112.08,
             110.96,
@@ -2331,28 +2499,70 @@
         }
       },
       "footprint": {
-        "step": 9.925391365478478e-05,
-        "poc": 1.2729314426226148,
+        "step": 9.764673248073898e-05,
+        "poc": 1.2729228046189134,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 1.273328458277234,
+            "price": 1.2733133915488364,
             "cells": [
               [
                 0,
                 0
               ],
               [
+                1,
+                1
+              ],
+              [
                 0,
                 0
               ],
               [
-                7,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.2732157448163555,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                33,
+                29
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.2731180980838748,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                36,
+                44
+              ],
+              [
+                9,
                 5
               ],
               [
@@ -2362,91 +2572,70 @@
             ]
           },
           {
-            "price": 1.2732292043635791,
+            "price": 1.273020451351394,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                5,
-                2
-              ],
-              [
-                35,
-                31
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 1.2731299504499245,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                58,
-                45
-              ],
-              [
-                45,
-                58
-              ],
-              [
-                3,
-                3
-              ]
-            ]
-          },
-          {
-            "price": 1.2730306965362697,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                46,
-                58
-              ],
-              [
-                38,
-                31
+                36,
+                34
               ],
               [
                 24,
                 25
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 1.2729314426226148,
+            "price": 1.2729228046189134,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                38,
-                42
-              ],
-              [
-                34,
+                31,
                 34
               ],
               [
-                51,
-                58
+                66,
+                79
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 1.27283218870896,
+            "price": 1.2728251578864327,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                11,
+                14
+              ],
+              [
+                11,
+                16
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.2727275111539518,
             "cells": [
               [
                 0,
@@ -2457,71 +2646,113 @@
                 0
               ],
               [
-                12,
-                18
+                4,
+                9
               ],
               [
-                1,
-                2
+                33,
+                28
+              ]
+            ]
+          },
+          {
+            "price": 1.272629864421471,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                25,
+                32
+              ],
+              [
+                18,
+                22
+              ]
+            ]
+          },
+          {
+            "price": 1.2725322176889904,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                25,
+                33
+              ],
+              [
+                11,
+                4
               ]
             ]
           }
         ],
         "ticks": 2000
       },
-      "agree": 7,
+      "agree": 6,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "usdjpy",
       "name": "USDJPY",
-      "price": 162.717,
-      "change_pct": 0.05534136398015477,
+      "price": 162.704,
+      "change_pct": 0.047347611405235135,
       "day_high": 162.844,
       "day_low": 162.554,
-      "score": 55.5,
+      "score": 47.0,
       "aligned": 3,
-      "atr1h": 0.09941189123938966,
+      "atr1h": 0.09955474838224546,
       "reads": [
         {
           "label": "15m",
-          "ema9": 162.71616464321465,
-          "ema21": 162.71245383599592,
-          "rsi": 51.0,
-          "macd_hist": 0.0028268582752105182,
-          "score": 65.8,
-          "atr": 0.04398949978552645,
-          "open": 162.721,
-          "high": 162.723,
-          "low": 162.714,
-          "close": 162.717
+          "ema9": 162.71405171457172,
+          "ema21": 162.7118506162799,
+          "rsi": 48.5,
+          "macd_hist": 0.0015360602572894381,
+          "score": 33.8,
+          "atr": 0.0435427493946355,
+          "open": 162.719,
+          "high": 162.725,
+          "low": 162.704,
+          "close": 162.704
         },
         {
           "label": "1h",
-          "ema9": 162.7148120646279,
-          "ema21": 162.6900311478297,
-          "rsi": 54.0,
-          "macd_hist": -0.014647873916252344,
-          "score": 28.2,
-          "atr": 0.09941189123938966,
+          "ema9": 162.71221206462792,
+          "ema21": 162.6888493296479,
+          "rsi": 52.9,
+          "macd_hist": -0.015477503545881718,
+          "score": 27.3,
+          "atr": 0.09955474838224546,
           "open": 162.732,
           "high": 162.733,
-          "low": 162.7,
-          "close": 162.717
+          "low": 162.698,
+          "close": 162.704
         },
         {
           "label": "4h",
-          "ema9": 162.60919299070355,
-          "ema21": 162.35767804715132,
-          "rsi": 67.8,
-          "macd_hist": 0.030658701173015557,
-          "score": 79.2,
+          "ema9": 162.60659299070358,
+          "ema21": 162.35649622896952,
+          "rsi": 67.5,
+          "macd_hist": 0.029829071543386182,
+          "score": 79.0,
           "atr": 0.2238801754091928,
           "open": 162.66,
           "high": 162.746,
           "low": 162.618,
-          "close": 162.717
+          "close": 162.704
         }
       ],
       "grade": "B",
@@ -2530,22 +2761,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "LONG",
-          "conf": 56,
-          "reason": "3/3 TF aligned, score +56 (15m +66 / 1h +28 / 4h +79)"
+          "conf": 47,
+          "reason": "3/3 TF aligned, score +47 (15m +34 / 1h +27 / 4h +79)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
           "conf": 17,
-          "reason": "Headline sentiment +1, day +0.06%"
+          "reason": "Headline sentiment +1, day +0.05%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "LONG",
-          "conf": 44,
-          "reason": "Price at 56% of day range, ATR 0.06% (proxy, no order-book feed)"
+          "conf": 48,
+          "reason": "Price at 52% of day range, ATR 0.06% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -2572,22 +2803,22 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "LONG",
-          "conf": 78,
-          "reason": "2,000 sims x 20 trades: median $102.75, 10th $94.88, 90th $111.28, EV +0.23R/trade"
+          "conf": 72,
+          "reason": "2,000 sims x 20 trades: median $102.75, 10th $94.88, 90th $111.28, EV +0.18R/trade"
         },
         {
           "agent": "STRUCTURE",
           "role": "SMC sweep/FVG/BOS proxy",
-          "vote": "LONG",
-          "conf": 67,
-          "reason": "No day-range sweep, EMA21 reclaimed, 15m BOS momentum (scanner proxy)"
+          "vote": "NO",
+          "conf": 33,
+          "reason": "No day-range sweep, no EMA21 reclaim, 15m BOS momentum (scanner proxy)"
         },
         {
           "agent": "REGIME",
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -2601,14 +2832,14 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "DXY +0.34% today \u2014 supports this USD direction"
+          "reason": "DXY +0.35% today \u2014 supports this USD direction"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "NO",
           "conf": 0,
-          "reason": "15m body -44% in direction, rejection wick 33% \u2014 no confirmation yet"
+          "reason": "15m body -71% in direction, rejection wick 0% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -2621,8 +2852,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.462,
-        "ev_r": 0.232,
+        "p_win": 0.443,
+        "ev_r": 0.182,
         "median": 102.75,
         "p10": 94.88,
         "p90": 111.28,
@@ -2638,16 +2869,16 @@
             94.66,
             96.24,
             95.28,
-            96.87,
+            94.33,
             95.9,
             94.94,
-            96.52,
+            93.99,
             95.56,
             94.6,
-            96.18,
+            93.66,
             95.22,
-            96.8,
-            95.84,
+            94.26,
+            93.32,
             94.88
           ],
           "median": [
@@ -2659,30 +2890,30 @@
             99.19,
             100.84,
             99.83,
-            101.5,
+            98.83,
             100.48,
-            102.16,
+            99.48,
             101.13,
             100.12,
             101.79,
             100.77,
             102.45,
             101.43,
-            103.12,
+            100.41,
             102.09,
-            103.79,
+            101.07,
             102.75
           ],
           "p90": [
             98.9,
             100.55,
             102.22,
-            103.93,
+            101.2,
             102.89,
             104.6,
             103.56,
             105.28,
-            107.04,
+            104.23,
             105.97,
             107.73,
             106.66,
@@ -2699,92 +2930,29 @@
         }
       },
       "footprint": {
-        "step": 0.005498687473190806,
-        "poc": 162.72265839413552,
+        "step": 0.005442843674329437,
+        "poc": 162.71925448775286,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 162.7446531440283,
+            "price": 162.7301401751015,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                12,
-                5
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 162.7391544565551,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                13,
-                19
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 162.7336557690819,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                23,
-                29
-              ],
-              [
-                4,
+                2,
                 2
               ],
               [
                 0,
                 0
-              ]
-            ]
-          },
-          {
-            "price": 162.7281570816087,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                4,
-                1
-              ],
-              [
-                9,
-                16
               ],
               [
                 0,
@@ -2793,103 +2961,124 @@
             ]
           },
           {
-            "price": 162.72265839413552,
+            "price": 162.7246973314272,
             "cells": [
               [
                 0,
                 0
+              ],
+              [
+                24,
+                13
+              ],
+              [
+                21,
+                11
               ],
               [
                 15,
-                14
-              ],
-              [
-                52,
-                33
-              ],
-              [
-                31,
-                17
+                12
               ]
             ]
           },
           {
-            "price": 162.71715970666233,
+            "price": 162.71925448775286,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                22,
-                17
+                50,
+                51
               ],
               [
-                25,
-                38
-              ],
-              [
-                20,
-                34
-              ]
-            ]
-          },
-          {
-            "price": 162.71166101918914,
-            "cells": [
-              [
-                0,
-                0
+                66,
+                66
               ],
               [
                 19,
-                23
-              ],
-              [
-                18,
-                20
-              ],
-              [
-                0,
-                3
+                24
               ]
             ]
           },
           {
-            "price": 162.70616233171597,
+            "price": 162.71381164407853,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                0,
-                0
+                9,
+                9
               ],
               [
-                47,
-                40
+                16,
+                29
               ],
               [
-                0,
-                0
+                13,
+                11
               ]
             ]
           },
           {
-            "price": 162.70066364424278,
+            "price": 162.7083688004042,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                0,
-                0
-              ],
-              [
-                8,
+                39,
                 14
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                4,
+                11
+              ]
+            ]
+          },
+          {
+            "price": 162.70292595672987,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                26,
+                46
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "price": 162.69748311305554,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                9
               ],
               [
                 0,
@@ -2900,59 +3089,59 @@
         ],
         "ticks": 2000
       },
-      "agree": 9,
+      "agree": 8,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "audusd",
       "name": "AUDUSD",
-      "price": 0.64966,
-      "change_pct": -0.2119685426394624,
+      "price": 0.64965,
+      "change_pct": -0.2135045465716412,
       "day_high": 0.65299,
-      "day_low": 0.64955,
-      "score": -52.0,
+      "day_low": 0.6495,
+      "score": -51.9,
       "aligned": 2,
-      "atr1h": 0.0008038026906210525,
+      "atr1h": 0.0008073741191924807,
       "reads": [
         {
           "label": "15m",
-          "ema9": 0.6499492715406492,
-          "ema21": 0.6503718535725115,
-          "rsi": 35.1,
-          "macd_hist": -6.37485564216913e-05,
-          "score": -76.9,
-          "atr": 0.00040013389524151243,
-          "open": 0.6496,
-          "high": 0.6497,
-          "low": 0.64955,
-          "close": 0.64966
+          "ema9": 0.6498670172325192,
+          "ema21": 0.6502946594096166,
+          "rsi": 35.9,
+          "macd_hist": -5.7536351412542904e-05,
+          "score": -76.3,
+          "atr": 0.0003841386724986654,
+          "open": 0.64952,
+          "high": 0.64965,
+          "low": 0.64952,
+          "close": 0.64965
         },
         {
           "label": "1h",
-          "ema9": 0.6504751405692252,
-          "ema21": 0.6507827582433393,
+          "ema9": 0.6504731405692251,
+          "ema21": 0.6507818491524302,
           "rsi": 36.5,
-          "macd_hist": -0.0002236649455978652,
+          "macd_hist": -0.0002243031222360665,
           "score": -75.8,
-          "atr": 0.0008038026906210525,
+          "atr": 0.0008073741191924807,
           "open": 0.6499,
           "high": 0.65002,
-          "low": 0.64955,
-          "close": 0.64966
+          "low": 0.6495,
+          "close": 0.64965
         },
         {
           "label": "4h",
-          "ema9": 0.6506904028851268,
-          "ema21": 0.6503837695115244,
-          "rsi": 47.5,
-          "macd_hist": -0.0001832202974614345,
-          "score": -7.0,
-          "atr": 0.0016744441489598102,
+          "ema9": 0.6506884028851267,
+          "ema21": 0.6503828604206153,
+          "rsi": 47.4,
+          "macd_hist": -0.0001838584740996358,
+          "score": -7.1,
+          "atr": 0.0016780155775312383,
           "open": 0.65114,
           "high": 0.65122,
-          "low": 0.64955,
-          "close": 0.64966
+          "low": 0.6495,
+          "close": 0.64965
         }
       ],
       "grade": "B",
@@ -2962,7 +3151,7 @@
           "role": "Trend scanner",
           "vote": "SHORT",
           "conf": 52,
-          "reason": "2/3 TF aligned, score -52 (15m -77 / 1h -76 / 4h -7)"
+          "reason": "2/3 TF aligned, score -52 (15m -76 / 1h -76 / 4h -7)"
         },
         {
           "agent": "FUND",
@@ -2975,8 +3164,8 @@
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 3,
-          "reason": "Price at 3% of day range, ATR 0.12% (proxy, no order-book feed)"
+          "conf": 4,
+          "reason": "Price at 4% of day range, ATR 0.12% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -3018,7 +3207,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -3032,14 +3221,14 @@
           "role": "DXY + exposure check",
           "vote": "SHORT",
           "conf": 60,
-          "reason": "DXY +0.34% today \u2014 supports this USD direction"
+          "reason": "DXY +0.35% today \u2014 supports this USD direction"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "NO",
           "conf": 0,
-          "reason": "15m body -40% in direction, rejection wick 27% \u2014 no confirmation yet"
+          "reason": "15m body -100% in direction, rejection wick 0% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -3053,7 +3242,7 @@
         "sims": 2000,
         "trades": 20,
         "p_win": 0.454,
-        "ev_r": 0.212,
+        "ev_r": 0.211,
         "median": 102.75,
         "p10": 94.88,
         "p90": 111.28,
@@ -3066,7 +3255,7 @@
             97.56,
             96.59,
             95.62,
-            97.21,
+            94.66,
             96.24,
             95.28,
             96.87,
@@ -3074,10 +3263,10 @@
             94.94,
             96.52,
             95.56,
-            97.15,
+            94.6,
             96.18,
             95.22,
-            96.8,
+            94.26,
             95.84,
             94.88
           ],
@@ -3092,16 +3281,16 @@
             99.83,
             101.5,
             100.48,
-            102.16,
+            99.48,
             101.13,
-            102.82,
+            100.12,
             101.79,
             100.77,
             102.45,
             101.43,
             103.12,
             102.09,
-            103.79,
+            101.07,
             102.75
           ],
           "p90": [
@@ -3113,7 +3302,7 @@
             104.6,
             103.56,
             105.28,
-            107.04,
+            104.23,
             105.97,
             107.73,
             106.66,
@@ -3130,29 +3319,29 @@
         }
       },
       "footprint": {
-        "step": 5.0016736905189054e-05,
-        "poc": 0.6497174123984059,
+        "step": 4.801733406233317e-05,
+        "poc": 0.6496265125293055,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 0.650017512819837,
+            "price": 0.6500106512018041,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                0,
+                3,
                 0
               ],
               [
-                8,
-                3
+                0,
+                0
               ],
               [
                 0,
@@ -3161,7 +3350,49 @@
             ]
           },
           {
-            "price": 0.6499674960829318,
+            "price": 0.6499626338677418,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.6499146165336795,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.6498665991996172,
             "cells": [
               [
                 0,
@@ -3169,11 +3400,11 @@
               ],
               [
                 1,
-                0
+                3
               ],
               [
-                7,
-                10
+                0,
+                0
               ],
               [
                 0,
@@ -3182,57 +3413,11 @@
             ]
           },
           {
-            "price": 0.6499174793460266,
+            "price": 0.6498185818655549,
             "cells": [
               [
                 0,
                 0
-              ],
-              [
-                8,
-                5
-              ],
-              [
-                10,
-                8
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.6498674626091214,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                42,
-                31
-              ],
-              [
-                3,
-                6
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.6498174458722162,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                19,
-                24
               ],
               [
                 2,
@@ -3241,19 +3426,19 @@
               [
                 0,
                 0
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 0.649767429135311,
+            "price": 0.6497705645314925,
             "cells": [
               [
                 0,
                 0
-              ],
-              [
-                15,
-                9
               ],
               [
                 24,
@@ -3262,19 +3447,19 @@
               [
                 0,
                 0
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 0.6497174123984059,
+            "price": 0.6497225471974302,
             "cells": [
               [
                 0,
                 0
-              ],
-              [
-                5,
-                15
               ],
               [
                 50,
@@ -3283,32 +3468,78 @@
               [
                 2,
                 0
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 0.6496673956615007,
+            "price": 0.6496745298633678,
             "cells": [
-              [
-                0,
-                0
-              ],
               [
                 0,
                 0
               ],
               [
                 7,
-                18
+                16
               ],
               [
-                22,
-                9
+                17,
+                13
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 0.6496173789245955,
+            "price": 0.6496265125293055,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                9,
+                12
+              ],
+              [
+                52,
+                52
+              ],
+              [
+                32,
+                27
+              ]
+            ]
+          },
+          {
+            "price": 0.6495784951952431,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                25,
+                39
+              ],
+              [
+                6,
+                3
+              ]
+            ]
+          },
+          {
+            "price": 0.6495304778611808,
             "cells": [
               [
                 0,
@@ -3319,17 +3550,17 @@
                 0
               ],
               [
-                11,
+                8,
                 11
               ],
               [
-                28,
-                30
+                7,
+                5
               ]
             ]
           },
           {
-            "price": 0.6495673621876903,
+            "price": 0.6494824605271184,
             "cells": [
               [
                 0,
@@ -3341,11 +3572,11 @@
               ],
               [
                 0,
-                3
+                2
               ],
               [
-                4,
-                15
+                0,
+                0
               ]
             ]
           }
@@ -3359,52 +3590,52 @@
     {
       "id": "usdcad",
       "name": "USDCAD",
-      "price": 1.44086,
-      "change_pct": 0.36919390342444736,
-      "day_high": 1.44098,
+      "price": 1.44073,
+      "change_pct": 0.36013820390650153,
+      "day_high": 1.4412,
       "day_low": 1.43413,
-      "score": 80.3,
+      "score": 79.2,
       "aligned": 3,
-      "atr1h": 0.0013304796095687831,
+      "atr1h": 0.0013533367524259329,
       "reads": [
         {
           "label": "15m",
-          "ema9": 1.4403322109686134,
-          "ema21": 1.4395704030825898,
-          "rsi": 68.0,
-          "macd_hist": 4.9412186570950726e-05,
-          "score": 79.4,
-          "atr": 0.0006843793512484335,
-          "open": 1.44069,
-          "high": 1.44088,
-          "low": 1.44061,
-          "close": 1.44086
+          "ema9": 1.440464568774892,
+          "ema21": 1.4397030983496104,
+          "rsi": 63.9,
+          "macd_hist": 4.052895643060915e-05,
+          "score": 76.1,
+          "atr": 0.0006896507038080585,
+          "open": 1.44118,
+          "high": 1.44118,
+          "low": 1.44073,
+          "close": 1.44073
         },
         {
           "label": "1h",
-          "ema9": 1.4392372964965645,
-          "ema21": 1.4379262543747344,
-          "rsi": 73.9,
-          "macd_hist": 0.00038920323654325153,
-          "score": 84.1,
-          "atr": 0.0013304796095687831,
+          "ema9": 1.4392112964965644,
+          "ema21": 1.4379144361929161,
+          "rsi": 73.5,
+          "macd_hist": 0.0003809069402469008,
+          "score": 83.8,
+          "atr": 0.0013533367524259329,
           "open": 1.44035,
-          "high": 1.44088,
+          "high": 1.4412,
           "low": 1.44025,
-          "close": 1.44086
+          "close": 1.44073
         },
         {
           "label": "4h",
-          "ema9": 1.437709019901879,
-          "ema21": 1.4371435912697021,
-          "rsi": 64.3,
-          "macd_hist": 0.0007127439828655547,
-          "score": 76.5,
-          "atr": 0.0024775847622703754,
+          "ema9": 1.4376830199018789,
+          "ema21": 1.4371317730878839,
+          "rsi": 64.0,
+          "macd_hist": 0.0007044476865692041,
+          "score": 76.2,
+          "atr": 0.002493299047984669,
           "open": 1.43953,
-          "high": 1.44098,
+          "high": 1.4412,
           "low": 1.43848,
-          "close": 1.44086
+          "close": 1.44073
         }
       ],
       "grade": "A+",
@@ -3413,22 +3644,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "LONG",
-          "conf": 80,
-          "reason": "3/3 TF aligned, score +80 (15m +79 / 1h +84 / 4h +76)"
+          "conf": 79,
+          "reason": "3/3 TF aligned, score +79 (15m +76 / 1h +84 / 4h +76)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
           "conf": 23,
-          "reason": "Headline sentiment +1, day +0.37%"
+          "reason": "Headline sentiment +1, day +0.36%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 2,
-          "reason": "Price at 98% of day range, ATR 0.09% (proxy, no order-book feed)"
+          "conf": 7,
+          "reason": "Price at 93% of day range, ATR 0.09% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -3456,7 +3687,7 @@
           "role": "Monte Carlo simulator",
           "vote": "LONG",
           "conf": 95,
-          "reason": "2,000 sims x 20 trades: median $105.52, 10th $97.43, 90th $114.28, EV +0.38R/trade"
+          "reason": "2,000 sims x 20 trades: median $105.52, 10th $97.43, 90th $114.28, EV +0.37R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -3470,7 +3701,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -3484,14 +3715,14 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "DXY +0.34% today \u2014 supports this USD direction"
+          "reason": "DXY +0.35% today \u2014 supports this USD direction"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "LONG",
-          "conf": 65,
-          "reason": "15m body 63% in direction, rejection wick 30% \u2014 confirmed"
+          "vote": "NO",
+          "conf": 0,
+          "reason": "15m body -100% in direction, rejection wick 0% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -3504,8 +3735,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.517,
-        "ev_r": 0.378,
+        "p_win": 0.514,
+        "ev_r": 0.371,
         "median": 105.52,
         "p10": 97.43,
         "p90": 114.28,
@@ -3527,9 +3758,9 @@
             96.52,
             98.13,
             97.15,
-            98.77,
+            96.18,
             97.78,
-            99.41,
+            96.8,
             98.42,
             97.43
           ],
@@ -3566,7 +3797,7 @@
             106.35,
             105.28,
             107.04,
-            108.82,
+            105.97,
             107.73,
             109.53,
             108.43,
@@ -3582,214 +3813,235 @@
         }
       },
       "footprint": {
-        "step": 8.554741890605419e-05,
-        "poc": 1.4406185343779525,
+        "step": 8.620633797600731e-05,
+        "poc": 1.4406803202550342,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 1.4408751766346706,
+            "price": 1.4411975582828902,
             "cells": [
               [
                 0,
                 0
               ],
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                24,
-                19
-              ]
-            ]
-          },
-          {
-            "price": 1.4407896292157647,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                31,
-                20
-              ],
-              [
-                22,
-                20
-              ]
-            ]
-          },
-          {
-            "price": 1.4407040817968586,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                31,
-                32
-              ],
-              [
-                16,
-                13
-              ]
-            ]
-          },
-          {
-            "price": 1.4406185343779525,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                34,
-                33
-              ],
-              [
-                69,
-                72
-              ],
-              [
-                7,
-                11
-              ]
-            ]
-          },
-          {
-            "price": 1.4405329869590464,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                20,
-                16
-              ],
-              [
-                10,
-                12
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 1.4404474395401403,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                31,
-                37
-              ],
-              [
-                4,
-                0
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 1.4403618921212342,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                32,
-                30
-              ],
-              [
-                27,
-                21
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 1.4402763447023283,
-            "cells": [
               [
                 0,
                 0
               ],
               [
                 19,
-                19
+                11
               ],
               [
-                10,
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "price": 1.4411113519449141,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                23,
+                17
+              ],
+              [
+                13,
                 12
-              ],
-              [
-                0,
-                0
               ]
             ]
           },
           {
-            "price": 1.4401907972834223,
+            "price": 1.4410251456069383,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                9,
-                8
-              ],
-              [
                 0,
                 0
               ],
               [
-                0,
-                0
+                16,
+                16
+              ],
+              [
+                15,
+                22
               ]
             ]
           },
           {
-            "price": 1.4401052498645162,
+            "price": 1.4409389392689622,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                3,
+                0,
+                0
+              ],
+              [
+                6,
                 3
+              ],
+              [
+                7,
+                14
+              ]
+            ]
+          },
+          {
+            "price": 1.4408527329309861,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                41,
+                31
+              ],
+              [
+                12,
+                15
+              ]
+            ]
+          },
+          {
+            "price": 1.44076652659301,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                36,
+                33
+              ],
+              [
+                36,
+                36
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "price": 1.4406803202550342,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                57,
+                54
+              ],
+              [
+                26,
+                26
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.4405941139170582,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                39,
+                38
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.440507907579082,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.4404217012411062,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 1.4403354949031302,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                6
               ],
               [
                 0,
@@ -3804,32 +4056,32 @@
         ],
         "ticks": 2000
       },
-      "agree": 8,
+      "agree": 7,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "usdchf",
       "name": "USDCHF",
-      "price": 0.86829,
+      "price": 0.86828,
       "change_pct": 0.45467166458419417,
       "day_high": 0.86852,
       "day_low": 0.86364,
-      "score": 78.7,
+      "score": 78.3,
       "aligned": 3,
-      "atr1h": 0.0010407567801282056,
+      "atr1h": 0.0010564710658424912,
       "reads": [
         {
           "label": "15m",
-          "ema9": 0.8679752356436696,
-          "ema21": 0.8673879223072206,
-          "rsi": 67.6,
-          "macd_hist": 4.237756301749137e-05,
-          "score": 79.0,
-          "atr": 0.0005139776517770396,
-          "open": 0.8681,
-          "high": 0.8683,
-          "low": 0.86807,
+          "ema9": 0.8680733885149358,
+          "ema21": 0.8674881111883824,
+          "rsi": 65.3,
+          "macd_hist": 3.449955999800577e-05,
+          "score": 77.2,
+          "atr": 0.0005082883288989138,
+          "open": 0.86851,
+          "high": 0.86851,
+          "low": 0.86828,
           "close": 0.86829
         },
         {
@@ -3839,24 +4091,24 @@
           "rsi": 70.1,
           "macd_hist": 0.0002465657935677431,
           "score": 81.1,
-          "atr": 0.0010407567801282056,
+          "atr": 0.0010564710658424912,
           "open": 0.86807,
-          "high": 0.8683,
+          "high": 0.86852,
           "low": 0.86787,
           "close": 0.86829
         },
         {
           "label": "4h",
-          "ema9": 0.8658712354695789,
-          "ema21": 0.8654704910046654,
+          "ema9": 0.865869235469579,
+          "ema21": 0.8654695819137563,
           "rsi": 63.5,
-          "macd_hist": 0.00042883280330122424,
+          "macd_hist": 0.00042819462666311177,
           "score": 75.8,
           "atr": 0.0019468809373179847,
           "open": 0.86629,
           "high": 0.86852,
           "low": 0.86613,
-          "close": 0.86829
+          "close": 0.86828
         }
       ],
       "grade": "A+",
@@ -3865,8 +4117,8 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "LONG",
-          "conf": 79,
-          "reason": "3/3 TF aligned, score +79 (15m +79 / 1h +81 / 4h +76)"
+          "conf": 78,
+          "reason": "3/3 TF aligned, score +78 (15m +77 / 1h +81 / 4h +76)"
         },
         {
           "agent": "FUND",
@@ -3922,7 +4174,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -3936,14 +4188,14 @@
           "role": "DXY + exposure check",
           "vote": "LONG",
           "conf": 60,
-          "reason": "DXY +0.34% today \u2014 supports this USD direction"
+          "reason": "DXY +0.35% today \u2014 supports this USD direction"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "LONG",
-          "conf": 67,
-          "reason": "15m body 83% in direction, rejection wick 13% \u2014 confirmed"
+          "vote": "NO",
+          "conf": 0,
+          "reason": "15m body -96% in direction, rejection wick 4% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -3956,8 +4208,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.513,
-        "ev_r": 0.368,
+        "p_win": 0.512,
+        "ev_r": 0.366,
         "median": 105.52,
         "p10": 97.43,
         "p90": 114.28,
@@ -3969,19 +4221,19 @@
             95.96,
             97.56,
             96.59,
-            98.2,
+            95.62,
             97.21,
             96.24,
             97.85,
             96.87,
-            98.48,
+            95.9,
             97.5,
             96.52,
             98.13,
             97.15,
             98.77,
             97.78,
-            99.41,
+            96.8,
             98.42,
             97.43
           ],
@@ -4034,46 +4286,21 @@
         }
       },
       "footprint": {
-        "step": 6.424720647212994e-05,
-        "poc": 0.8681082538514198,
+        "step": 6.353604111236423e-05,
+        "poc": 0.8680929297182325,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 0.8683652426773083,
+            "price": 0.868537682006019,
             "cells": [
               [
                 0,
                 0
-              ],
-              [
-                12,
-                9
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.8683009954708362,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                45,
-                39
               ],
               [
                 0,
@@ -4082,11 +4309,141 @@
               [
                 11,
                 6
+              ],
+              [
+                1,
+                0
               ]
             ]
           },
           {
-            "price": 0.868236748264364,
+            "price": 0.8684741459649067,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                28,
+                19
+              ],
+              [
+                3,
+                9
+              ]
+            ]
+          },
+          {
+            "price": 0.8684106099237943,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                18
+              ],
+              [
+                11,
+                16
+              ]
+            ]
+          },
+          {
+            "price": 0.868347073882682,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                9
+              ]
+            ]
+          },
+          {
+            "price": 0.8682835378415695,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                48,
+                32
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          {
+            "price": 0.8682200018004572,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                15,
+                27
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.8681564657593448,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                17,
+                10
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.8680929297182325,
             "cells": [
               [
                 0,
@@ -4094,137 +4451,74 @@
               ],
               [
                 34,
-                38
+                29
+              ],
+              [
+                19,
+                21
               ],
               [
                 0,
                 0
-              ],
-              [
-                16,
-                16
               ]
             ]
           },
           {
-            "price": 0.8681725010578919,
+            "price": 0.8680293936771201,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                9,
-                15
+                45,
+                37
               ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.8679658576360078,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                38,
+                39
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.8679023215948953,
+            "cells": [
               [
                 0,
                 0
               ],
               [
                 13,
-                10
-              ]
-            ]
-          },
-          {
-            "price": 0.8681082538514198,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                6,
-                4
-              ],
-              [
-                33,
-                24
-              ],
-              [
-                26,
-                21
-              ]
-            ]
-          },
-          {
-            "price": 0.8680440066449476,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                1,
-                3
-              ],
-              [
-                50,
-                43
-              ],
-              [
-                0,
-                2
-              ]
-            ]
-          },
-          {
-            "price": 0.8679797594384755,
-            "cells": [
-              [
-                0,
-                0
+                13
               ],
               [
                 0,
                 0
-              ],
-              [
-                51,
-                48
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.8679155122320035,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                16,
-                24
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.8678512650255313,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                1,
-                2
               ],
               [
                 0,
@@ -4235,59 +4529,59 @@
         ],
         "ticks": 2000
       },
-      "agree": 8,
+      "agree": 7,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "nzdusd",
       "name": "NZDUSD",
-      "price": 0.53625,
-      "change_pct": -0.28635712824708337,
+      "price": 0.53623,
+      "change_pct": -0.290076051990551,
       "day_high": 0.53928,
       "day_low": 0.53596,
       "score": -62.9,
       "aligned": 3,
-      "atr1h": 0.0007406794724982997,
+      "atr1h": 0.0007456794724983008,
       "reads": [
         {
           "label": "15m",
-          "ema9": 0.5363015659696744,
-          "ema21": 0.5365653468049255,
-          "rsi": 40.5,
-          "macd_hist": 1.1063223079778891e-05,
-          "score": -32.6,
-          "atr": 0.00033754823345208927,
-          "open": 0.53625,
-          "high": 0.53628,
-          "low": 0.53622,
-          "close": 0.53625
+          "ema9": 0.5362712527757395,
+          "ema21": 0.5365265957296191,
+          "rsi": 40.9,
+          "macd_hist": 1.4940358486294214e-05,
+          "score": -32.3,
+          "atr": 0.000326624577624557,
+          "open": 0.53616,
+          "high": 0.53626,
+          "low": 0.53615,
+          "close": 0.53623
         },
         {
           "label": "1h",
-          "ema9": 0.5367108391260128,
-          "ema21": 0.5371481759860883,
-          "rsi": 38.0,
-          "macd_hist": -0.00014091852683969456,
-          "score": -74.6,
-          "atr": 0.0007406794724982997,
+          "ema9": 0.5367068391260128,
+          "ema21": 0.5371463578042701,
+          "rsi": 37.8,
+          "macd_hist": -0.0001421948801160972,
+          "score": -74.7,
+          "atr": 0.0007456794724983008,
           "open": 0.53631,
           "high": 0.5364,
-          "low": 0.53621,
-          "close": 0.53625
+          "low": 0.53614,
+          "close": 0.53623
         },
         {
           "label": "4h",
-          "ema9": 0.5373438929688823,
-          "ema21": 0.5374650716310796,
-          "rsi": 42.3,
-          "macd_hist": -0.00022608777890077638,
-          "score": -71.1,
+          "ema9": 0.5373398929688822,
+          "ema21": 0.5374632534492615,
+          "rsi": 42.2,
+          "macd_hist": -0.0002273641321770902,
+          "score": -71.2,
           "atr": 0.001426225797777872,
           "open": 0.53722,
           "high": 0.53734,
           "low": 0.53596,
-          "close": 0.53625
+          "close": 0.53623
         }
       ],
       "grade": "B",
@@ -4297,7 +4591,7 @@
           "role": "Trend scanner",
           "vote": "SHORT",
           "conf": 63,
-          "reason": "3/3 TF aligned, score -63 (15m -33 / 1h -75 / 4h -71)"
+          "reason": "3/3 TF aligned, score -63 (15m -32 / 1h -75 / 4h -71)"
         },
         {
           "agent": "FUND",
@@ -4310,8 +4604,8 @@
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 9,
-          "reason": "Price at 9% of day range, ATR 0.14% (proxy, no order-book feed)"
+          "conf": 8,
+          "reason": "Price at 8% of day range, ATR 0.14% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -4353,7 +4647,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -4367,14 +4661,14 @@
           "role": "DXY + exposure check",
           "vote": "SHORT",
           "conf": 60,
-          "reason": "DXY +0.34% today \u2014 supports this USD direction"
+          "reason": "DXY +0.35% today \u2014 supports this USD direction"
         },
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "SHORT",
-          "conf": 35,
-          "reason": "15m body -0% in direction, rejection wick 50% \u2014 confirmed"
+          "vote": "NO",
+          "conf": 0,
+          "reason": "15m body -64% in direction, rejection wick 27% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -4465,38 +4759,17 @@
         }
       },
       "footprint": {
-        "step": 4.219352918151116e-05,
-        "poc": 0.5362797558970068,
+        "step": 4.082807220306962e-05,
+        "poc": 0.5362767283873195,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 0.5364063364845514,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                3,
-                1
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.5363641429553698,
+            "price": 0.5363992126039288,
             "cells": [
               [
                 0,
@@ -4504,11 +4777,11 @@
               ],
               [
                 2,
-                1
+                0
               ],
               [
-                10,
-                11
+                0,
+                0
               ],
               [
                 0,
@@ -4517,19 +4790,19 @@
             ]
           },
           {
-            "price": 0.5363219494261884,
+            "price": 0.5363583845317257,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                8,
-                2
+                2,
+                4
               ],
               [
-                35,
-                21
+                0,
+                0
               ],
               [
                 0,
@@ -4538,145 +4811,166 @@
             ]
           },
           {
-            "price": 0.5362797558970068,
+            "price": 0.5363175564595226,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                27,
-                19
+                30,
+                26
               ],
               [
-                39,
-                41
+                0,
+                0
               ],
               [
-                32,
-                12
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 0.5362375623678253,
+            "price": 0.5362767283873195,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                8,
-                11
+                33,
+                28
+              ],
+              [
+                56,
+                25
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.5362359003151165,
+            "cells": [
+              [
+                0,
+                0
               ],
               [
                 9,
                 22
               ],
               [
-                8,
-                30
+                13,
+                49
+              ],
+              [
+                24,
+                17
               ]
             ]
           },
           {
-            "price": 0.5361953688386438,
+            "price": 0.5361950722429134,
             "cells": [
               [
                 0,
                 0
-              ],
-              [
-                12,
-                13
               ],
               [
                 0,
                 1
               ],
               [
-                0,
-                0
+                19,
+                13
+              ],
+              [
+                5,
+                9
               ]
             ]
           },
           {
-            "price": 0.5361531753094623,
+            "price": 0.5361542441707103,
             "cells": [
               [
                 0,
                 0
               ],
               [
+                0,
+                0
+              ],
+              [
+                13,
+                24
+              ],
+              [
                 5,
-                6
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
+                3
               ]
             ]
           }
         ],
         "ticks": 2000
       },
-      "agree": 7,
+      "agree": 6,
       "decision": "NO TRADE",
       "opened": false
     },
     {
       "id": "eurgbp",
       "name": "EURGBP",
-      "price": 0.83494,
-      "change_pct": -0.05147419706237333,
+      "price": 0.83491,
+      "change_pct": -0.05506542011323168,
       "day_high": 0.83578,
       "day_low": 0.83364,
-      "score": -19.7,
+      "score": -20.1,
       "aligned": 2,
-      "atr1h": 0.0006221928013260671,
+      "atr1h": 0.0006250499441832048,
       "reads": [
         {
           "label": "15m",
-          "ema9": 0.8349726921571657,
-          "ema21": 0.8348551802806844,
-          "rsi": 52.7,
-          "macd_hist": 2.3238342558035713e-05,
-          "score": 67.2,
-          "atr": 0.0003211871708103079,
-          "open": 0.83512,
-          "high": 0.83513,
-          "low": 0.83493,
-          "close": 0.83493
+          "ema9": 0.8349873537257331,
+          "ema21": 0.834874215851323,
+          "rsi": 51.9,
+          "macd_hist": 1.6417955185615515e-05,
+          "score": 66.5,
+          "atr": 0.00031520692142954486,
+          "open": 0.8351,
+          "high": 0.8351,
+          "low": 0.83489,
+          "close": 0.83491
         },
         {
           "label": "1h",
-          "ema9": 0.8348548315830678,
-          "ema21": 0.8349573672811038,
-          "rsi": 49.1,
-          "macd_hist": 0.00010958702678153908,
-          "score": -25.7,
-          "atr": 0.0006221928013260671,
+          "ema9": 0.8348488315830678,
+          "ema21": 0.8349546400083765,
+          "rsi": 48.8,
+          "macd_hist": 0.00010767249686702393,
+          "score": -26.0,
+          "atr": 0.0006250499441832048,
           "open": 0.83513,
           "high": 0.83526,
-          "low": 0.83493,
-          "close": 0.83494
+          "low": 0.83489,
+          "close": 0.83491
         },
         {
           "label": "4h",
-          "ema9": 0.8351850552301546,
-          "ema21": 0.8358342480657466,
-          "rsi": 37.6,
-          "macd_hist": -0.0001723490904887998,
-          "score": -74.9,
+          "ema9": 0.8351790552301546,
+          "ema21": 0.8358315207930193,
+          "rsi": 37.2,
+          "macd_hist": -0.00017426362040340375,
+          "score": -75.2,
           "atr": 0.0010486484322361747,
           "open": 0.83441,
           "high": 0.8353,
           "low": 0.83421,
-          "close": 0.83494
+          "close": 0.83491
         }
       ],
       "grade": "C",
@@ -4686,21 +4980,21 @@
           "role": "Trend scanner",
           "vote": "NO",
           "conf": 20,
-          "reason": "2/3 TF aligned, score -20 (15m +67 / 1h -26 / 4h -75)"
+          "reason": "2/3 TF aligned, score -20 (15m +66 / 1h -26 / 4h -75)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "LONG",
           "conf": 15,
-          "reason": "Headline sentiment +1, day -0.05%"
+          "reason": "Headline sentiment +1, day -0.06%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "SHORT",
-          "conf": 61,
-          "reason": "Price at 61% of day range, ATR 0.07% (proxy, no order-book feed)"
+          "conf": 59,
+          "reason": "Price at 59% of day range, ATR 0.07% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -4728,7 +5022,7 @@
           "role": "Monte Carlo simulator",
           "vote": "NO",
           "conf": 53,
-          "reason": "2,000 sims x 20 trades: median $100.06, 10th $92.39, 90th $108.36, EV +0.02R/trade"
+          "reason": "2,000 sims x 20 trades: median $100.06, 10th $92.39, 90th $108.36, EV +0.03R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -4742,7 +5036,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -4762,8 +5056,8 @@
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "SHORT",
-          "conf": 70,
-          "reason": "15m body 95% in direction, rejection wick 5% \u2014 confirmed"
+          "conf": 63,
+          "reason": "15m body 90% in direction, rejection wick 0% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
@@ -4776,8 +5070,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.383,
-        "ev_r": 0.022,
+        "p_win": 0.384,
+        "ev_r": 0.025,
         "median": 100.06,
         "p10": 92.39,
         "p90": 108.36,
@@ -4802,7 +5096,7 @@
             93.66,
             92.72,
             91.79,
-            90.87,
+            93.32,
             92.39
           ],
           "median": [
@@ -4823,7 +5117,7 @@
             98.13,
             99.77,
             98.77,
-            100.41,
+            97.78,
             99.41,
             98.42,
             100.06
@@ -4854,17 +5148,185 @@
         }
       },
       "footprint": {
-        "step": 4.014839635128849e-05,
-        "poc": 0.8351267925031519,
+        "step": 3.940086517869311e-05,
+        "poc": 0.8351013374624005,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 0.8352472376922058,
+            "price": 0.8352589409231151,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                5
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.8352195400579365,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                31,
+                25
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.8351801391927578,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                26
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.8351407383275791,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                37,
+                28
+              ],
+              [
+                13,
+                3
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 0.8351013374624005,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                17,
+                31
+              ],
+              [
+                34,
+                30
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "price": 0.8350619365972217,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                16,
+                29
+              ],
+              [
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "price": 0.835022535732043,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                5,
+                7
+              ]
+            ]
+          },
+          {
+            "price": 0.8349831348668644,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                40,
+                30
+              ],
+              [
+                15,
+                11
+              ]
+            ]
+          },
+          {
+            "price": 0.8349437340016856,
             "cells": [
               [
                 0,
@@ -4876,179 +5338,32 @@
               ],
               [
                 14,
-                9
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.8352070892958544,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                37,
-                37
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.8351669408995032,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                25,
-                30
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 0.8351267925031519,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                9,
-                1
-              ],
-              [
-                38,
-                45
-              ],
-              [
-                4,
-                5
-              ]
-            ]
-          },
-          {
-            "price": 0.8350866441068006,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                31,
-                10
-              ],
-              [
-                5,
-                11
-              ],
-              [
-                8,
-                5
-              ]
-            ]
-          },
-          {
-            "price": 0.8350464957104493,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                20,
-                37
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                7,
-                11
-              ]
-            ]
-          },
-          {
-            "price": 0.835006347314098,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                28,
-                17
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                12,
-                9
-              ]
-            ]
-          },
-          {
-            "price": 0.8349661989177467,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                9,
-                23
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                21,
-                31
-              ]
-            ]
-          },
-          {
-            "price": 0.8349260505213955,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
-              ],
-              [
-                0,
-                0
+                24
               ],
               [
                 2,
+                13
+              ]
+            ]
+          },
+          {
+            "price": 0.8349043331365069,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
                 3
+              ],
+              [
+                6,
+                9
               ]
             ]
           }
@@ -5062,52 +5377,52 @@
     {
       "id": "eurjpy",
       "name": "EURJPY",
-      "price": 172.963,
-      "change_pct": -0.33535970497564627,
+      "price": 172.92,
+      "change_pct": -0.3601371402229936,
       "day_high": 174.005,
       "day_low": 172.915,
-      "score": -56.8,
+      "score": -57.6,
       "aligned": 2,
-      "atr1h": 0.18612640028384903,
+      "atr1h": 0.18941211456956278,
       "reads": [
         {
           "label": "15m",
-          "ema9": 173.0501868632807,
-          "ema21": 173.21306742329728,
-          "rsi": 26.7,
-          "macd_hist": -0.012084173571997398,
-          "score": -83.6,
-          "atr": 0.09134755079930261,
-          "open": 173.02,
-          "high": 173.027,
-          "low": 172.962,
-          "close": 172.963
+          "ema9": 173.02110949062455,
+          "ema21": 173.18485461761776,
+          "rsi": 25.2,
+          "macd_hist": -0.011154705254481923,
+          "score": -84.9,
+          "atr": 0.08858233814958881,
+          "open": 172.944,
+          "high": 172.951,
+          "low": 172.916,
+          "close": 172.92
         },
         {
           "label": "1h",
-          "ema9": 173.27001470736568,
-          "ema21": 173.43295899192879,
-          "rsi": 31.2,
-          "macd_hist": -0.08420414536867088,
-          "score": -80.0,
-          "atr": 0.18612640028384903,
+          "ema9": 173.26141470736567,
+          "ema21": 173.42904990101968,
+          "rsi": 30.3,
+          "macd_hist": -0.08694830491285234,
+          "score": -80.7,
+          "atr": 0.18941211456956278,
           "open": 173.049,
           "high": 173.059,
-          "low": 172.962,
-          "close": 172.963
+          "low": 172.916,
+          "close": 172.92
         },
         {
           "label": "4h",
-          "ema9": 173.41513522934304,
-          "ema21": 173.33010784047767,
-          "rsi": 42.5,
-          "macd_hist": -0.01885797581346553,
-          "score": -11.0,
+          "ema9": 173.40653522934304,
+          "ema21": 173.32619874956856,
+          "rsi": 41.7,
+          "macd_hist": -0.021602135357624244,
+          "score": -11.6,
           "atr": 0.34615068824952294,
           "open": 173.406,
           "high": 173.417,
           "low": 172.915,
-          "close": 172.963
+          "close": 172.92
         }
       ],
       "grade": "B",
@@ -5116,22 +5431,22 @@
           "agent": "SCAN",
           "role": "Trend scanner",
           "vote": "SHORT",
-          "conf": 57,
-          "reason": "2/3 TF aligned, score -57 (15m -84 / 1h -80 / 4h -11)"
+          "conf": 58,
+          "reason": "2/3 TF aligned, score -58 (15m -85 / 1h -81 / 4h -12)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
           "vote": "NO",
           "conf": 9,
-          "reason": "Headline sentiment +1, day -0.34%"
+          "reason": "Headline sentiment +1, day -0.36%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 4,
-          "reason": "Price at 4% of day range, ATR 0.11% (proxy, no order-book feed)"
+          "conf": 0,
+          "reason": "Price at 0% of day range, ATR 0.11% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -5173,7 +5488,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -5193,8 +5508,8 @@
           "agent": "CANDLE",
           "role": "15m candle confirmation",
           "vote": "SHORT",
-          "conf": 69,
-          "reason": "15m body 88% in direction, rejection wick 11% \u2014 confirmed"
+          "conf": 62,
+          "reason": "15m body 69% in direction, rejection wick 20% \u2014 confirmed"
         },
         {
           "agent": "SPREAD",
@@ -5207,8 +5522,8 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.465,
-        "ev_r": 0.24,
+        "p_win": 0.467,
+        "ev_r": 0.245,
         "median": 102.75,
         "p10": 94.88,
         "p90": 111.28,
@@ -5285,29 +5600,29 @@
         }
       },
       "footprint": {
-        "step": 0.011418443849912826,
-        "poc": 173.02367965772905,
+        "step": 0.011072792268698601,
+        "poc": 173.02345199068435,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 173.0579349892788,
+            "price": 173.04559757522173,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                0,
-                0
+                7,
+                10
               ],
               [
-                10,
-                7
+                0,
+                0
               ],
               [
                 0,
@@ -5316,19 +5631,19 @@
             ]
           },
           {
-            "price": 173.0465165454289,
+            "price": 173.03452478295304,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                6,
-                4
+                33,
+                22
               ],
               [
-                25,
-                36
+                0,
+                0
               ],
               [
                 0,
@@ -5337,57 +5652,32 @@
             ]
           },
           {
-            "price": 173.03509810157897,
+            "price": 173.02345199068435,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                35,
-                35
-              ],
-              [
-                23,
-                18
-              ],
-              [
-                0,
-                0
-              ]
-            ]
-          },
-          {
-            "price": 173.02367965772905,
-            "cells": [
-              [
-                0,
-                0
-              ],
-              [
-                41,
-                26
-              ],
-              [
-                120,
-                122
+                110,
+                118
               ],
               [
                 10,
                 9
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 173.01226121387916,
+            "price": 173.01237919841566,
             "cells": [
               [
                 0,
                 0
-              ],
-              [
-                3,
-                4
               ],
               [
                 28,
@@ -5396,19 +5686,19 @@
               [
                 5,
                 5
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 173.00084277002924,
+            "price": 173.00130640614694,
             "cells": [
               [
                 0,
                 0
-              ],
-              [
-                23,
-                18
               ],
               [
                 0,
@@ -5417,40 +5707,40 @@
               [
                 6,
                 13
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 172.98942432617932,
+            "price": 172.99023361387825,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                49,
-                41
-              ],
-              [
                 0,
                 0
               ],
               [
-                12,
-                18
+                11,
+                16
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 172.9780058823294,
+            "price": 172.97916082160955,
             "cells": [
               [
                 0,
                 0
-              ],
-              [
-                16,
-                19
               ],
               [
                 0,
@@ -5458,12 +5748,79 @@
               ],
               [
                 25,
-                33
+                32
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 172.96658743847948,
+            "price": 172.96808802934086,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                25,
+                27
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 172.95701523707214,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                85,
+                82
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 172.94594244480345,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                17,
+                29
+              ],
+              [
+                41,
+                34
+              ]
+            ]
+          },
+          {
+            "price": 172.93486965253476,
             "cells": [
               [
                 0,
@@ -5478,8 +5835,50 @@
                 0
               ],
               [
-                16,
-                20
+                17,
+                28
+              ]
+            ]
+          },
+          {
+            "price": 172.92379686026607,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                19
+              ]
+            ]
+          },
+          {
+            "price": 172.91272406799735,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                4
               ]
             ]
           }
@@ -5493,52 +5892,52 @@
     {
       "id": "gbpjpy",
       "name": "GBPJPY",
-      "price": 207.128,
-      "change_pct": -0.2979585746124003,
+      "price": 207.081,
+      "change_pct": -0.32058224667504964,
       "day_high": 208.396,
       "day_low": 207.057,
-      "score": -42.0,
+      "score": -42.5,
       "aligned": 2,
-      "atr1h": 0.24677824570219212,
+      "atr1h": 0.25092110284504876,
       "reads": [
         {
           "label": "15m",
-          "ema9": 207.22325978508434,
-          "ema21": 207.4475398554347,
-          "rsi": 25.4,
-          "macd_hist": -0.020034456320225436,
-          "score": -84.7,
-          "atr": 0.12633160579946176,
-          "open": 207.15,
-          "high": 207.167,
-          "low": 207.117,
-          "close": 207.128
+          "ema9": 207.18404782806735,
+          "ema21": 207.40867192709095,
+          "rsi": 25.2,
+          "macd_hist": -0.017477618962973535,
+          "score": -84.9,
+          "atr": 0.12365870432907376,
+          "open": 207.063,
+          "high": 207.097,
+          "low": 207.063,
+          "close": 207.08
         },
         {
           "label": "1h",
-          "ema9": 207.51627982872344,
-          "ema21": 207.6894642859812,
-          "rsi": 30.4,
-          "macd_hist": -0.1272678929020989,
-          "score": -80.7,
-          "atr": 0.24677824570219212,
+          "ema9": 207.50687982872344,
+          "ema21": 207.68519155870845,
+          "rsi": 29.5,
+          "macd_hist": -0.13026732310155092,
+          "score": -81.4,
+          "atr": 0.25092110284504876,
           "open": 207.182,
           "high": 207.194,
-          "low": 207.117,
-          "close": 207.128
+          "low": 207.059,
+          "close": 207.081
         },
         {
           "label": "4h",
-          "ema9": 207.61544034325934,
-          "ema21": 207.36082978772063,
-          "rsi": 47.3,
-          "macd_hist": 0.01724803504463318,
-          "score": 32.8,
+          "ema9": 207.60604034325934,
+          "ema21": 207.3565570604479,
+          "rsi": 46.6,
+          "macd_hist": 0.014248604845181145,
+          "score": 32.3,
           "atr": 0.46637850373642065,
           "open": 207.791,
           "high": 207.808,
           "low": 207.057,
-          "close": 207.128
+          "close": 207.081
         }
       ],
       "grade": "C",
@@ -5548,21 +5947,21 @@
           "role": "Trend scanner",
           "vote": "NO",
           "conf": 42,
-          "reason": "2/3 TF aligned, score -42 (15m -85 / 1h -81 / 4h +33)"
+          "reason": "2/3 TF aligned, score -42 (15m -85 / 1h -81 / 4h +32)"
         },
         {
           "agent": "FUND",
           "role": "News / macro",
-          "vote": "LONG",
+          "vote": "NO",
           "conf": 10,
-          "reason": "Headline sentiment +1, day -0.30%"
+          "reason": "Headline sentiment +1, day -0.32%"
         },
         {
           "agent": "BOOK",
           "role": "Liquidity proxy",
           "vote": "NO",
-          "conf": 5,
-          "reason": "Price at 5% of day range, ATR 0.12% (proxy, no order-book feed)"
+          "conf": 2,
+          "reason": "Price at 2% of day range, ATR 0.12% (proxy, no order-book feed)"
         },
         {
           "agent": "SKEPTIC",
@@ -5589,8 +5988,8 @@
           "agent": "TIME MACHINE",
           "role": "Monte Carlo simulator",
           "vote": "SHORT",
-          "conf": 68,
-          "reason": "2,000 sims x 20 trades: median $102.75, 10th $94.88, 90th $108.36, EV +0.15R/trade"
+          "conf": 69,
+          "reason": "2,000 sims x 20 trades: median $102.75, 10th $94.88, 90th $111.28, EV +0.16R/trade"
         },
         {
           "agent": "STRUCTURE",
@@ -5604,7 +6003,7 @@
           "role": "Trend regime + session",
           "vote": "NO",
           "conf": 62,
-          "reason": "ADX(1h) 25 (trending), off-session 19.4h UTC"
+          "reason": "ADX(1h) 25 (trending), off-session 19.6h UTC"
         },
         {
           "agent": "JOURNAL",
@@ -5623,9 +6022,9 @@
         {
           "agent": "CANDLE",
           "role": "15m candle confirmation",
-          "vote": "SHORT",
-          "conf": 55,
-          "reason": "15m body 44% in direction, rejection wick 34% \u2014 confirmed"
+          "vote": "NO",
+          "conf": 0,
+          "reason": "15m body -50% in direction, rejection wick 50% \u2014 no confirmation yet"
         },
         {
           "agent": "SPREAD",
@@ -5638,11 +6037,11 @@
       "tm": {
         "sims": 2000,
         "trades": 20,
-        "p_win": 0.432,
-        "ev_r": 0.153,
+        "p_win": 0.433,
+        "ev_r": 0.156,
         "median": 102.75,
         "p10": 94.88,
-        "p90": 108.36,
+        "p90": 111.28,
         "fan": {
           "p10": [
             98.9,
@@ -5683,7 +6082,7 @@
             100.12,
             101.79,
             100.77,
-            99.77,
+            102.45,
             101.43,
             100.41,
             102.09,
@@ -5703,42 +6102,42 @@
             105.97,
             104.91,
             106.66,
-            105.59,
+            108.43,
             107.35,
-            106.28,
+            109.14,
             108.05,
-            106.97,
+            109.85,
             108.75,
-            107.66,
+            110.56,
             109.46,
-            108.36
+            111.28
           ]
         }
       },
       "footprint": {
-        "step": 0.01579145072493272,
-        "poc": 207.1364591589425,
+        "step": 0.01545733804113422,
+        "poc": 207.14378708923968,
         "cols": [
-          1798569000,
           1798569900,
           1798570800,
-          1798571700
+          1798571700,
+          1798572600
         ],
         "rows": [
           {
-            "price": 207.19962496184223,
+            "price": 207.17470176532194,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                1,
-                1
+                8,
+                6
               ],
               [
                 1,
-                1
+                0
               ],
               [
                 0,
@@ -5747,7 +6146,49 @@
             ]
           },
           {
-            "price": 207.18383351111729,
+            "price": 207.1592444272808,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                15,
+                13
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 207.14378708923968,
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                115,
+                107
+              ],
+              [
+                38,
+                41
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "price": 207.12832975119855,
             "cells": [
               [
                 0,
@@ -5755,11 +6196,11 @@
               ],
               [
                 65,
-                66
+                68
               ],
               [
-                24,
-                26
+                55,
+                72
               ],
               [
                 0,
@@ -5768,93 +6209,93 @@
             ]
           },
           {
-            "price": 207.16804206039237,
+            "price": 207.11287241315742,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                34,
-                45
-              ],
-              [
-                19,
-                26
-              ],
-              [
-                7,
+                2,
                 6
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                0,
+                0
               ]
             ]
           },
           {
-            "price": 207.15225060966742,
+            "price": 207.0974150751163,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                24,
-                21
+                0,
+                0
               ],
               [
-                92,
-                81
+                14,
+                22
               ],
               [
-                25,
-                30
+                31,
+                27
               ]
             ]
           },
           {
-            "price": 207.1364591589425,
+            "price": 207.08195773707516,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                24,
-                13
+                0,
+                0
               ],
               [
-                75,
-                73
+                62,
+                61
               ],
               [
-                50,
-                53
+                46,
+                47
               ]
             ]
           },
           {
-            "price": 207.12066770821755,
+            "price": 207.06650039903403,
             "cells": [
               [
                 0,
                 0
               ],
               [
-                44,
-                48
+                0,
+                0
               ],
               [
-                27,
-                35
+                36,
+                46
               ],
               [
-                9,
-                25
+                21,
+                15
               ]
             ]
           }
         ],
         "ticks": 2000
       },
-      "agree": 6,
+      "agree": 5,
       "decision": "NO TRADE",
       "opened": false
     }
@@ -5903,71 +6344,6 @@
   ],
   "news_score": 1,
   "log": [
-    {
-      "t": "2026-12-29T18:08:12+00:00",
-      "kind": "SCAN",
-      "msg": "GBPJPY 207.132 score -38 Grade C votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "GOLD 3,550.58 score -73 Grade A votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "NASDAQ 27,782.15 score -44 Grade C votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "SPX500 7,390.67 score +18 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "EURUSD 1.06295 score -82 Grade A+ votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "GBPUSD 1.27319 score -80 Grade A+ votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "USDJPY 162.730 score +57 Grade B votes 9/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "AUDUSD 0.65000 score -50 Grade B votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "USDCAD 1.44038 score +79 Grade A+ votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "USDCHF 0.86832 score +79 Grade A+ votes 8/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "NZDUSD 0.53620 score -74 Grade A votes 7/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "EURGBP 0.83485 score -21 Grade C votes 6/13 -> NO TRADE"
-    },
-    {
-      "t": "2026-12-29T18:23:20+00:00",
-      "kind": "SCAN",
-      "msg": "EURJPY 172.996 score -53 Grade B votes 8/13 -> NO TRADE"
-    },
     {
       "t": "2026-12-29T18:23:20+00:00",
       "kind": "SCAN",
@@ -6102,19 +6478,80 @@
       "t": "2026-12-29T19:21:33+00:00",
       "kind": "SCAN",
       "msg": "GBPJPY 207.128 score -42 Grade C votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "GOLD 3,538.56 score -73 Grade A votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "NASDAQ 27,702.85 score -49 Grade B votes 9/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "SPX500 7,382.79 score +6 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "EURUSD 1.06264 score -83 Grade A+ votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "GBPUSD 1.27277 score -80 Grade A+ votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "USDJPY 162.704 score +47 Grade B votes 8/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "AUDUSD 0.64965 score -52 Grade B votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "USDCAD 1.44073 score +79 Grade A+ votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "USDCHF 0.86828 score +78 Grade A+ votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "NZDUSD 0.53623 score -63 Grade B votes 6/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "EURGBP 0.83491 score -20 Grade C votes 5/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "EURJPY 172.920 score -58 Grade B votes 7/13 -> NO TRADE"
+    },
+    {
+      "t": "2026-12-29T19:35:15+00:00",
+      "kind": "SCAN",
+      "msg": "GBPJPY 207.081 score -42 Grade C votes 5/13 -> NO TRADE"
     }
   ],
   "errors": [],
   "orders": 1120,
-  "loop": 11,
-  "setups_scanned": 3303,
-  "skeptic_vetoes": 1343,
+  "loop": 12,
+  "setups_scanned": 3316,
+  "skeptic_vetoes": 1345,
   "price_history": {
     "gold": [
-      {
-        "t": "2026-12-24T14:21:29+00:00",
-        "p": 3636.685
-      },
       {
         "t": "2026-12-24T14:23:25+00:00",
         "p": 3638.055
@@ -6590,6 +7027,10 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 3542.98
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 3538.56
       }
     ],
     "us100": [
@@ -6599,10 +7040,6 @@
       }
     ],
     "spx": [
-      {
-        "t": "2026-12-24T14:08:56+00:00",
-        "p": 7378.44
-      },
       {
         "t": "2026-12-24T14:21:29+00:00",
         "p": 7378.44
@@ -7078,6 +7515,10 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 7386.26
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 7382.79
       }
     ],
     "nvda": [
@@ -7153,10 +7594,6 @@
       }
     ],
     "nasdaq": [
-      {
-        "t": "2026-12-24T14:08:56+00:00",
-        "p": 27955.0
-      },
       {
         "t": "2026-12-24T14:21:29+00:00",
         "p": 27971.9
@@ -7632,13 +8069,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 27740.75
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 27702.85
       }
     ],
     "eurusd": [
-      {
-        "t": "2026-12-24T14:08:56+00:00",
-        "p": 1.07013
-      },
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 1.07074
@@ -8114,13 +8551,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 1.06282
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 1.06264
       }
     ],
     "usdjpy": [
-      {
-        "t": "2026-12-24T14:21:30+00:00",
-        "p": 161.862
-      },
       {
         "t": "2026-12-24T14:23:25+00:00",
         "p": 161.86
@@ -8596,13 +9033,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 162.717
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 162.704
       }
     ],
     "audusd": [
-      {
-        "t": "2026-12-24T14:21:30+00:00",
-        "p": 0.65244
-      },
       {
         "t": "2026-12-24T14:23:25+00:00",
         "p": 0.65242
@@ -9078,13 +9515,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 0.64966
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 0.64965
       }
     ],
     "usdcad": [
-      {
-        "t": "2026-12-24T14:08:56+00:00",
-        "p": 1.43402
-      },
       {
         "t": "2026-12-24T14:21:30+00:00",
         "p": 1.43405
@@ -9560,13 +9997,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 1.44086
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 1.44073
       }
     ],
     "usdchf": [
-      {
-        "t": "2026-12-24T14:21:30+00:00",
-        "p": 0.86334
-      },
       {
         "t": "2026-12-24T14:23:26+00:00",
         "p": 0.86342
@@ -10042,13 +10479,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 0.86829
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 0.86828
       }
     ],
     "nzdusd": [
-      {
-        "t": "2026-12-24T14:21:30+00:00",
-        "p": 0.53946
-      },
       {
         "t": "2026-12-24T14:23:26+00:00",
         "p": 0.53946
@@ -10524,13 +10961,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 0.53625
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 0.53623
       }
     ],
     "eurgbp": [
-      {
-        "t": "2026-12-24T14:21:30+00:00",
-        "p": 0.83744
-      },
       {
         "t": "2026-12-24T14:23:26+00:00",
         "p": 0.83746
@@ -11006,13 +11443,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 0.83494
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 0.83491
       }
     ],
     "eurjpy": [
-      {
-        "t": "2026-12-24T14:21:30+00:00",
-        "p": 173.306
-      },
       {
         "t": "2026-12-24T14:23:26+00:00",
         "p": 173.293
@@ -11488,13 +11925,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 172.963
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 172.92
       }
     ],
     "gbpjpy": [
-      {
-        "t": "2026-12-24T14:21:30+00:00",
-        "p": 206.93
-      },
       {
         "t": "2026-12-24T14:23:26+00:00",
         "p": 206.912
@@ -11970,13 +12407,13 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 207.128
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 207.081
       }
     ],
     "gbpusd": [
-      {
-        "t": "2026-12-24T14:21:30+00:00",
-        "p": 1.27862
-      },
       {
         "t": "2026-12-24T14:23:25+00:00",
         "p": 1.27852
@@ -12452,6 +12889,10 @@
       {
         "t": "2026-12-29T19:21:33+00:00",
         "p": 1.27295
+      },
+      {
+        "t": "2026-12-29T19:35:15+00:00",
+        "p": 1.27277
       }
     ]
   },
